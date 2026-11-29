@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2478**
+**Total words: 2480**
 
 ## 📑 Table of Contents
 
@@ -24,8 +24,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (39 words)](#chapter-4-real-world-data-representation-using-tensors-39-words)
-- [Duolingo - Vocabulary (1039 words)](#duolingo---vocabulary-1039-words)
-  - [SECTION 1 (1039 words)](#section-1-1039-words)
+- [Duolingo - Vocabulary (1041 words)](#duolingo---vocabulary-1041-words)
+  - [SECTION 1 (1041 words)](#section-1-1041-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -66,7 +66,7 @@
     - [Politics (37 words)](#politics-37-words)
     - [Fears (26 words)](#fears-26-words)
     - [Cinema (24 words)](#cinema-24-words)
-    - [Tournament (10 words)](#tournament-10-words)
+    - [Tournament (12 words)](#tournament-12-words)
 - [General - Vocabulary (61 words)](#general---vocabulary-61-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -1507,9 +1507,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1039 words)
+## Duolingo - Vocabulary (1041 words)
 
-### SECTION 1 (1039 words)
+### SECTION 1 (1041 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -2620,7 +2620,7 @@
 - `thriller (noun)`  /ˈθrɪlər/ <br> a book, play or film with an exciting story, especially one about crime or spying: a spy thriller - a thriller writer
 - `show (noun)`  /ʃoʊ/ <br> 1. something that you watch at the theatre or on television: a comedy show - Did you enjoy the show? <br> 2. a group of things in one place that people go to see: a flower show - The paintings are on show at National Gallery until 15 May
 
-#### Tournament (10 words)
+#### Tournament (12 words)
 - `tournament (noun)`  /ˈtʊrnəmənt/ <br> a competition for teams or single players in which a series of games is played, and the winners of each game play against each other until only one winner is left: a tennis/chess/golf tournament
 - `World Cup (noun)`  /ˌwɜːrld ˈkʌp/ <br> a sports competition between national teams from many countries, held every four years, especially in football (soccer): Brazil has won the World Cup five times
 - `champion (noun)`  /ˈtʃæmpiən/ <br> a winner of a competition: a chess champion - the world champion
@@ -2631,6 +2631,8 @@
 - `athlete (noun)`  /ˈæθliːt/ <br> a person who is good at sports like running or jumping, especially one who takes part in sports competitions: Athletes from all over the world go to the Olympic Games
 - `skip (verb)`  /skɪp/ <br> 1. to move along quickly with little jumps from one foot to the other: The children were skipping along the road <br> 2. to jump many times over a rope that is turning <br> 3. to not do or have something that you should do or have: I skipped my class today and went swimming
 - `Olympics (noun)`  /oʊˈlɪm.pɪks/ <br> an international sports competition that is organized every four years in a different country
+- `cheer (verb)`  /tʃɪr/ <br> to shout to show that you like something or to encourage somebody: The crowd cheered loudly when the players ran onto the pitch - He was cheering for the other side
+- `live (adjective)`  /laɪv/ <br> 1. not dead: Have you ever touched a real live snake? <br> 2. If a radio or television programme is live, you see or hear it at the same time as it happens: The match is going out live on TV <br> 3. with electricity passing through it: Don't touch that wire _ it's live
 ---
 
 ---
