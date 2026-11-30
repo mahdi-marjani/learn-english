@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1041**
+**Total words: 1043**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1041 words)](#section-1-1041-words)
+- [SECTION 1 (1043 words)](#section-1-1043-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -45,11 +45,11 @@
   - [Politics (37 words)](#politics-37-words)
   - [Fears (26 words)](#fears-26-words)
   - [Cinema (24 words)](#cinema-24-words)
-  - [Tournament (12 words)](#tournament-12-words)
+  - [Tournament (14 words)](#tournament-14-words)
 
 ---
 
-## SECTION 1 (1041 words)
+## SECTION 1 (1043 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -327,7 +327,7 @@
 - `tense (adjective)`  <br> nervous or stressed
 - `pharmacy`  /ˈfɑːr.mə.si/ <br> a shop where medicines are sold <br> <img src='images/pharmacy.jpg' alt='pharmacy' width='200'>
 - `fortunately`  /ˈfɔːr.tʃən.ət.li/ <br> happening because of good luck: Fortunately, we got home before it started to rain
-- `score (verb)`  /skɔːr/ <br> to win or get a point, goal, etc. in a competition, sport, or game: She scored 18 out of 20 in the spelling test
+- `score (verb)`  /skɔːr/ <br> to win points, goals, etc. in a game or competition: Brazil scored three goals against France
 - `bleed`  /bli:d/ <br> to lose blood: I've cut my hand and it's bleeding <br> <img src='images/bleed.jpg' alt='bleed' width='200'>
 - `elbow`  /ˈel.boʊ/ <br> the part in the middle of your arm where it bends: She fell and broke her elbow <br> <img src='images/elbow.jpg' alt='elbow' width='200'>
 - `scratch`  /skrætʃ/ <br> a cut or mark that a sharp thing makes: Her hands were covered in scratches from the cat <br> <img src='images/scratch.jpg' alt='scratch' width='200'>
@@ -1160,7 +1160,7 @@
 - `thriller (noun)`  /ˈθrɪlər/ <br> a book, play or film with an exciting story, especially one about crime or spying: a spy thriller - a thriller writer
 - `show (noun)`  /ʃoʊ/ <br> 1. something that you watch at the theatre or on television: a comedy show - Did you enjoy the show? <br> 2. a group of things in one place that people go to see: a flower show - The paintings are on show at National Gallery until 15 May
 
-### Tournament (12 words)
+### Tournament (14 words)
 - `tournament (noun)`  /ˈtʊrnəmənt/ <br> a competition for teams or single players in which a series of games is played, and the winners of each game play against each other until only one winner is left: a tennis/chess/golf tournament
 - `World Cup (noun)`  /ˌwɜːrld ˈkʌp/ <br> a sports competition between national teams from many countries, held every four years, especially in football (soccer): Brazil has won the World Cup five times
 - `champion (noun)`  /ˈtʃæmpiən/ <br> a winner of a competition: a chess champion - the world champion
@@ -1173,4 +1173,6 @@
 - `Olympics (noun)`  /oʊˈlɪm.pɪks/ <br> an international sports competition that is organized every four years in a different country
 - `cheer (verb)`  /tʃɪr/ <br> to shout to show that you like something or to encourage somebody: The crowd cheered loudly when the players ran onto the pitch - He was cheering for the other side
 - `live (adjective)`  /laɪv/ <br> 1. not dead: Have you ever touched a real live snake? <br> 2. If a radio or television programme is live, you see or hear it at the same time as it happens: The match is going out live on TV <br> 3. with electricity passing through it: Don't touch that wire _ it's live
+- `vertical (adjective)`  /ˈvɜːrtɪkl/ <br> going straight up or down at an angle of 90° from the ground: a vertical line
+- `horizontal (adjective)`  /ˌhɔːrɪˈzɑːntl/ <br> parallel to the ground; going from side to side, not up and down: a horizontal line
 ---

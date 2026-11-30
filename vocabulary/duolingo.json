@@ -1612,7 +1612,7 @@
               "word": "score (verb)",
               "phonetic": "/skɔːr/",
               "mean_fa": "",
-              "mean_en": "to win or get a point, goal, etc. in a competition, sport, or game: She scored 18 out of 20 in the spelling test"
+              "mean_en": "to win points, goals, etc. in a game or competition: Brazil scored three goals against France"
             },
             {
               "word": "bleed",
@@ -6452,6 +6452,18 @@
               "phonetic": "/laɪv/",
               "mean_fa": "",
               "mean_en": "1. not dead: Have you ever touched a real live snake? <br> 2. If a radio or television programme is live, you see or hear it at the same time as it happens: The match is going out live on TV <br> 3. with electricity passing through it: Don't touch that wire _ it's live"
+            },
+            {
+              "word": "vertical (adjective)",
+              "phonetic": "/ˈvɜːrtɪkl/",
+              "mean_fa": "",
+              "mean_en": "going straight up or down at an angle of 90° from the ground: a vertical line"
+            },
+            {
+              "word": "horizontal (adjective)",
+              "phonetic": "/ˌhɔːrɪˈzɑːntl/",
+              "mean_fa": "",
+              "mean_en": "parallel to the ground; going from side to side, not up and down: a horizontal line"
             }
           ]
         }
