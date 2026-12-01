@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2482**
+**Total words: 2488**
 
 ## 📑 Table of Contents
 
@@ -24,8 +24,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (39 words)](#chapter-4-real-world-data-representation-using-tensors-39-words)
-- [Duolingo - Vocabulary (1043 words)](#duolingo---vocabulary-1043-words)
-  - [SECTION 1 (1043 words)](#section-1-1043-words)
+- [Duolingo - Vocabulary (1049 words)](#duolingo---vocabulary-1049-words)
+  - [SECTION 1 (1049 words)](#section-1-1049-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -66,7 +66,7 @@
     - [Politics (37 words)](#politics-37-words)
     - [Fears (26 words)](#fears-26-words)
     - [Cinema (24 words)](#cinema-24-words)
-    - [Tournament (14 words)](#tournament-14-words)
+    - [Tournament (20 words)](#tournament-20-words)
 - [General - Vocabulary (61 words)](#general---vocabulary-61-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -1507,9 +1507,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1043 words)
+## Duolingo - Vocabulary (1049 words)
 
-### SECTION 1 (1043 words)
+### SECTION 1 (1049 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -2477,7 +2477,7 @@
 - `slow (verb)`  /sloʊ/ <br> `slow down; slow somebody or something down` to start to go more slowly; to make somebody or something start to go more slowly: The train slowed down as it came into the station - Don't talk to me when I'm working _ it slows me down
 - `traffic jam (noun)`  /ˈtræf.ɪk ˌdʒæm/ <br> a long line of cars and other vehicles that cannot move or can only move slowly <br> <img src='images/traffic-jam.jpg' alt='traffic-jam' width='200'>
 - `watch (verb)`  /wɑːtʃ/ <br> 1. to look at somebody or something for some time: We watched television all evening - Watch how I do this <br> 2. to look after something or somebody: Could you watch my bags while I buy a ticket? <br> `watch out` to be careful because of somebody or something dangerous (SAME MEANING: look out): Watch out! There's a car coming <br> `watch out for somebody or something` to look carefully and be ready for somebody or something dangerous (SAME MEANING: look out for somebody or something): Watch out for ice on the roads
-- `trivia (noun)`  /ˈtrɪviə/ <br> details or information that are not important: we fill our days with meaningless trivia
+- `trivia (noun)`  /ˈtrɪviə/ <br> 1. details or information that are not important: we fill our days with meaningless trivia <br> 2. facts about many subjects that are used in a game to test people’s knowledge: a trivia quiz
 - `speed (verb)`  /spiːd/ <br> 1. to go or move very quickly: He sped past me on his bike <br> 2. to drive too fast: The police stopped me because I was speeding <br> `speed up; speed something up` to go faster; to make something go faster: What can we do to speed up the process?
 - `crosswalk (noun)`  /ˈkrɑːs.wɑːk/ <br> where you cross the street <br> <img src='images/crosswalk.jpg' alt='crosswalk' width='200'>
 - `jerk (verb)`  /dʒɜːrk/ <br> to move quickly or suddenly; to pull or make something move like this: The car jerked forward - She jerked the door open
@@ -2620,7 +2620,7 @@
 - `thriller (noun)`  /ˈθrɪlər/ <br> a book, play or film with an exciting story, especially one about crime or spying: a spy thriller - a thriller writer
 - `show (noun)`  /ʃoʊ/ <br> 1. something that you watch at the theatre or on television: a comedy show - Did you enjoy the show? <br> 2. a group of things in one place that people go to see: a flower show - The paintings are on show at National Gallery until 15 May
 
-#### Tournament (14 words)
+#### Tournament (20 words)
 - `tournament (noun)`  /ˈtʊrnəmənt/ <br> a competition for teams or single players in which a series of games is played, and the winners of each game play against each other until only one winner is left: a tennis/chess/golf tournament
 - `World Cup (noun)`  /ˌwɜːrld ˈkʌp/ <br> a sports competition between national teams from many countries, held every four years, especially in football (soccer): Brazil has won the World Cup five times
 - `champion (noun)`  /ˈtʃæmpiən/ <br> a winner of a competition: a chess champion - the world champion
@@ -2635,6 +2635,12 @@
 - `live (adjective)`  /laɪv/ <br> 1. not dead: Have you ever touched a real live snake? <br> 2. If a radio or television programme is live, you see or hear it at the same time as it happens: The match is going out live on TV <br> 3. with electricity passing through it: Don't touch that wire _ it's live
 - `vertical (adjective)`  /ˈvɜːrtɪkl/ <br> going straight up or down at an angle of 90° from the ground: a vertical line
 - `horizontal (adjective)`  /ˌhɔːrɪˈzɑːntl/ <br> parallel to the ground; going from side to side, not up and down: a horizontal line
+- `beat (verb)`  /biːt/ <br> 1. to win a fight or game against a person or group of people: Daniel always beats me at tennis - Our team was beaten 2-1 <br> 2. to hit somebody or something very hard many times: She beats her dog with a stick - The rain was beating on the roof <br> 3. to make the same sound or movement many times: His heart was beating fast <br> 4. to mix food quickly with a fork, for example: Beat the eggs and sugar together <br> `beat somebody up` to hit or kick somebody hard, many times: He was badly beaten up by a gang of youths
+- `score (noun)`  /skɔːr/ <br> the number of points, goals, etc. that you win in a game or competition: The winner got a score of 320 - What's the score now?
+- `battle (noun)`  /ˈbætl/ <br> 1. a fight or competition: the Battle of the Somme - Her only brother was killed in battle (= while fighting) <br> 2. trying very hard to do something difficult: After three years, she lost her battle against cancer
+- `bartender (noun)`  /ˈbɑːrtendər/ <br> a person who works in a bar, serving drinks
+- `announce (noun)`  /əˈnaʊns/ <br> say something officially or publicly; to tell a lot of people something important: The teacher announced the winner of the competition - She announced that she was going to have a baby
+- `cable (noun)`  /ˈkeɪbl/ <br> 1. a strong thick metal rope <br> 2. a wire that carries electricity or messages <br> <img src='images/wire.webp' alt='wire' width='400'> <br> 3. (also cable television) (also cable TV) (no plural) a way of sending television programmes along wires in the ground
 ---
 
 ---

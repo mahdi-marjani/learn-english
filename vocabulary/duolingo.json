@@ -5563,7 +5563,7 @@
               "word": "trivia (noun)",
               "phonetic": "/ˈtrɪviə/",
               "mean_fa": "",
-              "mean_en": "details or information that are not important: we fill our days with meaningless trivia"
+              "mean_en": "1. details or information that are not important: we fill our days with meaningless trivia <br> 2. facts about many subjects that are used in a game to test people’s knowledge: a trivia quiz"
             },
             {
               "word": "speed (verb)",
@@ -6464,6 +6464,42 @@
               "phonetic": "/ˌhɔːrɪˈzɑːntl/",
               "mean_fa": "",
               "mean_en": "parallel to the ground; going from side to side, not up and down: a horizontal line"
+            },
+            {
+              "word": "beat (verb)",
+              "phonetic": "/biːt/",
+              "mean_fa": "",
+              "mean_en": "1. to win a fight or game against a person or group of people: Daniel always beats me at tennis - Our team was beaten 2-1 <br> 2. to hit somebody or something very hard many times: She beats her dog with a stick - The rain was beating on the roof <br> 3. to make the same sound or movement many times: His heart was beating fast <br> 4. to mix food quickly with a fork, for example: Beat the eggs and sugar together <br> `beat somebody up` to hit or kick somebody hard, many times: He was badly beaten up by a gang of youths"
+            },
+            {
+              "word": "score (noun)",
+              "phonetic": "/skɔːr/",
+              "mean_fa": "",
+              "mean_en": "the number of points, goals, etc. that you win in a game or competition: The winner got a score of 320 - What's the score now?"
+            },
+            {
+              "word": "battle (noun)",
+              "phonetic": "/ˈbætl/",
+              "mean_fa": "",
+              "mean_en": "1. a fight or competition: the Battle of the Somme - Her only brother was killed in battle (= while fighting) <br> 2. trying very hard to do something difficult: After three years, she lost her battle against cancer"
+            },
+            {
+              "word": "bartender (noun)",
+              "phonetic": "/ˈbɑːrtendər/",
+              "mean_fa": "",
+              "mean_en": "a person who works in a bar, serving drinks"
+            },
+            {
+              "word": "announce (noun)",
+              "phonetic": "/əˈnaʊns/",
+              "mean_fa": "",
+              "mean_en": "say something officially or publicly; to tell a lot of people something important: The teacher announced the winner of the competition - She announced that she was going to have a baby"
+            },
+            {
+              "word": "cable (noun)",
+              "phonetic": "/ˈkeɪbl/",
+              "mean_fa": "",
+              "mean_en": "1. a strong thick metal rope <br> 2. a wire that carries electricity or messages <br> <img src='images/wire.webp' alt='wire' width='400'> <br> 3. (also cable television) (also cable TV) (no plural) a way of sending television programmes along wires in the ground"
             }
           ]
         }
