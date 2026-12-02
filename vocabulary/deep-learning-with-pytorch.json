@@ -7334,6 +7334,54 @@
               "phonetic": "/ˈstʌm.bəl/",
               "mean_fa": "",
               "mean_en": "to hit your foot against something while you are walking or running and almost fall: The child stumbled and fell - The old lady stumbled as she was going upstairs <br> `stumble on/across/upon something/somebody` to find something/somebody by chance; to discover something/somebody unexpectedly: I stumbled on an old photo in a book - I stumbled across Thompson outside the hotel"
+            },
+            {
+              "word": "stack (noun)",
+              "phonetic": "/stæk/",
+              "mean_fa": "",
+              "mean_en": "a lot of things on top of one another (SAME MEANING: pile): a stack of books <br> <img src='images/stack.jpg' alt='stack' width='200'>"
+            },
+            {
+              "word": "stack (verb)",
+              "phonetic": "/stæk/",
+              "mean_fa": "",
+              "mean_en": "to put things on top of one another: I stacked the chairs after the concert"
+            },
+            {
+              "word": "stacked (adjective)",
+              "phonetic": "/stækt/",
+              "mean_fa": "",
+              "mean_en": "arranged in a pile, one thing on top of another: The stacked boxes reached the ceiling <br> `stacked with` if a surface is stacked with objects, there are large numbers or piles of them on it: The fridge is stacked with food - a table stacked with glasses - shelves stacked with files"
+            },
+            {
+              "word": "axis (noun)",
+              "phonetic": "/ˈæk.sɪs/",
+              "mean_fa": "",
+              "mean_en": "1. an imaginary line through the middle of something that turns around it: The Earth turns on its axis <br> 2. a line used to measure position on a graph or in space: images stacked along the head-to-foot axis - The x-axis goes from left to right, and the y-axis goes from bottom to top"
+            },
+            {
+              "word": "muscle (noun)",
+              "phonetic": "/ˈmʌsl/",
+              "mean_fa": "",
+              "mean_en": "one of the parts inside your body that are connected to the bones and which help you to move: Riding a bicycle is good for developing the leg muscles"
+            },
+            {
+              "word": "X-ray (noun)",
+              "phonetic": "/ˈeks.reɪ/",
+              "mean_fa": "",
+              "mean_en": "1. a kind of invisible light that can pass through the body, used to see inside it: The amount of X-rays reaching a detector - X-rays go through soft tissue but not through bone <br> 2. a picture of the inside of the body made with X-rays: The doctor took an X-ray of my arm"
+            },
+            {
+              "word": "deconvolve (verb)",
+              "phonetic": "/ˌdiː.kənˈvɑːlv/",
+              "mean_fa": "",
+              "mean_en": "(math/computing) to use math to undo a mix or blur in data, so you can get back the original information: some complex math to deconvolve the raw sensor data into the full volume - Scientists deconvolve a blurry telescope image to make it sharp"
+            },
+            {
+              "word": "deconvolution (noun)",
+              "phonetic": "/ˌdiːkɒnvəˈluːʃn/",
+              "mean_fa": "",
+              "mean_en": "(math/computing) the mathematical process of reversing convolution to recover an original signal or clear image from distorted, blurred, or overlapping data"
             }
           ]
         }

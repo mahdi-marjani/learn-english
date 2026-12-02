@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2500**
+**Total words: 2508**
 
 ## 📑 Table of Contents
 
@@ -11,7 +11,7 @@
     - [E4 (20 words)](#e4-20-words)
     - [E5 (36 words)](#e5-36-words)
     - [E6 (12 words)](#e6-12-words)
-- [Deep Learning with PyTorch - Vocabulary (1213 words)](#deep-learning-with-pytorch---vocabulary-1213-words)
+- [Deep Learning with PyTorch - Vocabulary (1221 words)](#deep-learning-with-pytorch---vocabulary-1221-words)
   - [Deep Learning with PyTorch (38 words)](#deep-learning-with-pytorch-38-words)
   - [foreword (52 words)](#foreword-52-words)
   - [preface (91 words)](#preface-91-words)
@@ -19,11 +19,11 @@
   - [about this book (162 words)](#about-this-book-162-words)
   - [about the authors (22 words)](#about-the-authors-22-words)
   - [about the cover illustration (42 words)](#about-the-cover-illustration-42-words)
-  - [Part 1: Core PyTorch (748 words)](#part-1-core-pytorch-748-words)
+  - [Part 1: Core PyTorch (756 words)](#part-1-core-pytorch-756-words)
     - [Chapter 1: Introducing deep learning and the PyTorch Library (290 words)](#chapter-1-introducing-deep-learning-and-the-pytorch-library-290-words)
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
-    - [Chapter 4: Real-world data representation using tensors (39 words)](#chapter-4-real-world-data-representation-using-tensors-39-words)
+    - [Chapter 4: Real-world data representation using tensors (47 words)](#chapter-4-real-world-data-representation-using-tensors-47-words)
 - [Duolingo - Vocabulary (1060 words)](#duolingo---vocabulary-1060-words)
   - [SECTION 1 (1060 words)](#section-1-1060-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
@@ -259,7 +259,7 @@
 
 ---
 
-## Deep Learning with PyTorch - Vocabulary (1213 words)
+## Deep Learning with PyTorch - Vocabulary (1221 words)
 
 ### Deep Learning with PyTorch (38 words)
 - `foreword`  <br> پیش‌گفتار (معمولاً توسط متخصص یا فرد مشهور غیر از نویسنده)
@@ -747,7 +747,7 @@
 - `brought back`  <br> دوباره زنده کردن، احیا کردن
 ---
 
-### Part 1: Core PyTorch (748 words)
+### Part 1: Core PyTorch (756 words)
 - `gain`  /ɡeɪn/ <br> 1. to get something that you want or need: I gained useful experience from that job <br> 2. to get more of something: I have gained weight recently
 - `work out`  <br> to find a solution to a problem or understand how something works
 - `relate`  /rɪˈleɪt/ <br> 1. to show or to make a connection between two or more things: I found it difficult to relate the two ideas in my mind <br> 2. relate to somebody or something to be connected to somebody or something: We don't need to listen to this, as it doesn't relate to our situation
@@ -1464,7 +1464,7 @@
 - `interpretable (adjective)`  /ɪnˈtɜːrprətəbl/ <br> capable of being understood; If something is interpretable, it is possible to find its meaning or possible to find a particular meaning in it: interpretable data - A simple model is more interpretable because people can see why it made a decision
 - `utilize (verb)`  /ˈjuːtəlaɪz/ <br> (formal) use
 
-#### Chapter 4: Real-world data representation using tensors (39 words)
+#### Chapter 4: Real-world data representation using tensors (47 words)
 - `central (adjective)`  /ˈsentrəl/ <br> 1. in or near the middle of a place: I live in central Berlin <br> 2. most important; main: Honesty is central to any friendship - She plays the central character Alexandra
 - `dexterity (noun)`  /dekˈster.ə.t̬i/ <br> skill in doing something, especially with your hands: Playing the piano needs a lot of finger dexterity - You need good manual dexterity to be a dentist
 - `appropriate (adjective)`  /əˈproʊ.pri.ət/ <br> suitable or right for a particular situation, person, etc.: Jeans and T-shirts are not appropriate for a job interview (OPPOSITE: inappropriate)
@@ -1504,6 +1504,14 @@
 - `scale (verb)`  /skeɪl/ <br> 1. (formal) to climb to the top of something very high and steep: He scaled a steep cliff beside the river - the first woman to scale the world's five highest peaks <br> 2. to remove the small, flat, hard pieces of skin from a fish <br> 3. to remove tartar from the teeth by scraping: The dentist scaled and polished my teeth <br> 4. to change the size of something: She scaled the photo to fit inside the frame <br> `scale down` to reduce the number, size or extent of something: I scaled the photo down so it fits on the page <br> `scale up` to increase the size or number of something
 - `conform (verb)`  /kənˈfɔːrm/ <br> to follow a rule, or to fit a standard: All new buildings must conform to the safety rules
 - `stumble (verb)`  /ˈstʌm.bəl/ <br> to hit your foot against something while you are walking or running and almost fall: The child stumbled and fell - The old lady stumbled as she was going upstairs <br> `stumble on/across/upon something/somebody` to find something/somebody by chance; to discover something/somebody unexpectedly: I stumbled on an old photo in a book - I stumbled across Thompson outside the hotel
+- `stack (noun)`  /stæk/ <br> a lot of things on top of one another (SAME MEANING: pile): a stack of books <br> <img src='images/stack.jpg' alt='stack' width='200'>
+- `stack (verb)`  /stæk/ <br> to put things on top of one another: I stacked the chairs after the concert
+- `stacked (adjective)`  /stækt/ <br> arranged in a pile, one thing on top of another: The stacked boxes reached the ceiling <br> `stacked with` if a surface is stacked with objects, there are large numbers or piles of them on it: The fridge is stacked with food - a table stacked with glasses - shelves stacked with files
+- `axis (noun)`  /ˈæk.sɪs/ <br> 1. an imaginary line through the middle of something that turns around it: The Earth turns on its axis <br> 2. a line used to measure position on a graph or in space: images stacked along the head-to-foot axis - The x-axis goes from left to right, and the y-axis goes from bottom to top
+- `muscle (noun)`  /ˈmʌsl/ <br> one of the parts inside your body that are connected to the bones and which help you to move: Riding a bicycle is good for developing the leg muscles
+- `X-ray (noun)`  /ˈeks.reɪ/ <br> 1. a kind of invisible light that can pass through the body, used to see inside it: The amount of X-rays reaching a detector - X-rays go through soft tissue but not through bone <br> 2. a picture of the inside of the body made with X-rays: The doctor took an X-ray of my arm
+- `deconvolve (verb)`  /ˌdiː.kənˈvɑːlv/ <br> (math/computing) to use math to undo a mix or blur in data, so you can get back the original information: some complex math to deconvolve the raw sensor data into the full volume - Scientists deconvolve a blurry telescope image to make it sharp
+- `deconvolution (noun)`  /ˌdiːkɒnvəˈluːʃn/ <br> (math/computing) the mathematical process of reversing convolution to recover an original signal or clear image from distorted, blurred, or overlapping data
 ---
 
 ---
