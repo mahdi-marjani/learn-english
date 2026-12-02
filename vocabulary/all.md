@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2488**
+**Total words: 2500**
 
 ## 📑 Table of Contents
 
@@ -24,8 +24,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (39 words)](#chapter-4-real-world-data-representation-using-tensors-39-words)
-- [Duolingo - Vocabulary (1049 words)](#duolingo---vocabulary-1049-words)
-  - [SECTION 1 (1049 words)](#section-1-1049-words)
+- [Duolingo - Vocabulary (1060 words)](#duolingo---vocabulary-1060-words)
+  - [SECTION 1 (1060 words)](#section-1-1060-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -67,11 +67,12 @@
     - [Fears (26 words)](#fears-26-words)
     - [Cinema (24 words)](#cinema-24-words)
     - [Tournament (20 words)](#tournament-20-words)
-- [General - Vocabulary (61 words)](#general---vocabulary-61-words)
+    - [Bank (11 words)](#bank-11-words)
+- [General - Vocabulary (62 words)](#general---vocabulary-62-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
   - [social media (26 words)](#social-media-26-words)
-  - [other (17 words)](#other-17-words)
+  - [other (18 words)](#other-18-words)
   - [Wow! Words (7 words)](#wow-words-7-words)
 
 ---
@@ -89,7 +90,7 @@
 - `sail (verb)`  /seɪl/ <br> 1. to travel on the water: The ship sailed along the coast <br> 2. to control a boat with sails: We sailed the yacht down the river
 - `sailor`  /ˈseɪlər/ <br> a person who sails ships or boats as their job or as a sport
 - `nonsense`  /ˈnɑːnsens/ <br> words or ideas that have no meaning or that are not true: It's nonsense to say that Jackie is lazy
-- `drop (verb)`  /drɑːp/ <br> 1. to let something fall: I dropped my watch and it broke <br> 2. to fall: The glass dropped from her hands <br> 3. to become lower or less: The temperature has dropped <br> 4. (also drop somebody off) to stop your car and let somebody get out: Could you drop me at the station? - He dropped me off at the bus stop <br> 5. to stop doing something: I'm going to drop geography (= stop studying it) at school next year <br> `drop in` to visit somebody who does not know that you are coming: We were in the area so we thought we'd drop in and see you <br> `drop off` to fall asleep: She dropped off in front of the TV <br> `drop someone/something off` to take someone or something to a place, usually by car: I dropped off Ryan at the library because he needed to study. Then I drove to the grocery store <br> `drop out` to stop doing something with a group of people: I dropped out of the football team after I hurt my leg
+- `drop (verb)`  /drɑːp/ <br> 1. to let something fall: I dropped my watch and it broke <br> 2. to fall: The glass dropped from her hands <br> 3. to become lower or less: The temperature has dropped <br> 4. (also `drop somebody off`) to stop your car and let somebody get out: Could you drop me at the station? - He dropped me off at the bus stop <br> 5. to stop doing something: I'm going to drop geography (= stop studying it) at school next year <br> `drop in` to visit somebody who does not know that you are coming: We were in the area so we thought we'd drop in and see you <br> `drop off` to fall asleep: She dropped off in front of the TV <br> `drop someone/something off` to take someone or something to a place, usually by car: I dropped off Ryan at the library because he needed to study. Then I drove to the grocery store <br> `drop out` to stop doing something with a group of people: I dropped out of the football team after I hurt my leg
 - `deck`  /dek/ <br> 1. one of the floors of a ship, plane or bus: He stood on the lower deck of the ship and looked out to sea <br> 2. (American) (British pack) a set of 52 cards for playing games
 - `flop`  /flɑːp/ <br> to fall or drop heavily
 - `laugh (verb)`  /læf/ <br> to make sounds to show that you are happy or that you think something is funny: His jokes always make me laugh <br> `laugh at somebody or something` to laugh to show that you think somebody or something is funny or silly: The children laughed at the clown - They all laughed at me when I said I was afraid of dogs
@@ -343,7 +344,7 @@
 - `subjects`  <br> موضوعات
 - `jit`  <br> Just-In-Time
 - `aspect`  /ˈæspekt/ <br> one of the qualities or parts of a situation, idea, problem, etc: Spelling is one of the most difficult aspects of learning English
-- `through`  /θruː/ <br> 1. from one side or end of something to the other side or end: We drove through the tunnel - What can you see through the window? - She opened the gate and we walked through <br> 2. from the beginning to the end of something: We travelled through the night <br> 3. connected by telephone: Can you put me through to jill knight, please? - I tried to phone you but I couldn't get through <br> 4. (American) (also informal thru) until, and including: We'll be in New York Tuesday through Friday <br> 5. because of or with the help of somebody or something: She got the job through her father <br> `be through with` having finished or completed something: By the time we are through with the book - از طریق
+- `through`  /θruː/ <br> 1. from one side or end of something to the other side or end: We drove through the tunnel - What can you see through the window? - She opened the gate and we walked through <br> 2. from the beginning to the end of something: We travelled through the night <br> 3. connected by telephone: Can you put me through to jill knight, please? - I tried to phone you but I couldn't get through <br> 4. (American) (also informal `thru`) until, and including: We'll be in New York Tuesday through Friday <br> 5. because of or with the help of somebody or something: She got the job through her father <br> `be through with` having finished or completed something: By the time we are through with the book
 - `expertise`  /ˌeks.pɜr.ˈtiz/ <br> a high level of special knowledge, skill, or experience in a particular area or subject
 - `bioengineering`  <br> مهندسی زیستی
 - `imaging`  <br> تصویربرداری
@@ -728,8 +729,8 @@
 - `diversity`  /daɪˈvɜːrsəti/ <br> variety
 - `fade`  /feɪd/ <br> to lose brightness, color, or strength gradually
 - `gradually`  /ˈɡrædʒ.u.ə.li/ <br> slowly over a period of time or a distance: Life gradually returned to normal
-- `away`  <br> 1. to or in another place: She ran away from him - He put his book away <br> 2. from a place: The sea is two miles away <br> 3. not here (SAME MEANING: absent): Tim is away from school today because he is ill <br> 4. in the future: Our holiday is only three weeks away
-- `fade away`  <br> به تدریج محو شدن و ناپدید شدن
+- `away (adverb)`  /əˈweɪ/ <br> 1. to or in another place: She ran away from him - He put his book away <br> 2. from a place: The sea is two miles away <br> 3. not here (SAME MEANING: absent): Tim is away from school today because he is ill <br> 4. in the future: Our holiday is only three weeks away <br> `right away/off` immediately; without delay: I want it sent right away - I told him right off what I thought of him
+- `fade away (phrasal verb)`  /feɪd/ <br> 1. to slowly disappear, lose importance, or become weaker: The voices became louder and closer and then faded away again - As the years passed, the memories faded away <br> 2. (of a person) to become very weak or ill and die: In the last weeks of her life she simply faded away
 - `inhabitants`  /ɪnˈhæbɪtənts/ <br> people or animals that live in a particular place
 - `continents`  /ˈkɑːntɪnənts/ <br> the large landmasses on Earth (e.g., Asia, Africa, Europe, etc.)
 - `landmass`  /ˈlænd.mæs/ <br> خشکی بزرگ
@@ -802,7 +803,7 @@
 - `whether`  /ˈweðər/ <br> 1. a word that we use to talk about choosing between two things: I don't know whether to go or not <br> 2. if: she asked me whether I was Spanish
 - `if`  <br> 1. a word that you use to say what is possible or true when another thing happens or is true: If you press this button, the machine starts - If you see him, give him this letter - If your feet were smaller, you could wear my shoes - If I had a million pounds, I would buy a big house - I may see you tomorrow. If not, I'll see you next week <br> 2. a word that shows a question (SAME MEANING: whether): Do you know if Paul is at home? - She asked me if I wanted to go to a party <br> 3. every time (SAME MEANING: whenever): If I try to phone her she just hangs up <br> `as if` in a way that makes you think something: She looks as if she has been on holiday <br> `if only` words that show that you want something very much: If only I could drive!
 - `submarine`  /ˌsʌbməˈriːn/ <br> a ship that can travel underwater
-- `fall (verb)`  /fɔːl/ <br> 1. to go down quickly towards the ground: The book fell off the table - She fell down the stairs and broke her arm <br> 2. (also fall over) to suddenly stop standing: He slipped on the ice and fell - I fell over and hurt my leg <br> 3. to become lower or less: In the desert the temperature falls quickly at night - Price have fallen again (OPPOSITE: rise) <br> `fall apart` to break into pieces: The chair fell apart when I sat on it <br> `fall asleep` to start sleeping: She fell asleep in the armchair <br> `fall behind` to become slower than others, or not do something when you should do it: She's falling behind with her school work <br> `fall for somebody` to begin to love somebody: He has fallen for someone he met on holiday <br> `fall in love with somebody` to begin to love somebody: He fell in love with Anna the first time they met <br> `fall out with somebody` to argue with somebody so that you stop being friends: Jane has fallen out with her best friend (OPPOSITE: make up) <br> `fall through` if a plan falls through, it does not happen
+- `fall (verb)`  /fɔːl/ <br> 1. to go down quickly towards the ground: The book fell off the table - She fell down the stairs and broke her arm <br> 2. (also `fall over`) to suddenly stop standing: He slipped on the ice and fell - I fell over and hurt my leg <br> 3. to become lower or less: In the desert the temperature falls quickly at night - Price have fallen again (OPPOSITE: rise) <br> `fall apart` to break into pieces: The chair fell apart when I sat on it <br> `fall asleep` to start sleeping: She fell asleep in the armchair <br> `fall behind` to become slower than others, or not do something when you should do it: She's falling behind with her school work <br> `fall for somebody` to begin to love somebody: He has fallen for someone he met on holiday <br> `fall in love with somebody` to begin to love somebody: He fell in love with Anna the first time they met <br> `fall out with somebody` to argue with somebody so that you stop being friends: Jane has fallen out with her best friend (OPPOSITE: make up) <br> `fall through` if a plan falls through, it does not happen
 - `fall under`  <br> to be classified or included in a category, group, or heading
 - `entity`  /ˈentəti/ <br> something that exists independently as a separate unit - موجودیت، نهاد، چیزی مستقل
 - `present (verb)`  /prɪˈzent/ <br> to give something to somebody, especially in a formal ceremony: The prizes were presented to the winners -They presented their teacher with some flowers
@@ -813,7 +814,7 @@
 - `associate`  /əˈsoʊʃieɪt/ <br> to make a connection between things or people in your mind: Most people associate Austria with snow and skiing - These illnesses are associated with smoking
 - `golden retriever`  /ˈɡoʊldən rɪˈtriːvər/ <br> breed of dog
 - `breed (noun)`  /briːd/ <br> a kind of animal: There are many different breeds of dog
-- `until`  /ənˈtɪl/ <br> (also informal till) up to a certain time or event: The shop is open until 6.30 - Stay in bed until you feel better - I can't come until tomorrow
+- `until`  /ənˈtɪl/ <br> (also informal `till`) up to a certain time or event: The shop is open until 6.30 - Stay in bed until you feel better - I can't come until tomorrow
 - `paradigm`  /ˈpærədaɪm/ <br> model, framework, pattern
 - `shift (noun)`  /ʃɪft/ <br> 1. a change in what people think about something: There has been a shift in public opinion away from the war <br> 2. a group of workers who begin work when another group finishes: the night shift
 - `paradigm shift`  <br> a major change in how people think about something
@@ -1507,9 +1508,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1049 words)
+## Duolingo - Vocabulary (1060 words)
 
-### SECTION 1 (1049 words)
+### SECTION 1 (1060 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1569,7 +1570,7 @@
 - `sour`  /ˈsaʊər/ <br> 1. with a sharp taste like a lemon: If it's too sour, put some sugar in it <br> 2. Sour milk tastes bad because it is not fresh: This milk has gone sour
 - `flavor`  /ˈfleɪvər/ <br> (American) (British flavour) the taste of food: They sell 20 different flavors of ice cream <br> <img src='images/flavor.jpg' alt='flavor' width='200'>
 - `coconut`  /ˈkoʊkənʌt/ <br> <br> <img src='images/coconut.jpg' alt='coconut' width='200'>
-- `yogurt`  /ˈjoʊɡərt/ <br> (also yoghurt) a thick liquid food made from milk: strawberry yogurt - Do you want a yogurt?
+- `yogurt`  /ˈjoʊɡərt/ <br> (also `yoghurt`) a thick liquid food made from milk: strawberry yogurt - Do you want a yogurt?
 - `beverage`  /ˈbevərɪdʒ/ <br> a drink, especially one that is not water (like tea, coffee, juice, or soda): Hot beverages are served in the café
 - `paradise`  /ˈperədaɪs/ <br> the place where some people think good people go after they die (SAME MEANING: heaven)
 - `the tropics`  /ðə ˈtrɑːpɪks/ <br> the part of the world where it is very hot and wet <br> <img src='images/tropic.jpg' alt='tropic' width='200'>
@@ -1857,7 +1858,7 @@
 - `tight (adjective)`  /taɪt/ <br> 1. fixed firmly so that you cannot move it easily: a tight knot - I can't open this jar of jam _ the lid is too tight (OPPOSITE: loose) <br> 2. Tight clothes fit very closely in a way that is often uncomfortable: These shoes are too tight - tight trousers
 - `firm (adjective)`  /fɜr:m/ <br> 1. Something that is firm is quite hard or does not move easily: Wait until the glue is firm - The shelf isn't very firm, so don't put too many books on it <br> 2. showing that you will not change your ideas: She's very firm with her children (= she makes them do what she wants) - a firm promise
 - `shout`  /ʃaʊt/ <br> to speak very loudly: Don't shout at me - 'Go back!' she shouted
-- `wood`  /wʊd/ <br> 1. (no plural) the hard substance that trees are made of: Put some more wood on the fire - The table is made of wood <br> <img src='images/wood.jpg' alt='wood' width='200'> <br> 2. (also woods) a big group of trees, smaller than a forest: a large wood - a walk in the woods <br> <img src='images/woods.jpg' alt='woods' width='200'>
+- `wood`  /wʊd/ <br> 1. (no plural) the hard substance that trees are made of: Put some more wood on the fire - The table is made of wood <br> <img src='images/wood.jpg' alt='wood' width='200'> <br> 2. (also `woods`) a big group of trees, smaller than a forest: a large wood - a walk in the woods <br> <img src='images/woods.jpg' alt='woods' width='200'>
 - `stunt performer`  /stʌnt per·​form·​er/ <br> بدلکار <br> <img src='images/stunt-performer.jpg' alt='stunt-performer' width='200'>
 - `basement`  /ˈbeɪs.mənt/ <br> an area or room in a house or building that is partially or completely below the ground level <br> <img src='images/basement.jpg' alt='basement' width='200'>
 - `mad`  /mæd/ <br> 1. ill in your mind (SAME MEANING: crazy) <br> 2. (British, informal) very stupid (SAME MEANING: crazy): I think you're mad to go out in this snow <br> 3. (American, informal) very angry: He was mad at me for losing his watch <br> `mad about somebody or something` (informal) liking somebody or something very much: Mina is mad about computer games - He's mad about her <br> `drive somebody mad` to make somebody very angry: This noise is driving me mad <br> `go mad` (British, informal) 1. to become ill in your mind: He went mad and killed himself <br> 2. to become very angry: He went mad and killed himself - Mum will go mad when she finds out what you did at school <br> `like mad` (informal) very hard, fast, much, etc.: I had to run like mad to catch the bus
@@ -2118,7 +2119,7 @@
 - `needle`  /ˈniː.dəl/ <br> 1. a thin metal pin, used in sewing, that is pointed at one end and has a hole called an eye at the other end for thread <br> <img src='images/needle1.jpg' alt='needle1' width='200'> <br> 2. a very thin, hollow, pointed piece of metal that is connected to a syringe and used to take blood from the body or to put drugs or medicine in <br> <img src='images/needle2.jpg' alt='needle2' width='200'> <br> 3. a pine tree's leaf that is thin and hard: cactus needle <br> <img src='images/needle3.jpg' alt='needle3' width='200'>
 - `nightlife (noun)`  /ˈnaɪt.laɪf/ <br> things to do in the evenings in a particular area, such as dancing or going to bars: What's the nightlife like round here?
 - `wives`  /waɪvz/ <br> plural of wife
-- `have (verb)`  /hæv/ <br> 1. (also have got) to own or keep something: She has blue eyes - They've got (= have got) a big car - Do you have any brothers and sisters? <br> 2. a word that you use with many nouns to talk about doing something: What time do you have breakfast? - Let's have a drink - I had a shower - Jill and I have had a fight <br> 3. a word that you use with many nouns to talk about experiencing something: Have fun! - He has had an accident - Did you have a good holiday? - I have an idea - Have you got time to help me? <br> 4. (also have got) to be ill with something: She's got (= has got) a headache - I have flu <br> `have something done` to let somebody do something for you: I had my hair cut yesterday - Have you had your car mended? <br> `have somebody over` to invite someone to your home for a visit, meal, etc.: We're having some friends over for dinner on Saturday - Why don't you have them over sometime? - We had my parents over last weekend <br> `have someone going` to trick or fool someone, or make someone believe something false: Man, you really had me going there with that fake winning lottery ticket! - He had me going for ten minutes
+- `have (verb)`  /hæv/ <br> 1. (also `have got`) to own or keep something: She has blue eyes - They've got (= have got) a big car - Do you have any brothers and sisters? <br> 2. a word that you use with many nouns to talk about doing something: What time do you have breakfast? - Let's have a drink - I had a shower - Jill and I have had a fight <br> 3. a word that you use with many nouns to talk about experiencing something: Have fun! - He has had an accident - Did you have a good holiday? - I have an idea - Have you got time to help me? <br> 4. (also `have got`) to be ill with something: She's got (= has got) a headache - I have flu <br> `have something done` to let somebody do something for you: I had my hair cut yesterday - Have you had your car mended? <br> `have somebody over` to invite someone to your home for a visit, meal, etc.: We're having some friends over for dinner on Saturday - Why don't you have them over sometime? - We had my parents over last weekend <br> `have someone going` to trick or fool someone, or make someone believe something false: Man, you really had me going there with that fake winning lottery ticket! - He had me going for ten minutes
 - `babysitting (noun)`  /ˈbeɪ.biˌsɪt̬.ɪŋ/ <br> taking care of a child
 - `craft (noun)`  /kræft/ <br> a job or activity for which you need skill with your hands: Pottery is a traditional craft
 - `supply (noun)`  /səˈplaɪ/ <br> a store or an amount of something that you need: Food supplies were dropped by helicopter - The water supply was cut off - bag of art supplies (= materials used for making art)
@@ -2283,7 +2284,7 @@
 
 #### Games (20 words)
 - `fortune (noun)`  /ˈfɔːr.tʃuːn/ <br> 1. (no plural) things that happen that you cannot control (SAME MEANING: luck): I had the good fortune to get the job <br> 2. (plural fortunes) a lot of money: He made a fortune selling old cars <br> `tell somebody's fortune` to say what will happen to somebody in the future: The old lady said she could tell my fortune by looking at my hand
-- `fair (noun)`  /fer/ <br> 1. (also funfair) a place outdoors where you can ride on big machines and play games to win prizes. Fairs usually travel from town to town <br> 2. a large event where people and businesses show and sell the things they make: a book fair - a world trade fair
+- `fair (noun)`  /fer/ <br> 1. (also `funfair`) a place outdoors where you can ride on big machines and play games to win prizes. Fairs usually travel from town to town <br> 2. a large event where people and businesses show and sell the things they make: a book fair - a world trade fair
 - `booth (noun)`  /buːθ/ <br> 1. a place where customers of a bar or restaurant sit, with two high-backed seats and a table in the middle <br> 2. a small shop at a fair; for selling goods or entertainment
 - `trip (verb)`  /trɪp/ <br> to lose your balance after knocking your foot against something when you are walking or running, or to cause someone to do this: He tripped and fell down, grazing his knee
 - `fashion (noun)`  /ˈfæʃ.ən/ <br> a way of dressing or doing something that people like and try to copy for a time: Bright colors are back in fashion - Some style never go out of fashion - a fashion show
@@ -2386,7 +2387,7 @@
 - `secret (noun)`  /ˈsiː.krət/ <br> something that you do not or must not tell other people: I can't tell you where I'm going _ It's a secret - Can you keep a secret (= not tell other people)? <br> `in secret` without other people knowing: They met in secret
 - `tip jar`  /ˈtɪp dʒɑːr/ <br> a container where customers put extra money to thank someone for good service <br> <img src='images/tip-jar.jpg' alt='tip-jar' width='200'>
 - `alley (noun)`  /ˈæl.i/ <br> a narrow road or path between buildings: She walked quickly down the alley
-- `about (preposition, adverb)`  /əˈbaʊt/ <br> 1. (also around) a little more or less than; a little before or after: She's about 30 years old - There were about 2,000 people at the concert - I got there at about two o'clock <br> 2. of; on the subject of: a book about cats - We talked about the problem - What are you thinking about? <br> 3. (also around) in a lot of different directions or places: The children were running about in the garden - There were books lying about on the floor <br> 4. almost; nearly: Dinner is just about ready <br> 5. (also around) in a place; here: It was late and there weren't many people about <br> `be about to do something` to be going to do something very soon: The film is about to start
+- `about (preposition, adverb)`  /əˈbaʊt/ <br> 1. (also `around`) a little more or less than; a little before or after: She's about 30 years old - There were about 2,000 people at the concert - I got there at about two o'clock <br> 2. of; on the subject of: a book about cats - We talked about the problem - What are you thinking about? <br> 3. (also `around`) in a lot of different directions or places: The children were running about in the garden - There were books lying about on the floor <br> 4. almost; nearly: Dinner is just about ready <br> 5. (also `around`) in a place; here: It was late and there weren't many people about <br> `be about to do something` to be going to do something very soon: The film is about to start
 - `put (verb)`  /pʊt/ <br> 1. to move something to a place or position: She put the book on the table - He put his hand in his pocket <br> 2. to write something: Put your name at the top of the page <br> `put something away` to put something back in its usual place: She put the box away in the cupboard <br> `put something down` to stop holding something and put it on another thing, for example on the floor or a table: Let me put my bags down first <br> `put somebody off` to make somebody not like someone or something: The accident put me off driving <br> `put something off` to not do something until later (SAME MEANING: delay): He put off his holiday because the children were ill <br> `put something on` 1. to take clothes and wear them: Put on your coat - Put your shoes on (OPPOSITE: take something off) <br> 2. to make a piece of electrical equipment start to work: I put on the TV - Put the lights on - Shall we put some music on? <br> `put something out` to stop a fire or to stop a light shining: She put out the fire with a bucket of water - Put the lights out before you go <br> `put somebody through` to connect somebody on the telephone to the person they want to speak to: Can you put me through to the manager, please? <br> `put somebody up` to let somebody sleep in your home: Can you put me up for the night? <br> `put up with somebody or something` to have pain or problems without complaining: We can't change the bad weather, so we have to put up with it
 - `yawn (verb)`  /jɑːn/ <br> to open your mouth wide and breathe in deeply because you are tired: I can't stop yawning _ I must be tired
 - `well (adverb)`  /wel/ <br> 1. in a good or right way: You speak English very well - These shoes are very well made (OPPOSITE: badly) <br> 2. completely or very much: I don't know Cathy very well - Shake the bottle well before you open it <br> `as well` also (SAME MEANING: too): 'I'm going out' 'Can I come as well?' <br> `as well as` and also: She has a flat in London as well as a house in Edinburgh <br> `do well` to be successful: He did well in his exams <br> `may or might as well` words that you use to say that you will do something, often because there is nothing else to do: If you've finished your work, you may as well go home <br> `well done` words that you say to somebody who has done something good: 'I got the job!' 'Well done!'
@@ -2451,7 +2452,7 @@
 - `mail (noun)`  /meɪl/ <br> 1. the way of sending and receiving letters and packages: to send a letter by airmail <br> 2. letters and packages that you send or receive: Is there any mail for me?
 - `mail (verb)`  /meɪl/ <br> to send something in the mail: I'll mail the money to you
 - `backyard (noun)`  /ˌbækˈjɑːrd/ <br> the area behind and around a house, including the garden
-- `around (preposition, adverb)`  /əˈraʊnd/ <br> 1. (also round) in or to different places or in different directions: Her clothes were lying around the room - We walked around for an hour looking for a restaurant - The children were running around the house <br> 2. (also round) in the opposite direction or in another direction: Turn around and go back the way you came <br> 3. (also round) on or to all sides of something, often in a circle: We sat around the table - He ran around the track - There is a wall around the garden <br> 4. in a place; near here: Is there a bank around here? - Is Helen around? I want to speak to her <br> 5. (also about) a little more or less than; a little before or after: I'll see you around seven (= at about 7 o'clock)
+- `around (preposition, adverb)`  /əˈraʊnd/ <br> 1. (also `round`) in or to different places or in different directions: Her clothes were lying around the room - We walked around for an hour looking for a restaurant - The children were running around the house <br> 2. (also `round`) in the opposite direction or in another direction: Turn around and go back the way you came <br> 3. (also `round`) on or to all sides of something, often in a circle: We sat around the table - He ran around the track - There is a wall around the garden <br> 4. in a place; near here: Is there a bank around here? - Is Helen around? I want to speak to her <br> 5. (also `about`) a little more or less than; a little before or after: I'll see you around seven (= at about 7 o'clock)
 - `sip (verb)`  /sɪp/ <br> to drink something slowly, taking only a little each time: She sipped her coffee
 - `cozy (adjective)`  /ˈkoʊ.zi/ <br> (British: cosy) comfortable and pleasant, especially (of a building) because of being small and warm: a cozy little room
 - `bathtub (noun)`  /ˈbæθ.tʌb/ <br> a large, long container that you put water in and then get into to wash your whole body <br> <img src='images/bathtub.jpg' alt='bathtub' width='200'>
@@ -2530,7 +2531,7 @@
 #### Politics (37 words)
 - `politics (noun)`  /ˈpɑːlətɪks/ <br> 1. the work and ideas that are connected with government: Are you interested in politics? <br> 2. the study of government: She studied Politics at university
 - `politician (noun)`  /ˌpɑːləˈtɪʃn/ <br> a person who works in politics: Politician of all parties supported us
-- `state (noun)`  /steɪt/ <br> 1. how somebody or something is: The house was in a terrible state - What state of mind is he in? <br> 2. a country and its government: Many schools are owned by the state <br> 3. (also State) a part of a country: Texas is a state in the USA <br> 4. `the States` (plural) (informal) the United State of America
+- `state (noun)`  /steɪt/ <br> 1. how somebody or something is: The house was in a terrible state - What state of mind is he in? <br> 2. a country and its government: Many schools are owned by the state <br> 3. (also `State`) a part of a country: Texas is a state in the USA <br> 4. `the States` (plural) (informal) the United State of America
 - `democracy (noun)`  /dɪˈmɑː.krə.si/ <br> 1. a system of government where the people choose their leader by voting <br> 2. a country with a government that the people choose
 - `jaw (noun)`  /dʒɑː/ <br> one of the two bones in the head of a person or animal that hold the teeth; the lower part of your face that moves when you open your mouth: a broken jaw - He has a strong/square jaw <br> <img src='images/jaw.jpg' alt='jaw' width='200'>
 - `volunteer (noun)`  /ˌvɑːlənˈtɪr/ <br> person who helps for free; a person who says that they will do a job without being forced or without being paid: They're asking for volunteers to help at the village fête
@@ -2547,7 +2548,7 @@
 - `vice- (prefix)`  /vaɪs/ <br> next in rank to somebody and able to represent them or act for them: vice-captain
 - `engaging (adjective)`  /ɪnˈɡeɪdʒɪŋ/ <br> interesting or pleasant in a way that attracts your attention: an engaging smile/manner/person
 - `candidate (noun)`  /ˈkæn.dɪ.dət/ <br> a person who wants to be chosen for something: a presidential candidate - There were a lot of candidates for the job
-- `stand (verb)`  /stænd/ <br> 1. to be on your feet: She was standing by the door - Stand still while I take your photograph <br> 2. (also stand up) to get up on your feet: The teacher asked us all to stand up <br> 3. to be in a place: The castle stands on a hill <br> 4. to put something somewhere: I stood the ladder against the wall <br> `can't stand somebody or something` to hate somebody or something: I can't stand this music <br> `stand by` 1. to watch but not do anything: How can you stand by while those boys kick the cat? <br> 2. to be ready to do something: Stand by until I call you <br> `stand by somebody` to help somebody when they need it: Julie's parents stood by her when she was in trouble <br> `stand for something` to be a short way of saying or writing something: USA stands for 'the United States of America' <br> `stand out` to be easy to see: Joe stands out in a crowd because of his red hair <br> `stand up for somebody or something` to say that somebody or something is right; to support somebody or something: Everyone else said I was wrong, but my sister stood up for me <br> `stand up to somebody` to argue or fight with a more powerful person who is attacking you
+- `stand (verb)`  /stænd/ <br> 1. to be on your feet: She was standing by the door - Stand still while I take your photograph <br> 2. (also `stand up`) to get up on your feet: The teacher asked us all to stand up <br> 3. to be in a place: The castle stands on a hill <br> 4. to put something somewhere: I stood the ladder against the wall <br> `can't stand somebody or something` to hate somebody or something: I can't stand this music <br> `stand by` 1. to watch but not do anything: How can you stand by while those boys kick the cat? <br> 2. to be ready to do something: Stand by until I call you <br> `stand by somebody` to help somebody when they need it: Julie's parents stood by her when she was in trouble <br> `stand for something` to be a short way of saying or writing something: USA stands for 'the United States of America' <br> `stand out` to be easy to see: Joe stands out in a crowd because of his red hair <br> `stand up for somebody or something` to say that somebody or something is right; to support somebody or something: Everyone else said I was wrong, but my sister stood up for me <br> `stand up to somebody` to argue or fight with a more powerful person who is attacking you
 - `fair and square`  <br> in an honest way and without any doubt: He won the election for president fair and square - If I lose fair and square, I don't have a problem with it
 - `ballot (noun)`  /ˈbæl.ət/ <br> when people choose somebody or something by writing secretly on a piece of paper: We held a ballot to choose a new president <br> <img src='images/ballot.jpg' alt='ballot' width='200'>
 - `fresh (adjective)`  /freʃ/ <br> 1. (used especially about food) made or picked not long ago; not frozen or in a tin: I'll make some fresh coffee - Eat plenty of fresh fruit and vegetables <br> 2. new or different: fresh ideas <br> 3. clean and cool: Open the window and let some fresh air in <br> 4. (used about water) not containing salt; not from the sea
@@ -2640,12 +2641,25 @@
 - `battle (noun)`  /ˈbætl/ <br> 1. a fight or competition: the Battle of the Somme - Her only brother was killed in battle (= while fighting) <br> 2. trying very hard to do something difficult: After three years, she lost her battle against cancer
 - `bartender (noun)`  /ˈbɑːrtendər/ <br> a person who works in a bar, serving drinks
 - `announce (noun)`  /əˈnaʊns/ <br> say something officially or publicly; to tell a lot of people something important: The teacher announced the winner of the competition - She announced that she was going to have a baby
-- `cable (noun)`  /ˈkeɪbl/ <br> 1. a strong thick metal rope <br> 2. a wire that carries electricity or messages <br> <img src='images/wire.webp' alt='wire' width='400'> <br> 3. (also cable television) (also cable TV) (no plural) a way of sending television programmes along wires in the ground
+- `cable (noun)`  /ˈkeɪbl/ <br> 1. a strong thick metal rope <br> 2. a wire that carries electricity or messages <br> <img src='images/wire.webp' alt='wire' width='400'> <br> 3. (also `cable television`) (also `cable TV`) (no plural) a way of sending television programmes along wires in the ground
+
+#### Bank (11 words)
+- `bank (noun)`  /bæŋk/ <br> 1. a place that keeps money safe for people: I've got $500 in the bank <br> 2. the land along the side of a river: People were fishing along the banks of the river
+- `transaction (noun)`  /trænˈzækʃn/ <br> a piece of business that is done between people, especially an act of buying or selling: We need to monitor the transaction of smaller deals
+- `bank teller (noun)`  <br> a bank employee
+- `deposit (verb)`  /dɪˈpɑːzɪt/ <br> add money to an account
+- `frame (noun)`  /freɪm/ <br> 1. a thin piece of wood or metal round the edge of a picture, window, mirror, etc. <br> 2. strong pieces of wood or metal that give something its shape: the frame of the bicycle <br> 3. the metal or plastic round the edge of a pair of glasses
+- `check (noun)`  /tʃek/ <br> 1. a look to see that everything is right, good or safe: They do regular safety checks on all their products - a security check <br> 2. a pattern of squares; one of the squares in a pattern: a shirt with blue and red checks <br> 3. American English for `cheque` <br> 4. American English for `bill` <br> 5. (also `check mark`) American English for `tick`
+- `cheque (noun)`  /tʃek/ <br> (British) (American `check`) a piece of paper from a bank that you can write on and use to pay for things: I gave him a cheque for $50 - Can I pay by cheque?
+- `tick (noun)`  /tɪk/ <br> 1. (British) (American `check mark`, `check`) a small mark like this ✓ or ✅: Put a tick by the correct answer <br> 2. one of the short repeated sounds that a clock makes
+- `memo (noun)`  /ˈmem.oʊ/ <br> an official note from one person to another in the same organization
+- `transmit (verb)`  /trænsˈmɪt/ <br> 1. to send an electronic signal, radio or television broadcast, etc.: signals transmitted from a satellite <br> 2. (formal) to pass something from one person to another (SAME MEANING: transfer): sexually transmitted diseases - Parents can unwittingly transmit their own fears to their children <br> 3. to allow heat, light, sound, etc. to pass through (SAME MEANING: conduct): This chapter explains how sounds are transmitted through the air
+- `accept (verb)`  /əkˈsept/ <br> 1. to say 'yes' when somebody asks you to have or do something: Please accept this present - I accepted the invitation to his party <br> 2. to believe that something is true: She can't accept that her son is dead
 ---
 
 ---
 
-## General - Vocabulary (61 words)
+## General - Vocabulary (62 words)
 
 ### game (5 words)
 - `swipe`  /swaɪp/ <br> 1. to hit or try to hit something by swinging your arm: he swiped at the ball and missed <br> 2. to steal something
@@ -2693,7 +2707,7 @@
 - `omni-`  /ɑːm.nɪ-/ <br> everywhere or everything: omnipresent - omniscient
 ---
 
-### other (17 words)
+### other (18 words)
 - `benefit (verb)`  /ˈbenɪfɪt/ <br> to be good or helpful for somebody: The new law will benefit families with children <br> `benefit from something` to get something good or useful from something: She will benefit from a holiday
 - `benefit (noun)`  /ˈbenɪfɪt/ <br> (plural benefits) something that is good or helpful: What are the benefits of having a computer? - I did it for your benefit (= to help you)
 - `purpose`  /ˈpɜːrpəs/ <br> the reason for doing something: What is the purpose of your visit?
@@ -2711,6 +2725,7 @@
 - `what (pronoun, adjective)`  /wɑːt/ <br> 1. a words that you use when you ask about somebody or something: What's your name? - What are you reading? - What time is it? - What kind of music do you like? <br> 2. the thing that: I don't know what this word means - Tell me what to do <br> 3. a word that you use to show surprise or other strong feelings: What a terrible day - What beautiful flowers <br> `what about ...?` words that you use when you suggest something (SAME MEANING: how about ...?): What about going to the cinema tonight? <br> `what ... for?` for what purpose or reason?: What did you say that for? - What's this machine for? <br> `what is ... like?` words that you use when you want to know more about somebody or something: 'What's her brother like?' 'He's very nice.' <br> `what's on?` words that you use when you want to know what television programmes or films are being shown: What's on TV tonight? <br> `what's up?` what is wrong?: You look sad. What's up?
 - `how (adverb)`  /haʊ/ <br> 1. in what way: How does this machine work? - She told me how to get to the station - Do you know how to spell 'essential'? <br> 2. a word that you use to ask if somebody is well: 'How is your sister?' 'She's very well, thank you' <br> 3. a word that you use to ask if something is good: How was the film? <br> 4. a word that shows surprise or strong feeling: How kind of you to help <br> `how about ...?` words that you use when you suggest something: How about a drink? - How about going for a walk? <br> `how are you?` do you feel well?: 'How are you?' 'Fine, thanks' <br> `how do you do?` polite words that you say when you meet somebody for the first time <br> `how long?` words that you use to ask questions about time: How long have you spent here? <br> `how many ...?` words that you use to ask questions about numbers: How many brothers and sisters have you got? <br> `how much ...?` words that you use to ask questions about amounts: How much does this cost? <br> `how old?` words that you use to ask questions about age: How old are you?
 - `refuse (verb)`  /rɪˈfjuːz/ <br> to say 'no' when somebody asks you to do or have something: I asked Matthew to help, but he refused - The shop assistant refused to give me my money back
+- `trap (noun)`  /træp/ <br> 1. a thing that you use for catching animals: The rabbit's leg was caught in a trap <br> 2. a plan to trick somebody: I knew the question was a trap, so I didn't answer it
 ---
 
 ### Wow! Words (7 words)

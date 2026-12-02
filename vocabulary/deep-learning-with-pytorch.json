@@ -486,8 +486,8 @@
         {
           "word": "through",
           "phonetic": "/θruː/",
-          "mean_fa": "از طریق",
-          "mean_en": "1. from one side or end of something to the other side or end: We drove through the tunnel - What can you see through the window? - She opened the gate and we walked through <br> 2. from the beginning to the end of something: We travelled through the night <br> 3. connected by telephone: Can you put me through to jill knight, please? - I tried to phone you but I couldn't get through <br> 4. (American) (also informal thru) until, and including: We'll be in New York Tuesday through Friday <br> 5. because of or with the help of somebody or something: She got the job through her father <br> `be through with` having finished or completed something: By the time we are through with the book"
+          "mean_fa": "",
+          "mean_en": "1. from one side or end of something to the other side or end: We drove through the tunnel - What can you see through the window? - She opened the gate and we walked through <br> 2. from the beginning to the end of something: We travelled through the night <br> 3. connected by telephone: Can you put me through to jill knight, please? - I tried to phone you but I couldn't get through <br> 4. (American) (also informal `thru`) until, and including: We'll be in New York Tuesday through Friday <br> 5. because of or with the help of somebody or something: She got the job through her father <br> `be through with` having finished or completed something: By the time we are through with the book"
         },
         {
           "word": "expertise",
@@ -2729,16 +2729,16 @@
           "mean_en": "slowly over a period of time or a distance: Life gradually returned to normal"
         },
         {
-          "word": "away",
-          "phonetic": "",
+          "word": "away (adverb)",
+          "phonetic": "/əˈweɪ/",
           "mean_fa": "",
-          "mean_en": "1. to or in another place: She ran away from him - He put his book away <br> 2. from a place: The sea is two miles away <br> 3. not here (SAME MEANING: absent): Tim is away from school today because he is ill <br> 4. in the future: Our holiday is only three weeks away"
+          "mean_en": "1. to or in another place: She ran away from him - He put his book away <br> 2. from a place: The sea is two miles away <br> 3. not here (SAME MEANING: absent): Tim is away from school today because he is ill <br> 4. in the future: Our holiday is only three weeks away <br> `right away/off` immediately; without delay: I want it sent right away - I told him right off what I thought of him"
         },
         {
-          "word": "fade away",
-          "phonetic": "",
-          "mean_fa": "به تدریج محو شدن و ناپدید شدن",
-          "mean_en": ""
+          "word": "fade away (phrasal verb)",
+          "phonetic": "/feɪd/",
+          "mean_fa": "",
+          "mean_en": "1. to slowly disappear, lose importance, or become weaker: The voices became louder and closer and then faded away again - As the years passed, the memories faded away <br> 2. (of a person) to become very weak or ill and die: In the last weeks of her life she simply faded away"
         },
         {
           "word": "inhabitants",
@@ -3156,7 +3156,7 @@
               "word": "fall (verb)",
               "phonetic": "/fɔːl/",
               "mean_fa": "",
-              "mean_en": "1. to go down quickly towards the ground: The book fell off the table - She fell down the stairs and broke her arm <br> 2. (also fall over) to suddenly stop standing: He slipped on the ice and fell - I fell over and hurt my leg <br> 3. to become lower or less: In the desert the temperature falls quickly at night - Price have fallen again (OPPOSITE: rise) <br> `fall apart` to break into pieces: The chair fell apart when I sat on it <br> `fall asleep` to start sleeping: She fell asleep in the armchair <br> `fall behind` to become slower than others, or not do something when you should do it: She's falling behind with her school work <br> `fall for somebody` to begin to love somebody: He has fallen for someone he met on holiday <br> `fall in love with somebody` to begin to love somebody: He fell in love with Anna the first time they met <br> `fall out with somebody` to argue with somebody so that you stop being friends: Jane has fallen out with her best friend (OPPOSITE: make up) <br> `fall through` if a plan falls through, it does not happen"
+              "mean_en": "1. to go down quickly towards the ground: The book fell off the table - She fell down the stairs and broke her arm <br> 2. (also `fall over`) to suddenly stop standing: He slipped on the ice and fell - I fell over and hurt my leg <br> 3. to become lower or less: In the desert the temperature falls quickly at night - Price have fallen again (OPPOSITE: rise) <br> `fall apart` to break into pieces: The chair fell apart when I sat on it <br> `fall asleep` to start sleeping: She fell asleep in the armchair <br> `fall behind` to become slower than others, or not do something when you should do it: She's falling behind with her school work <br> `fall for somebody` to begin to love somebody: He has fallen for someone he met on holiday <br> `fall in love with somebody` to begin to love somebody: He fell in love with Anna the first time they met <br> `fall out with somebody` to argue with somebody so that you stop being friends: Jane has fallen out with her best friend (OPPOSITE: make up) <br> `fall through` if a plan falls through, it does not happen"
             },
             {
               "word": "fall under",
@@ -3222,7 +3222,7 @@
               "word": "until",
               "phonetic": "/ənˈtɪl/",
               "mean_fa": "",
-              "mean_en": "(also informal till) up to a certain time or event: The shop is open until 6.30 - Stay in bed until you feel better - I can't come until tomorrow"
+              "mean_en": "(also informal `till`) up to a certain time or event: The shop is open until 6.30 - Stay in bed until you feel better - I can't come until tomorrow"
             },
             {
               "word": "paradigm",
