@@ -1,10 +1,10 @@
 # Deep Learning with PyTorch - Vocabulary
 
-**Total words: 1221**
+**Total words: 1220**
 
 ## 📑 Table of Contents
 
-- [Deep Learning with PyTorch (38 words)](#deep-learning-with-pytorch-38-words)
+- [Deep Learning with PyTorch (37 words)](#deep-learning-with-pytorch-37-words)
 - [foreword (52 words)](#foreword-52-words)
 - [preface (91 words)](#preface-91-words)
 - [acknowledgments (58 words)](#acknowledgments-58-words)
@@ -19,7 +19,7 @@
 
 ---
 
-## Deep Learning with PyTorch (38 words)
+## Deep Learning with PyTorch (37 words)
 - `foreword`  <br> پیش‌گفتار (معمولاً توسط متخصص یا فرد مشهور غیر از نویسنده)
 - `distribute`  /dɪˈstrɪbjuːt/ <br> to give or send things to each person: New books are distributed on the first day of school
 - `order`  <br> 1. the way that you place people or things together: The names are in alphabetical order - List the jobs in order of importance <br> 2. when everything is in the right place or everybody is doing the right thing: Our teacher likes order in the classroom - Are these papers in order (= correct and tidy)? <br> 3. words that tell somebody to do something: He gave the order for work to begin - Soldiers have to obey orders <br> 4. when you ask a company to send or supply goods to you: I'd like to place on order for some books <br> 5. when you ask for food or drink in a restaurant, bar, etc.: The waiter took our order <br> `in order to` so that you can do something: We arrived early in order to buy our tickets <br> `out of order` (used about a machine, etc.) not working: I couldn't ring you _ the phone was out of order - سفارش
@@ -30,7 +30,6 @@
 - `publication`  <br> انتشار
 - `reproduced`  <br> بازتولید شده (کپی کردن)
 - `retrieval system`  <br> سیستم بازیابی
-- `transmitted`  <br> منتقل شده
 - `in any form or by means`  <br> به هیچ شکل یا از هیچ وسیله‌ای
 - `otherwise`  <br> else, etc - در غیر این صورت، غیره
 - `prior`  /praɪr/ <br> existing, happening, or done before something else; earlier in time or order

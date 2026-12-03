@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1060**
+**Total words: 1062**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1060 words)](#section-1-1060-words)
+- [SECTION 1 (1062 words)](#section-1-1062-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -46,11 +46,11 @@
   - [Fears (26 words)](#fears-26-words)
   - [Cinema (24 words)](#cinema-24-words)
   - [Tournament (20 words)](#tournament-20-words)
-  - [Bank (11 words)](#bank-11-words)
+  - [Bank (13 words)](#bank-13-words)
 
 ---
 
-## SECTION 1 (1060 words)
+## SECTION 1 (1062 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1183,7 +1183,7 @@
 - `announce (noun)`  /əˈnaʊns/ <br> say something officially or publicly; to tell a lot of people something important: The teacher announced the winner of the competition - She announced that she was going to have a baby
 - `cable (noun)`  /ˈkeɪbl/ <br> 1. a strong thick metal rope <br> 2. a wire that carries electricity or messages <br> <img src='images/wire.webp' alt='wire' width='400'> <br> 3. (also `cable television`) (also `cable TV`) (no plural) a way of sending television programmes along wires in the ground
 
-### Bank (11 words)
+### Bank (13 words)
 - `bank (noun)`  /bæŋk/ <br> 1. a place that keeps money safe for people: I've got $500 in the bank <br> 2. the land along the side of a river: People were fishing along the banks of the river
 - `transaction (noun)`  /trænˈzækʃn/ <br> a piece of business that is done between people, especially an act of buying or selling: We need to monitor the transaction of smaller deals
 - `bank teller (noun)`  <br> a bank employee
@@ -1195,4 +1195,6 @@
 - `memo (noun)`  /ˈmem.oʊ/ <br> an official note from one person to another in the same organization
 - `transmit (verb)`  /trænsˈmɪt/ <br> 1. to send an electronic signal, radio or television broadcast, etc.: signals transmitted from a satellite <br> 2. (formal) to pass something from one person to another (SAME MEANING: transfer): sexually transmitted diseases - Parents can unwittingly transmit their own fears to their children <br> 3. to allow heat, light, sound, etc. to pass through (SAME MEANING: conduct): This chapter explains how sounds are transmitted through the air
 - `accept (verb)`  /əkˈsept/ <br> 1. to say 'yes' when somebody asks you to have or do something: Please accept this present - I accepted the invitation to his party <br> 2. to believe that something is true: She can't accept that her son is dead
+- `temporary (adjective)`  /ˈtem.pə.rer.i/ <br> only for a while; Something that is temporary lasts for a short time: I had a temporary job in the summer holidays - temporary staff (OPPOSITE: permanent)
+- `payment (noun)`  /ˈpeɪ.mənt/ <br> 1. (no plural) paying or being paid: This cheque is in payment for the work you have done <br> 2. (plural payments) an amount of money that you pay: I make monthly payments of $50
 ---
