@@ -1,6 +1,6 @@
 # Deep Learning with PyTorch - Vocabulary
 
-**Total words: 1220**
+**Total words: 1222**
 
 ## 📑 Table of Contents
 
@@ -11,11 +11,11 @@
 - [about this book (162 words)](#about-this-book-162-words)
 - [about the authors (22 words)](#about-the-authors-22-words)
 - [about the cover illustration (42 words)](#about-the-cover-illustration-42-words)
-- [Part 1: Core PyTorch (756 words)](#part-1-core-pytorch-756-words)
+- [Part 1: Core PyTorch (758 words)](#part-1-core-pytorch-758-words)
   - [Chapter 1: Introducing deep learning and the PyTorch Library (290 words)](#chapter-1-introducing-deep-learning-and-the-pytorch-library-290-words)
   - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
   - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
-  - [Chapter 4: Real-world data representation using tensors (47 words)](#chapter-4-real-world-data-representation-using-tensors-47-words)
+  - [Chapter 4: Real-world data representation using tensors (49 words)](#chapter-4-real-world-data-representation-using-tensors-49-words)
 
 ---
 
@@ -504,7 +504,7 @@
 - `brought back`  <br> دوباره زنده کردن، احیا کردن
 ---
 
-## Part 1: Core PyTorch (756 words)
+## Part 1: Core PyTorch (758 words)
 - `gain`  /ɡeɪn/ <br> 1. to get something that you want or need: I gained useful experience from that job <br> 2. to get more of something: I have gained weight recently
 - `work out`  <br> to find a solution to a problem or understand how something works
 - `relate`  /rɪˈleɪt/ <br> 1. to show or to make a connection between two or more things: I found it difficult to relate the two ideas in my mind <br> 2. relate to somebody or something to be connected to somebody or something: We don't need to listen to this, as it doesn't relate to our situation
@@ -1221,7 +1221,7 @@
 - `interpretable (adjective)`  /ɪnˈtɜːrprətəbl/ <br> capable of being understood; If something is interpretable, it is possible to find its meaning or possible to find a particular meaning in it: interpretable data - A simple model is more interpretable because people can see why it made a decision
 - `utilize (verb)`  /ˈjuːtəlaɪz/ <br> (formal) use
 
-### Chapter 4: Real-world data representation using tensors (47 words)
+### Chapter 4: Real-world data representation using tensors (49 words)
 - `central (adjective)`  /ˈsentrəl/ <br> 1. in or near the middle of a place: I live in central Berlin <br> 2. most important; main: Honesty is central to any friendship - She plays the central character Alexandra
 - `dexterity (noun)`  /dekˈster.ə.t̬i/ <br> skill in doing something, especially with your hands: Playing the piano needs a lot of finger dexterity - You need good manual dexterity to be a dentist
 - `appropriate (adjective)`  /əˈproʊ.pri.ət/ <br> suitable or right for a particular situation, person, etc.: Jeans and T-shirts are not appropriate for a job interview (OPPOSITE: inappropriate)
@@ -1269,4 +1269,6 @@
 - `X-ray (noun)`  /ˈeks.reɪ/ <br> 1. a kind of invisible light that can pass through the body, used to see inside it: The amount of X-rays reaching a detector - X-rays go through soft tissue but not through bone <br> 2. a picture of the inside of the body made with X-rays: The doctor took an X-ray of my arm
 - `deconvolve (verb)`  /ˌdiː.kənˈvɑːlv/ <br> (math/computing) to use math to undo a mix or blur in data, so you can get back the original information: some complex math to deconvolve the raw sensor data into the full volume - Scientists deconvolve a blurry telescope image to make it sharp
 - `deconvolution (noun)`  /ˌdiːkɒnvəˈluːʃn/ <br> (math/computing) the mathematical process of reversing convolution to recover an original signal or clear image from distorted, blurred, or overlapping data
+- `unlike (preposition)`  /ʌnˈlaɪk/ <br> different from: She is unlike anyone I've ever met (OPPOSITE: like)
+- `offset (noun)`  /ˌɑːfˈset/ <br> (math/computing) the distance or shift of something from a starting point
 ---

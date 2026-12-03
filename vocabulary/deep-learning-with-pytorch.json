@@ -7376,6 +7376,18 @@
               "phonetic": "/ˌdiːkɒnvəˈluːʃn/",
               "mean_fa": "",
               "mean_en": "(math/computing) the mathematical process of reversing convolution to recover an original signal or clear image from distorted, blurred, or overlapping data"
+            },
+            {
+              "word": "unlike (preposition)",
+              "phonetic": "/ʌnˈlaɪk/",
+              "mean_fa": "",
+              "mean_en": "different from: She is unlike anyone I've ever met (OPPOSITE: like)"
+            },
+            {
+              "word": "offset (noun)",
+              "phonetic": "/ˌɑːfˈset/",
+              "mean_fa": "",
+              "mean_en": "(math/computing) the distance or shift of something from a starting point"
             }
           ]
         }
