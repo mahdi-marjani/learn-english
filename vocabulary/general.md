@@ -1,13 +1,13 @@
 # General - Vocabulary
 
-**Total words: 62**
+**Total words: 63**
 
 ## 📑 Table of Contents
 
 - [game (5 words)](#game-5-words)
 - [news (6 words)](#news-6-words)
 - [social media (26 words)](#social-media-26-words)
-- [other (18 words)](#other-18-words)
+- [other (19 words)](#other-19-words)
 - [Wow! Words (7 words)](#wow-words-7-words)
 
 ---
@@ -58,7 +58,7 @@
 - `omni-`  /ɑːm.nɪ-/ <br> everywhere or everything: omnipresent - omniscient
 ---
 
-## other (18 words)
+## other (19 words)
 - `benefit (verb)`  /ˈbenɪfɪt/ <br> to be good or helpful for somebody: The new law will benefit families with children <br> `benefit from something` to get something good or useful from something: She will benefit from a holiday
 - `benefit (noun)`  /ˈbenɪfɪt/ <br> (plural benefits) something that is good or helpful: What are the benefits of having a computer? - I did it for your benefit (= to help you)
 - `purpose`  /ˈpɜːrpəs/ <br> the reason for doing something: What is the purpose of your visit?
@@ -77,6 +77,7 @@
 - `how (adverb)`  /haʊ/ <br> 1. in what way: How does this machine work? - She told me how to get to the station - Do you know how to spell 'essential'? <br> 2. a word that you use to ask if somebody is well: 'How is your sister?' 'She's very well, thank you' <br> 3. a word that you use to ask if something is good: How was the film? <br> 4. a word that shows surprise or strong feeling: How kind of you to help <br> `how about ...?` words that you use when you suggest something: How about a drink? - How about going for a walk? <br> `how are you?` do you feel well?: 'How are you?' 'Fine, thanks' <br> `how do you do?` polite words that you say when you meet somebody for the first time <br> `how long?` words that you use to ask questions about time: How long have you spent here? <br> `how many ...?` words that you use to ask questions about numbers: How many brothers and sisters have you got? <br> `how much ...?` words that you use to ask questions about amounts: How much does this cost? <br> `how old?` words that you use to ask questions about age: How old are you?
 - `refuse (verb)`  /rɪˈfjuːz/ <br> to say 'no' when somebody asks you to do or have something: I asked Matthew to help, but he refused - The shop assistant refused to give me my money back
 - `trap (noun)`  /træp/ <br> 1. a thing that you use for catching animals: The rabbit's leg was caught in a trap <br> 2. a plan to trick somebody: I knew the question was a trap, so I didn't answer it
+- `prevent (verb)`  /prɪˈvent/ <br> to stop somebody from doing something; to stop something happening: Her parents want to prevent her from getting married - It is easier to prevent disease than to cure it
 ---
 
 ## Wow! Words (7 words)

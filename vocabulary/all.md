@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2520**
+**Total words: 2523**
 
 ## 📑 Table of Contents
 
@@ -11,7 +11,7 @@
     - [E4 (20 words)](#e4-20-words)
     - [E5 (36 words)](#e5-36-words)
     - [E6 (12 words)](#e6-12-words)
-- [Deep Learning with PyTorch - Vocabulary (1222 words)](#deep-learning-with-pytorch---vocabulary-1222-words)
+- [Deep Learning with PyTorch - Vocabulary (1224 words)](#deep-learning-with-pytorch---vocabulary-1224-words)
   - [Deep Learning with PyTorch (37 words)](#deep-learning-with-pytorch-37-words)
   - [foreword (52 words)](#foreword-52-words)
   - [preface (91 words)](#preface-91-words)
@@ -19,11 +19,11 @@
   - [about this book (162 words)](#about-this-book-162-words)
   - [about the authors (22 words)](#about-the-authors-22-words)
   - [about the cover illustration (42 words)](#about-the-cover-illustration-42-words)
-  - [Part 1: Core PyTorch (758 words)](#part-1-core-pytorch-758-words)
+  - [Part 1: Core PyTorch (760 words)](#part-1-core-pytorch-760-words)
     - [Chapter 1: Introducing deep learning and the PyTorch Library (290 words)](#chapter-1-introducing-deep-learning-and-the-pytorch-library-290-words)
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
-    - [Chapter 4: Real-world data representation using tensors (49 words)](#chapter-4-real-world-data-representation-using-tensors-49-words)
+    - [Chapter 4: Real-world data representation using tensors (51 words)](#chapter-4-real-world-data-representation-using-tensors-51-words)
 - [Duolingo - Vocabulary (1071 words)](#duolingo---vocabulary-1071-words)
   - [SECTION 1 (1071 words)](#section-1-1071-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
@@ -68,11 +68,11 @@
     - [Cinema (24 words)](#cinema-24-words)
     - [Tournament (20 words)](#tournament-20-words)
     - [Bank (22 words)](#bank-22-words)
-- [General - Vocabulary (62 words)](#general---vocabulary-62-words)
+- [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
   - [social media (26 words)](#social-media-26-words)
-  - [other (18 words)](#other-18-words)
+  - [other (19 words)](#other-19-words)
   - [Wow! Words (7 words)](#wow-words-7-words)
 
 ---
@@ -259,7 +259,7 @@
 
 ---
 
-## Deep Learning with PyTorch - Vocabulary (1222 words)
+## Deep Learning with PyTorch - Vocabulary (1224 words)
 
 ### Deep Learning with PyTorch (37 words)
 - `foreword`  <br> پیش‌گفتار (معمولاً توسط متخصص یا فرد مشهور غیر از نویسنده)
@@ -746,7 +746,7 @@
 - `brought back`  <br> دوباره زنده کردن، احیا کردن
 ---
 
-### Part 1: Core PyTorch (758 words)
+### Part 1: Core PyTorch (760 words)
 - `gain`  /ɡeɪn/ <br> 1. to get something that you want or need: I gained useful experience from that job <br> 2. to get more of something: I have gained weight recently
 - `work out`  <br> to find a solution to a problem or understand how something works
 - `relate`  /rɪˈleɪt/ <br> 1. to show or to make a connection between two or more things: I found it difficult to relate the two ideas in my mind <br> 2. relate to somebody or something to be connected to somebody or something: We don't need to listen to this, as it doesn't relate to our situation
@@ -1030,7 +1030,7 @@
 - `cover (verb)`  /ˈkʌ.vər/ <br> 1. to put one thing over another thing to hide it or to keep it safe or warm: Cover the floor with a newspaper before you start painting - she covered her head with a scarf <br> 2. to be all over something or somebody: Snow covered the ground - The children were covered in mud <br> 3. to provide a report on or talk about an event in a news piece or media <br> <img src='images/cover.jpg' alt='cover' width='200'>
 - `within`  /wɪˈðɪn/ <br> 1. before the end of: I'll be back within an hour <br> 2. not further than: We live within a mile of the station <br> 3. (formal) inside: There are 400 prisoners within the prison walls
 - `portion`  /ˈpɔːr.ʃən/ <br> a part of something that one person gets: He gave a portion of the money to each of his children - a large portion of chips
-- `specialize`  /ˈspeʃ.ə.laɪz/ <br> to focus or direct something towards a specific purpose
+- `specialize (verb)`  /ˈspeʃəlaɪz/ <br> to become an expert in a particular area of work, study or business; to spend more time on one area of work, etc. than on others: He specialized in criminal law - I enjoy working in general medicine, but I hope to be able to specialize in the future
 - `require`  /rɪˈkwaɪr/ <br> to need something or make something necessary: requirements.txt (The packages we need)
 - `mandatory`  /ˈmæn.də.tɔːr.i/ <br> required or necessary because of a rule or law; not optional; something you must do or have
 - `magnitude`  /ˈmæɡ.nə.tuːd/ <br> the large size or importance of something: magnitude of the problem
@@ -1463,7 +1463,7 @@
 - `interpretable (adjective)`  /ɪnˈtɜːrprətəbl/ <br> capable of being understood; If something is interpretable, it is possible to find its meaning or possible to find a particular meaning in it: interpretable data - A simple model is more interpretable because people can see why it made a decision
 - `utilize (verb)`  /ˈjuːtəlaɪz/ <br> (formal) use
 
-#### Chapter 4: Real-world data representation using tensors (49 words)
+#### Chapter 4: Real-world data representation using tensors (51 words)
 - `central (adjective)`  /ˈsentrəl/ <br> 1. in or near the middle of a place: I live in central Berlin <br> 2. most important; main: Honesty is central to any friendship - She plays the central character Alexandra
 - `dexterity (noun)`  /dekˈster.ə.t̬i/ <br> skill in doing something, especially with your hands: Playing the piano needs a lot of finger dexterity - You need good manual dexterity to be a dentist
 - `appropriate (adjective)`  /əˈproʊ.pri.ət/ <br> suitable or right for a particular situation, person, etc.: Jeans and T-shirts are not appropriate for a job interview (OPPOSITE: inappropriate)
@@ -1513,6 +1513,8 @@
 - `deconvolution (noun)`  /ˌdiːkɒnvəˈluːʃn/ <br> (math/computing) the mathematical process of reversing convolution to recover an original signal or clear image from distorted, blurred, or overlapping data
 - `unlike (preposition)`  /ʌnˈlaɪk/ <br> different from: She is unlike anyone I've ever met (OPPOSITE: like)
 - `offset (noun)`  /ˌɑːfˈset/ <br> (math/computing) the distance or shift of something from a starting point
+- `specialized (adjective)`  /ˈspeʃəlaɪzd/ <br> designed or developed for a particular purpose or area of knowledge: specialized equipment
+- `assemble (verb)`  /əˈsembl/ <br> to come together in a single place or bring parts together in a single group: We assembled in the meeting room after lunch - to assemble data
 ---
 
 ---
@@ -2679,7 +2681,7 @@
 
 ---
 
-## General - Vocabulary (62 words)
+## General - Vocabulary (63 words)
 
 ### game (5 words)
 - `swipe`  /swaɪp/ <br> 1. to hit or try to hit something by swinging your arm: he swiped at the ball and missed <br> 2. to steal something
@@ -2727,7 +2729,7 @@
 - `omni-`  /ɑːm.nɪ-/ <br> everywhere or everything: omnipresent - omniscient
 ---
 
-### other (18 words)
+### other (19 words)
 - `benefit (verb)`  /ˈbenɪfɪt/ <br> to be good or helpful for somebody: The new law will benefit families with children <br> `benefit from something` to get something good or useful from something: She will benefit from a holiday
 - `benefit (noun)`  /ˈbenɪfɪt/ <br> (plural benefits) something that is good or helpful: What are the benefits of having a computer? - I did it for your benefit (= to help you)
 - `purpose`  /ˈpɜːrpəs/ <br> the reason for doing something: What is the purpose of your visit?
@@ -2746,6 +2748,7 @@
 - `how (adverb)`  /haʊ/ <br> 1. in what way: How does this machine work? - She told me how to get to the station - Do you know how to spell 'essential'? <br> 2. a word that you use to ask if somebody is well: 'How is your sister?' 'She's very well, thank you' <br> 3. a word that you use to ask if something is good: How was the film? <br> 4. a word that shows surprise or strong feeling: How kind of you to help <br> `how about ...?` words that you use when you suggest something: How about a drink? - How about going for a walk? <br> `how are you?` do you feel well?: 'How are you?' 'Fine, thanks' <br> `how do you do?` polite words that you say when you meet somebody for the first time <br> `how long?` words that you use to ask questions about time: How long have you spent here? <br> `how many ...?` words that you use to ask questions about numbers: How many brothers and sisters have you got? <br> `how much ...?` words that you use to ask questions about amounts: How much does this cost? <br> `how old?` words that you use to ask questions about age: How old are you?
 - `refuse (verb)`  /rɪˈfjuːz/ <br> to say 'no' when somebody asks you to do or have something: I asked Matthew to help, but he refused - The shop assistant refused to give me my money back
 - `trap (noun)`  /træp/ <br> 1. a thing that you use for catching animals: The rabbit's leg was caught in a trap <br> 2. a plan to trick somebody: I knew the question was a trap, so I didn't answer it
+- `prevent (verb)`  /prɪˈvent/ <br> to stop somebody from doing something; to stop something happening: Her parents want to prevent her from getting married - It is easier to prevent disease than to cure it
 ---
 
 ### Wow! Words (7 words)

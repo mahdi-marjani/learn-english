@@ -4515,10 +4515,10 @@
               "mean_en": "a part of something that one person gets: He gave a portion of the money to each of his children - a large portion of chips"
             },
             {
-              "word": "specialize",
-              "phonetic": "/ˈspeʃ.ə.laɪz/",
+              "word": "specialize (verb)",
+              "phonetic": "/ˈspeʃəlaɪz/",
               "mean_fa": "",
-              "mean_en": "to focus or direct something towards a specific purpose"
+              "mean_en": "to become an expert in a particular area of work, study or business; to spend more time on one area of work, etc. than on others: He specialized in criminal law - I enjoy working in general medicine, but I hope to be able to specialize in the future"
             },
             {
               "word": "require",
@@ -7388,6 +7388,18 @@
               "phonetic": "/ˌɑːfˈset/",
               "mean_fa": "",
               "mean_en": "(math/computing) the distance or shift of something from a starting point"
+            },
+            {
+              "word": "specialized (adjective)",
+              "phonetic": "/ˈspeʃəlaɪzd/",
+              "mean_fa": "",
+              "mean_en": "designed or developed for a particular purpose or area of knowledge: specialized equipment"
+            },
+            {
+              "word": "assemble (verb)",
+              "phonetic": "/əˈsembl/",
+              "mean_fa": "",
+              "mean_en": "to come together in a single place or bring parts together in a single group: We assembled in the meeting room after lunch - to assemble data"
             }
           ]
         }
