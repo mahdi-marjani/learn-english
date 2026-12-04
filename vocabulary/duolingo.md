@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1062**
+**Total words: 1071**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1062 words)](#section-1-1062-words)
+- [SECTION 1 (1071 words)](#section-1-1071-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -46,11 +46,11 @@
   - [Fears (26 words)](#fears-26-words)
   - [Cinema (24 words)](#cinema-24-words)
   - [Tournament (20 words)](#tournament-20-words)
-  - [Bank (13 words)](#bank-13-words)
+  - [Bank (22 words)](#bank-22-words)
 
 ---
 
-## SECTION 1 (1062 words)
+## SECTION 1 (1071 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1183,7 +1183,7 @@
 - `announce (noun)`  /əˈnaʊns/ <br> say something officially or publicly; to tell a lot of people something important: The teacher announced the winner of the competition - She announced that she was going to have a baby
 - `cable (noun)`  /ˈkeɪbl/ <br> 1. a strong thick metal rope <br> 2. a wire that carries electricity or messages <br> <img src='images/wire.webp' alt='wire' width='400'> <br> 3. (also `cable television`) (also `cable TV`) (no plural) a way of sending television programmes along wires in the ground
 
-### Bank (13 words)
+### Bank (22 words)
 - `bank (noun)`  /bæŋk/ <br> 1. a place that keeps money safe for people: I've got $500 in the bank <br> 2. the land along the side of a river: People were fishing along the banks of the river
 - `transaction (noun)`  /trænˈzækʃn/ <br> a piece of business that is done between people, especially an act of buying or selling: We need to monitor the transaction of smaller deals
 - `bank teller (noun)`  <br> a bank employee
@@ -1197,4 +1197,13 @@
 - `accept (verb)`  /əkˈsept/ <br> 1. to say 'yes' when somebody asks you to have or do something: Please accept this present - I accepted the invitation to his party <br> 2. to believe that something is true: She can't accept that her son is dead
 - `temporary (adjective)`  /ˈtem.pə.rer.i/ <br> only for a while; Something that is temporary lasts for a short time: I had a temporary job in the summer holidays - temporary staff (OPPOSITE: permanent)
 - `payment (noun)`  /ˈpeɪ.mənt/ <br> 1. (no plural) paying or being paid: This cheque is in payment for the work you have done <br> 2. (plural payments) an amount of money that you pay: I make monthly payments of $50
+- `ID card (noun)`  /ˌaɪˈdiː ˌkɑːrd/ <br> identity card
+- `identity card (noun)`  /aɪˈdentəti kɑːrd/ <br> a card that shows who you are
+- `paperwork (noun)`  /ˈpeɪpərwɜːrk/ <br> 1. the written work that is part of a job, such as filling in forms or writing letters and reports: I spent the afternoon doing routine paperwork <br> 2. all the documents that you need for something, such as a court case or buying a house: How quickly can you prepare the paperwork?
+- `checking account (noun)`  /ˈtʃekɪŋ əkaʊnt/ <br> a type of bank account that you can take money out of at any time, and that provides you with a debit card and (sometimes) a chequebook
+- `deposit account (noun)`  /dɪˈpɑːzɪt əkaʊnt/ <br> (British) (American `savings account`) a bank account that pays you interest, in which you usually leave money for a long time
+- `interest (noun)`  /ˈɪntrəst/ <br> 1. (no plural) wanting to know or learn about somebody or something: He read the story with interest - He takes no interest in politics <br> 2. (plural interests) something that you like doing or learning about: His interests are computers and rock music <br> 3. (no plural) the extra money that you pay back if you borrow money or that you receive if you put money in a bank
+- `limit (noun)`  /ˈlɪmɪt/ <br> the most that is possible or allowed: There is a limit to the amount of pain we can bear - What is the speed limit (= how fast are you allowed to go)?
+- `business (noun)`  /ˈbɪznəs/ <br> company
+- `treat (noun)`  /triːt/ <br> something special or enjoyable that makes somebody happy: My parents took me to the theatre as a treat for my birthday - This cake is my treat - Let's go out for lunch _ my treat (= I will pay)
 ---
