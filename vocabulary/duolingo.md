@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1071**
+**Total words: 1079**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1071 words)](#section-1-1071-words)
+- [SECTION 1 (1079 words)](#section-1-1079-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -46,11 +46,11 @@
   - [Fears (26 words)](#fears-26-words)
   - [Cinema (24 words)](#cinema-24-words)
   - [Tournament (20 words)](#tournament-20-words)
-  - [Bank (22 words)](#bank-22-words)
+  - [Bank (30 words)](#bank-30-words)
 
 ---
 
-## SECTION 1 (1071 words)
+## SECTION 1 (1079 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1183,7 +1183,7 @@
 - `announce (noun)`  /əˈnaʊns/ <br> say something officially or publicly; to tell a lot of people something important: The teacher announced the winner of the competition - She announced that she was going to have a baby
 - `cable (noun)`  /ˈkeɪbl/ <br> 1. a strong thick metal rope <br> 2. a wire that carries electricity or messages <br> <img src='images/wire.webp' alt='wire' width='400'> <br> 3. (also `cable television`) (also `cable TV`) (no plural) a way of sending television programmes along wires in the ground
 
-### Bank (22 words)
+### Bank (30 words)
 - `bank (noun)`  /bæŋk/ <br> 1. a place that keeps money safe for people: I've got $500 in the bank <br> 2. the land along the side of a river: People were fishing along the banks of the river
 - `transaction (noun)`  /trænˈzækʃn/ <br> a piece of business that is done between people, especially an act of buying or selling: We need to monitor the transaction of smaller deals
 - `bank teller (noun)`  <br> a bank employee
@@ -1206,4 +1206,12 @@
 - `limit (noun)`  /ˈlɪmɪt/ <br> the most that is possible or allowed: There is a limit to the amount of pain we can bear - What is the speed limit (= how fast are you allowed to go)?
 - `business (noun)`  /ˈbɪznəs/ <br> company
 - `treat (noun)`  /triːt/ <br> something special or enjoyable that makes somebody happy: My parents took me to the theatre as a treat for my birthday - This cake is my treat - Let's go out for lunch _ my treat (= I will pay)
+- `afford (verb)`  /əˈfɔːrd/ <br> `can afford something` If you can afford something, you have enough money to pay for it: I can't afford a holiday this year
+- `balance (noun)`  /ˈbæləns/ <br> 1. (no plural) when two things are the same, so that one is not bigger or more important, for example: You need a balance between work and play <br> 2. (no plural) the ability to keep steady with an equal amount of weight on each side of the body: I struggled to keep my balance on my new skates - She cycled round the corner, lost her balance and fell off <br> 3. (plural balances) the amount of money that is left after you have used some money: I must check my bank balance (= find out how much I have in my account)
+- `up to date (adjective)`  <br> modern; using new information: Is this information up to date?
+- `enormous (adjective)`  /ɪˈnɔːrməs/ <br> very big (SAME MEANING: huge): an enormous dog
+- `brass (noun)`  /bræs/ <br> a yellow metal - برنج
+- `polish (verb)`  /ˈpɑːlɪʃ/ <br> to make something smooth and shiny by rubbing it: Have you polished your shoes?
+- `retro (adjective)`  /ˈret.roʊ/ <br> similar to styles, fashions, etc. from the past: retro clothes/music
+- `paycheck (noun)`  /ˈpeɪ.tʃek/ <br> (also `pay check`) the amount of money a person is paid monthly, weekly, etc., for their work
 ---

@@ -453,7 +453,7 @@
 - `infrastructure`  /ˈɪn.frəˌstrʌk.tʃɚ/ <br> زیرساخت
 - `specialty`  /ˈspeʃəlti/ <br> a particular area of knowledge or skill that someone focuses on - تخصص، زمینه تخصصی
 - `consultant`  /kənˈsʌltənt/ <br> مشاور
-- `scare`  /sker/ <br> frighten - ترساندن
+- `scare`  /sker/ <br> to make somebody frightened: That noise scared me! <br> `scare someone/something away/off` to make a person or an animal so frightened that he, she, or it goes away: Don't make too much noise or you'll scare away the birds - She scared off her attacker by screaming
 - `scared`  <br> afraid
 - `thoroughly`  /ˈθɜːroʊli/ <br> completely
 - `apply`  /əˈplaɪ/ <br> 1. use / put into practice: Apply a theme to your phone <br> 2. request formally: Mahdi applied for a job in Germany
