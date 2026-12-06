@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1079**
+**Total words: 1086**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1079 words)](#section-1-1079-words)
+- [SECTION 1 (1086 words)](#section-1-1086-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -47,10 +47,11 @@
   - [Cinema (24 words)](#cinema-24-words)
   - [Tournament (20 words)](#tournament-20-words)
   - [Bank (30 words)](#bank-30-words)
+  - [Contacts (7 words)](#contacts-7-words)
 
 ---
 
-## SECTION 1 (1079 words)
+## SECTION 1 (1086 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1214,4 +1215,13 @@
 - `polish (verb)`  /ˈpɑːlɪʃ/ <br> to make something smooth and shiny by rubbing it: Have you polished your shoes?
 - `retro (adjective)`  /ˈret.roʊ/ <br> similar to styles, fashions, etc. from the past: retro clothes/music
 - `paycheck (noun)`  /ˈpeɪ.tʃek/ <br> (also `pay check`) the amount of money a person is paid monthly, weekly, etc., for their work
+
+### Contacts (7 words)
+- `assistant (noun)`  /əˈsɪstənt/ <br> a person who helps somebody in a more important position: Ms Dixon is not here today. Would you like to speak to her assistant?
+- `passion (noun)`  /ˈpæʃn/ <br> 1. a very strong feeling, usually of love, but sometimes of anger or hate: I admire the passion and commitment shown by the players <br> 2. something you love doing; a very strong feeling of liking something; a hobby, an activity, etc. that you like very much: Music is my passion
+- `shock (noun)`  /ʃɑːk/ <br> 1. a very bad surprise: The news of his death came as a shock to all of us <br> 2. a sudden pain when electricity goes through your body: Don't touch that wire _ you'll get an electric shock
+- `thumb (noun)`  /θʌm/ <br> the short thick finger at the side of your hand <br> <img src='images/thumb.jpg' alt='thumb' width='200'>
+- `thumbs up (idiom)`  <br> used to show approval of something: they hope the audience will give a thumbs up to the TV series (OPPOSITE: thumbs down) <br> <img src='images/thumbs-up.jpg' alt='thumbs-up' width='200'>
+- `racket (noun)`  /ˈræk.ɪt/ <br> a thing that you use for hitting the ball in sports such as tennis, badminton and squash <br> <img src='images/racket.jpg' alt='racket' width='200'>
+- `rocket (noun)`  /ˈrɑː.kɪt/ <br> 1. a vehicle that is used for travelling into space: to launch a rocket - a space rocket <br> 2. a weapon that travels through the air and carries a bomb (SAME MEANING: missile) <br> 3. an object that shoots high into the air and then explodes with pretty colored lights (a type of firework)
 ---

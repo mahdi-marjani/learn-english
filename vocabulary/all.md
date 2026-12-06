@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2531**
+**Total words: 2538**
 
 ## 📑 Table of Contents
 
@@ -24,8 +24,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (51 words)](#chapter-4-real-world-data-representation-using-tensors-51-words)
-- [Duolingo - Vocabulary (1079 words)](#duolingo---vocabulary-1079-words)
-  - [SECTION 1 (1079 words)](#section-1-1079-words)
+- [Duolingo - Vocabulary (1086 words)](#duolingo---vocabulary-1086-words)
+  - [SECTION 1 (1086 words)](#section-1-1086-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -68,6 +68,7 @@
     - [Cinema (24 words)](#cinema-24-words)
     - [Tournament (20 words)](#tournament-20-words)
     - [Bank (30 words)](#bank-30-words)
+    - [Contacts (7 words)](#contacts-7-words)
 - [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -117,7 +118,7 @@
 - `cube`  /kjuːb/ <br> 1. a shape like a box with six square sides all the same size <br> 2. the number that you get if you multiply a number by itself twice: The cube of 5 (= 5³) is 125 (= 5 * 5 * 5)
 - `hurry (verb)`  /ˈhʌri/ <br> to move or do something quickly: We hurried home after school <br> `hurry up` to move or do something more quickly because there is not much time: Hurry up or we'll be late!
 - `to come aboard`  /tuː kʌm əˈbɔːrd/ <br> to get on a ship, plane, train, or other vehicle: We need to come aboard before the ship leaves
-- `get`  <br> 1. to buy or take something: Will you get some bread when you go shopping? <br> 2. to receive something: I got a lot of presents for my birthday <br> 3. to go and bring back somebody or something (SAME MEANING: fetch): Jenny will get the children from school <br> 4. to become: He is getting fat - Mum got angry - It's getting cold <br> 5. to arrive somewhere: We got to London at ten o'clock <br> 6. a word that you use with part of another verb to show that something happens to somebody or something: She got caught by the police <br> 7. to make somebody do something: I got Peter to help me <br> 8. to start to have an illness: I think I'm getting a cold <br> 9. to travel on something such as a train or a bus: I didn't walk _ I got the bus <br> 10. to understand or hear something: I don't get the joke <br> `get away with something` to do something bad and not be punished for it: He lied but he got away with it <br> `get back` to return: When did you get back from your holiday? <br> `get in` to reach a place (SAME MEANING: arrive): My train got in at 7.15 <br> `get in; get into something` to climb into a car: Tom got into the car <br> `get off; get off something` to leave something such as train, bus, or bicycle: Where did you get off the bus? <br> `get on` 1. words that you use to say or ask how well somebody does something: Patrick is getting on well at school - How did you get on in the exam? <br> 2. to become old: My grandfather is getting on _ he's nearly 80 <br> `get on; get onto something` to climb onto a bus, train, or bicycle: I got on the train <br> `get on with somebody` to live or work in a friendly way with somebody: We get on well with our neighbours <br> `get out; get out of something` to leave a car: I opened the door and got out <br> `get out of something` to not do something that you do not like: I'll come swimming with you if I can get out of cleaning my room <br> `get something out` to take something from the place where it was: She opened her bag and got out a pen <br> `get over something` to become well or happy again after you have been ill or sad: He still hasn't got over his wife's death <br> `get through` to be able to speak to somebody on the telephone: I tried to ring Kate but I couldn't get through <br> `get through something` to use or finish a certain amount of something: I got through a lot of work today <br> `get together` to meet; to come together in a group: The whole family got together for Christmas <br> `get up` 1. to stand up: He got up to let an elderly lady sit down <br> 2. to get out of bed: What time do you usually get up? <br> `get up to something` 1. to do something, usually something bad: I must go and see what the children are getting up to <br> 2. to reach a particular place, for example in a book: I've got up to page 180 <br> `get along` If two or more people get along, they like each other and are friendly to each other: I don't really get along with my sister's husband <br> `get worse` to become more ill or less good (OPPOSITE: get better, get well): The weather got worse in the afternoon - If your cough gets worse, see a doctor <br> `get something wrong` to make a mistake in the way you answer or understand something: I got number three wrong - I must have got one of these answers wrong - Sometimes you get it right and sometimes you get it wrong and that's life - I'm only human and sometimes I get it wrong <br> `get rid of something` to remove or throw away something unwanted: Tom wants to get rid of all the old furniture <br> `get around` 1. to move from place to place or from person to person: She gets around with the help of a stick - News soon got around that he had resigned <br> 2. (informal) to go to a lot of different places: Stuart really gets around—last week he was in Dubai and this week he's in Paris
+- `get (verb)`  <br> 1. to buy or take something: Will you get some bread when you go shopping? <br> 2. to receive something: I got a lot of presents for my birthday <br> 3. to go and bring back somebody or something (SAME MEANING: fetch): Jenny will get the children from school <br> 4. to become: He is getting fat - Mum got angry - It's getting cold <br> 5. to arrive somewhere: We got to London at ten o'clock <br> 6. a word that you use with part of another verb to show that something happens to somebody or something: She got caught by the police <br> 7. to make somebody do something: I got Peter to help me <br> 8. to start to have an illness: I think I'm getting a cold <br> 9. to travel on something such as a train or a bus: I didn't walk _ I got the bus <br> 10. to understand or hear something: I don't get the joke <br> `get away with something` to do something bad and not be punished for it: He lied but he got away with it <br> `get back` to return: When did you get back from your holiday? <br> `get in` to reach a place (SAME MEANING: arrive): My train got in at 7.15 <br> `get in; get into something` to climb into a car: Tom got into the car <br> `get off; get off something` to leave something such as train, bus, or bicycle: Where did you get off the bus? <br> `get on` 1. words that you use to say or ask how well somebody does something: Patrick is getting on well at school - How did you get on in the exam? <br> 2. to become old: My grandfather is getting on _ he's nearly 80 <br> `get on; get onto something` to climb onto a bus, train, or bicycle: I got on the train <br> `get on with somebody` to live or work in a friendly way with somebody: We get on well with our neighbours <br> `get out; get out of something` to leave a car: I opened the door and got out <br> `get out of something` to not do something that you do not like: I'll come swimming with you if I can get out of cleaning my room <br> `get something out` to take something from the place where it was: She opened her bag and got out a pen <br> `get over something` to become well or happy again after you have been ill or sad: He still hasn't got over his wife's death <br> `get through` to be able to speak to somebody on the telephone: I tried to ring Kate but I couldn't get through <br> `get through something` to use or finish a certain amount of something: I got through a lot of work today <br> `get together` to meet; to come together in a group: The whole family got together for Christmas <br> `get up` 1. to stand up: He got up to let an elderly lady sit down <br> 2. to get out of bed: What time do you usually get up? <br> `get up to something` 1. to do something, usually something bad: I must go and see what the children are getting up to <br> 2. to reach a particular place, for example in a book: I've got up to page 180 <br> `get along` If two or more people get along, they like each other and are friendly to each other: I don't really get along with my sister's husband <br> `get worse` to become more ill or less good (OPPOSITE: get better, get well): The weather got worse in the afternoon - If your cough gets worse, see a doctor <br> `get something wrong` to make a mistake in the way you answer or understand something: I got number three wrong - I must have got one of these answers wrong - Sometimes you get it right and sometimes you get it wrong and that's life - I'm only human and sometimes I get it wrong <br> `get rid of something` to remove or throw away something unwanted: Tom wants to get rid of all the old furniture <br> `get around` 1. to move from place to place or from person to person: She gets around with the help of a stick - News soon got around that he had resigned <br> 2. (informal) to go to a lot of different places: Stuart really gets around—last week he was in Dubai and this week he's in Paris <br> `get to know someone/something` start to understand; to spend time with someone or something so that you gradually learn more about them or it: I'll need a few weeks to get to know the system - I'd really like to see you again and get to know you better - The new neighbours were getting to know each other
 - `train (verb)`  /treɪn/ <br> 1. to teach a person or an animal to do something: He was trained as a pilot <br> 2. to make yourself ready for something by studying or doing something a lot: Ann is training to be a doctor - She's training for the Olympics
 - `crew`  /kruː/ <br> all the people who work on a ship or a plane
 - `lad`  /læd/ <br> a boy or young man
@@ -1519,9 +1520,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1079 words)
+## Duolingo - Vocabulary (1086 words)
 
-### SECTION 1 (1079 words)
+### SECTION 1 (1086 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -2685,6 +2686,15 @@
 - `polish (verb)`  /ˈpɑːlɪʃ/ <br> to make something smooth and shiny by rubbing it: Have you polished your shoes?
 - `retro (adjective)`  /ˈret.roʊ/ <br> similar to styles, fashions, etc. from the past: retro clothes/music
 - `paycheck (noun)`  /ˈpeɪ.tʃek/ <br> (also `pay check`) the amount of money a person is paid monthly, weekly, etc., for their work
+
+#### Contacts (7 words)
+- `assistant (noun)`  /əˈsɪstənt/ <br> a person who helps somebody in a more important position: Ms Dixon is not here today. Would you like to speak to her assistant?
+- `passion (noun)`  /ˈpæʃn/ <br> 1. a very strong feeling, usually of love, but sometimes of anger or hate: I admire the passion and commitment shown by the players <br> 2. something you love doing; a very strong feeling of liking something; a hobby, an activity, etc. that you like very much: Music is my passion
+- `shock (noun)`  /ʃɑːk/ <br> 1. a very bad surprise: The news of his death came as a shock to all of us <br> 2. a sudden pain when electricity goes through your body: Don't touch that wire _ you'll get an electric shock
+- `thumb (noun)`  /θʌm/ <br> the short thick finger at the side of your hand <br> <img src='images/thumb.jpg' alt='thumb' width='200'>
+- `thumbs up (idiom)`  <br> used to show approval of something: they hope the audience will give a thumbs up to the TV series (OPPOSITE: thumbs down) <br> <img src='images/thumbs-up.jpg' alt='thumbs-up' width='200'>
+- `racket (noun)`  /ˈræk.ɪt/ <br> a thing that you use for hitting the ball in sports such as tennis, badminton and squash <br> <img src='images/racket.jpg' alt='racket' width='200'>
+- `rocket (noun)`  /ˈrɑː.kɪt/ <br> 1. a vehicle that is used for travelling into space: to launch a rocket - a space rocket <br> 2. a weapon that travels through the air and carries a bomb (SAME MEANING: missile) <br> 3. an object that shoots high into the air and then explodes with pretty colored lights (a type of firework)
 ---
 
 ---
