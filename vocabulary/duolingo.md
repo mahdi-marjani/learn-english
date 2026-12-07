@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1086**
+**Total words: 1096**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1086 words)](#section-1-1086-words)
+- [SECTION 1 (1096 words)](#section-1-1096-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -47,11 +47,11 @@
   - [Cinema (24 words)](#cinema-24-words)
   - [Tournament (20 words)](#tournament-20-words)
   - [Bank (30 words)](#bank-30-words)
-  - [Contacts (7 words)](#contacts-7-words)
+  - [Contacts (17 words)](#contacts-17-words)
 
 ---
 
-## SECTION 1 (1086 words)
+## SECTION 1 (1096 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -334,7 +334,7 @@
 - `elbow`  /ˈel.boʊ/ <br> the part in the middle of your arm where it bends: She fell and broke her elbow <br> <img src='images/elbow.jpg' alt='elbow' width='200'>
 - `scratch`  /skrætʃ/ <br> a cut or mark that a sharp thing makes: Her hands were covered in scratches from the cat <br> <img src='images/scratch.jpg' alt='scratch' width='200'>
 - `paramedic`  /ˌpɛ.rə.ˈmɛ.dɪk/ <br> a person who helps in emergencies <br> <img src='images/paramedic.jpg' alt='paramedic' width='200'>
-- `ma'am`  /mæm/ <br> a polite way of talking to a woman: How can I help you, ma'am?
+- `ma'am`  /mæm/ <br> a polite word to call a woman: How can I help you, ma'am?
 - `prescription`  /prɪˈskrɪp.ʃən/ <br> a piece of paper that a doctor gives to you with the name of your medicine on it
 - `tissue`  /ˈtɪ.ʃu/ <br> 1. a thin piece of soft paper that you use to clean your nose: a box of tissues <br> <img src='images/tissue1.jpg' alt='tissue1' width='200'> <br> 2. all the cells that from the bodies of humans, animals and plants <br> <img src='images/tissue2.jpg' alt='tissue2' width='200'>
 
@@ -1216,7 +1216,7 @@
 - `retro (adjective)`  /ˈret.roʊ/ <br> similar to styles, fashions, etc. from the past: retro clothes/music
 - `paycheck (noun)`  /ˈpeɪ.tʃek/ <br> (also `pay check`) the amount of money a person is paid monthly, weekly, etc., for their work
 
-### Contacts (7 words)
+### Contacts (17 words)
 - `assistant (noun)`  /əˈsɪstənt/ <br> a person who helps somebody in a more important position: Ms Dixon is not here today. Would you like to speak to her assistant?
 - `passion (noun)`  /ˈpæʃn/ <br> 1. a very strong feeling, usually of love, but sometimes of anger or hate: I admire the passion and commitment shown by the players <br> 2. something you love doing; a very strong feeling of liking something; a hobby, an activity, etc. that you like very much: Music is my passion
 - `shock (noun)`  /ʃɑːk/ <br> 1. a very bad surprise: The news of his death came as a shock to all of us <br> 2. a sudden pain when electricity goes through your body: Don't touch that wire _ you'll get an electric shock
@@ -1224,4 +1224,14 @@
 - `thumbs up (idiom)`  <br> used to show approval of something: they hope the audience will give a thumbs up to the TV series (OPPOSITE: thumbs down) <br> <img src='images/thumbs-up.jpg' alt='thumbs-up' width='200'>
 - `racket (noun)`  /ˈræk.ɪt/ <br> a thing that you use for hitting the ball in sports such as tennis, badminton and squash <br> <img src='images/racket.jpg' alt='racket' width='200'>
 - `rocket (noun)`  /ˈrɑː.kɪt/ <br> 1. a vehicle that is used for travelling into space: to launch a rocket - a space rocket <br> 2. a weapon that travels through the air and carries a bomb (SAME MEANING: missile) <br> 3. an object that shoots high into the air and then explodes with pretty colored lights (a type of firework)
+- `sir (noun)`  /sər/ <br> 1. (no plural) a polite way of speaking to a man, instead of using his name: 'Can I help you, sir?' asked the shop assistant <br> 2. `Sir` (no plural) a word that you use at the beginning of a business letter to a man: Dear Sir... <br> `Sir` (no plural) the title that is used in front of the name of a man who has received one of the highest British honours: Sir Bob Geldof
+- `employer (noun)`  /ɪmˈplɔɪər/ <br> who you work for; a person or company that pays other people to do work
+- `hire (verb)`  /haɪr/ <br> 1. to pay to use something for a short time: We hired a car when we were on holiday <br> 2. to pay somebody to do a job for you: We hired somebody to mend the roof <br> `hire something out` to let somebody use something for a short time, in return for money: They hire out bicycles
+- `will (noun)`  /wɪl/ <br> 1. (no plural) the power of your mind that makes you choose, decide and do things: She has a very strong will and nobody can stop her doing what she wants <br> 2. (no plural) what somebody wants to happen: The man made him get into the car against his will (= when he did not want to) <br> 3. (plural `wills`) a piece of paper that says who will have your money, house, etc. when you die: My grandmother left me $2000 in her will
+- `attitude (noun)`  /ˈætɪtuːd/ <br> the way you think or feel about something: What's your attitude to marriage?
+- `vampire (noun)`  /ˈvæmpaɪər/ <br> a person in stories who drinks people's blood
+- `inward`  /ˈɪnwərd/ <br> towards the inside
+- `professional (adjective)`  /prəˈfeʃənl/ <br> 1. connected with a profession: I got professional advice from a lawyer <br> 2. doing something for money as a job: a professional footballer (OPPOSITE: amateur)
+- `rude (adjective)`  /ruːd/ <br> 1. not polite: It's rude to walk away when someone is talking to you (SAME MEANING: impolite) <br> 2. about things like sex or using the toilet: rude words
+- `restroom (noun)`  /ˈrestruːm/ <br> place to use the toilet; a room with a toilet in a public place, for example a restaurant or theatre
 ---

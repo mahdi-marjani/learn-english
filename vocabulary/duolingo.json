@@ -1642,7 +1642,7 @@
               "word": "ma'am",
               "phonetic": "/mæm/",
               "mean_fa": "",
-              "mean_en": "a polite way of talking to a woman: How can I help you, ma'am?"
+              "mean_en": "a polite word to call a woman: How can I help you, ma'am?"
             },
             {
               "word": "prescription",
@@ -6732,6 +6732,66 @@
               "phonetic": "/ˈrɑː.kɪt/",
               "mean_fa": "",
               "mean_en": "1. a vehicle that is used for travelling into space: to launch a rocket - a space rocket <br> 2. a weapon that travels through the air and carries a bomb (SAME MEANING: missile) <br> 3. an object that shoots high into the air and then explodes with pretty colored lights (a type of firework)"
+            },
+            {
+              "word": "sir (noun)",
+              "phonetic": "/sər/",
+              "mean_fa": "",
+              "mean_en": "1. (no plural) a polite way of speaking to a man, instead of using his name: 'Can I help you, sir?' asked the shop assistant <br> 2. `Sir` (no plural) a word that you use at the beginning of a business letter to a man: Dear Sir... <br> `Sir` (no plural) the title that is used in front of the name of a man who has received one of the highest British honours: Sir Bob Geldof"
+            },
+            {
+              "word": "employer (noun)",
+              "phonetic": "/ɪmˈplɔɪər/",
+              "mean_fa": "",
+              "mean_en": "who you work for; a person or company that pays other people to do work"
+            },
+            {
+              "word": "hire (verb)",
+              "phonetic": "/haɪr/",
+              "mean_fa": "",
+              "mean_en": "1. to pay to use something for a short time: We hired a car when we were on holiday <br> 2. to pay somebody to do a job for you: We hired somebody to mend the roof <br> `hire something out` to let somebody use something for a short time, in return for money: They hire out bicycles"
+            },
+            {
+              "word": "will (noun)",
+              "phonetic": "/wɪl/",
+              "mean_fa": "",
+              "mean_en": "1. (no plural) the power of your mind that makes you choose, decide and do things: She has a very strong will and nobody can stop her doing what she wants <br> 2. (no plural) what somebody wants to happen: The man made him get into the car against his will (= when he did not want to) <br> 3. (plural `wills`) a piece of paper that says who will have your money, house, etc. when you die: My grandmother left me $2000 in her will"
+            },
+            {
+              "word": "attitude (noun)",
+              "phonetic": "/ˈætɪtuːd/",
+              "mean_fa": "",
+              "mean_en": "the way you think or feel about something: What's your attitude to marriage?"
+            },
+            {
+              "word": "vampire (noun)",
+              "phonetic": "/ˈvæmpaɪər/",
+              "mean_fa": "",
+              "mean_en": "a person in stories who drinks people's blood"
+            },
+            {
+              "word": "inward",
+              "phonetic": "/ˈɪnwərd/",
+              "mean_fa": "",
+              "mean_en": "towards the inside"
+            },
+            {
+              "word": "professional (adjective)",
+              "phonetic": "/prəˈfeʃənl/",
+              "mean_fa": "",
+              "mean_en": "1. connected with a profession: I got professional advice from a lawyer <br> 2. doing something for money as a job: a professional footballer (OPPOSITE: amateur)"
+            },
+            {
+              "word": "rude (adjective)",
+              "phonetic": "/ruːd/",
+              "mean_fa": "",
+              "mean_en": "1. not polite: It's rude to walk away when someone is talking to you (SAME MEANING: impolite) <br> 2. about things like sex or using the toilet: rude words"
+            },
+            {
+              "word": "restroom (noun)",
+              "phonetic": "/ˈrestruːm/",
+              "mean_fa": "",
+              "mean_en": "place to use the toilet; a room with a toilet in a public place, for example a restaurant or theatre"
             }
           ]
         }
