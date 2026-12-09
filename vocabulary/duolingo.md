@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1097**
+**Total words: 1100**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1097 words)](#section-1-1097-words)
+- [SECTION 1 (1100 words)](#section-1-1100-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -47,11 +47,11 @@
   - [Cinema (24 words)](#cinema-24-words)
   - [Tournament (20 words)](#tournament-20-words)
   - [Bank (30 words)](#bank-30-words)
-  - [Contacts (18 words)](#contacts-18-words)
+  - [Contacts (21 words)](#contacts-21-words)
 
 ---
 
-## SECTION 1 (1097 words)
+## SECTION 1 (1100 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1216,7 +1216,7 @@
 - `retro (adjective)`  /ˈret.roʊ/ <br> similar to styles, fashions, etc. from the past: retro clothes/music
 - `paycheck (noun)`  /ˈpeɪ.tʃek/ <br> (also `pay check`) the amount of money a person is paid monthly, weekly, etc., for their work
 
-### Contacts (18 words)
+### Contacts (21 words)
 - `assistant (noun)`  /əˈsɪstənt/ <br> a person who helps somebody in a more important position: Ms Dixon is not here today. Would you like to speak to her assistant?
 - `passion (noun)`  /ˈpæʃn/ <br> 1. a very strong feeling, usually of love, but sometimes of anger or hate: I admire the passion and commitment shown by the players <br> 2. something you love doing; a very strong feeling of liking something; a hobby, an activity, etc. that you like very much: Music is my passion
 - `shock (noun)`  /ʃɑːk/ <br> 1. a very bad surprise: The news of his death came as a shock to all of us <br> 2. a sudden pain when electricity goes through your body: Don't touch that wire _ you'll get an electric shock
@@ -1235,4 +1235,7 @@
 - `rude (adjective)`  /ruːd/ <br> 1. not polite: It's rude to walk away when someone is talking to you (SAME MEANING: impolite) <br> 2. about things like sex or using the toilet: rude words
 - `restroom (noun)`  /ˈrestruːm/ <br> place to use the toilet; a room with a toilet in a public place, for example a restaurant or theatre
 - `authentic (adjective)`  /ɑːˈθen.t̬ɪk/ <br> real and true: That's not an authentic Van Gogh painting _ It's just a copy
+- `sightseeing (noun)`  /ˈsaɪtˌsiː.ɪŋ/ <br> the activity of visiting interesting buildings and places as a tourist: to go sightseeing - Did you have a chance to do any sightseeing?
+- `productivity (noun)`  /ˌprəʊdʌkˈtɪvəti/ <br> the rate at which a worker, a company or a country produces goods, and the amount produced, compared with how much time, work and money is needed to produce them: high/improved/increased productivity
+- `announcement (noun)`  /əˈnaʊns.mənt/ <br> important information that somebody tells a lot of people: Ladies and gentlemen, I'd like to make an announcement
 ---
