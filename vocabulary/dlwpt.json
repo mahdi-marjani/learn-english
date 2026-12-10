@@ -107,10 +107,10 @@
           "mean_en": "1. to seem: She appears to be very happy at her new school - It appears that I was wrong <br> 2. to suddenly be seen; to come into sight: The sun suddenly appeared from behind a cloud - We waited for an hour but he didn't appear (OPPOSITE: disappear)"
         },
         {
-          "word": "aware",
-          "phonetic": "",
+          "word": "aware (adjective)",
+          "phonetic": "/əˈwer/",
           "mean_fa": "آگاه",
-          "mean_en": ""
+          "mean_en": "If you are aware of something, you know about it: He's not aware of the problem - I was aware that somebody was watching me (OPPOSITE: unaware)"
         },
         {
           "word": "caps",
@@ -7436,6 +7436,48 @@
               "phonetic": "/ˈsʌlfər/",
               "mean_fa": "گوگرد <br> <img src='images/sulfur.jpg' alt='sulfur' width='200'>",
               "mean_en": ""
+            },
+            {
+              "word": "trajectory (noun)",
+              "phonetic": "/trəˈdʒektəri/",
+              "mean_fa": "",
+              "mean_en": "1. the path of something that moves through the air or space: The ball followed a curved trajectory <br> 2. the path or direction of how something develops over time: we'll avoid introducing an additional library in our learning trajectory - Her career trajectory has been very successful"
+            },
+            {
+              "word": "prescribe (verb)",
+              "phonetic": "/prɪˈskraɪb/",
+              "mean_fa": "",
+              "mean_en": "1. (of a doctor) to say that somebody must take a medicine: The doctor prescribed some tablets <br> 2. (formal) (of a person or an organization with authority) to say what should be done or how something should be done: The law prescribes the minimum age for driving - Police regulations prescribe that an officer's number must be clearly visible"
+            },
+            {
+              "word": "delimiter (noun)",
+              "phonetic": "/dɪˈlɪmɪtər/",
+              "mean_fa": "",
+              "mean_en": "(computing) a character, such as a comma or a semicolon, that separates one piece of data from the next: In a CSV file, the delimiter is a comma"
+            },
+            {
+              "word": "continuous (adjective)",
+              "phonetic": "/kənˈtɪn.ju.əs/",
+              "mean_fa": "",
+              "mean_en": "not stopping: a continuous line - a continuous noise"
+            },
+            {
+              "word": "ordinal (adjective)",
+              "phonetic": "/ˈɔːrdənl/",
+              "mean_fa": "",
+              "mean_en": "(math/statistics) having a clear order, but without a meaningful distance between the values: Small, medium, and large are ordinal values - Ordinal numbers show position in a list: first, second, third"
+            },
+            {
+              "word": "ratio (noun)",
+              "phonetic": "/ˈreɪ.ʃi.oʊ/",
+              "mean_fa": "",
+              "mean_en": "the relationship between two groups or amounts that expresses how much bigger one is than the other: The ratio of boys to girls in the class is 2 to 1 <br> `ratio scale` a measurement scale with a true zero point, so it makes sense to say one value is twice another: weight (10 kg is twice 5 kg) is on a ratio scale"
+            },
+            {
+              "word": "scale (noun)",
+              "phonetic": "/skeɪl/",
+              "mean_fa": "",
+              "mean_en": "1. the size or level of something: It was not until morning that the full scale of the damage could be seen <br> 2. a set of levels or numbers used for measuring something: Their work is assessed on a scale from 1 to 10 <br> 3. `scales` (plural) (British) (American scale) a machine for showing how heavy people or things are: bathroom scales <br> 4. how distances are shown on a map: This map has a scale of one centimetre to ten kilometres <br> 5. one of the flat hard things that cover the body of animals like fish and snakes"
             }
           ]
         }

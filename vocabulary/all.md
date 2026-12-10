@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2560**
+**Total words: 2567**
 
 ## 📑 Table of Contents
 
@@ -11,7 +11,7 @@
     - [E4 (20 words)](#e4-20-words)
     - [E5 (36 words)](#e5-36-words)
     - [E6 (12 words)](#e6-12-words)
-- [Deep Learning with PyTorch - Vocabulary (1230 words)](#deep-learning-with-pytorch---vocabulary-1230-words)
+- [Deep Learning with PyTorch - Vocabulary (1237 words)](#deep-learning-with-pytorch---vocabulary-1237-words)
   - [Deep Learning with PyTorch (37 words)](#deep-learning-with-pytorch-37-words)
   - [foreword (52 words)](#foreword-52-words)
   - [preface (91 words)](#preface-91-words)
@@ -19,11 +19,11 @@
   - [about this book (162 words)](#about-this-book-162-words)
   - [about the authors (22 words)](#about-the-authors-22-words)
   - [about the cover illustration (42 words)](#about-the-cover-illustration-42-words)
-  - [Part 1: Core PyTorch (766 words)](#part-1-core-pytorch-766-words)
+  - [Part 1: Core PyTorch (773 words)](#part-1-core-pytorch-773-words)
     - [Chapter 1: Introducing deep learning and the PyTorch Library (290 words)](#chapter-1-introducing-deep-learning-and-the-pytorch-library-290-words)
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
-    - [Chapter 4: Real-world data representation using tensors (57 words)](#chapter-4-real-world-data-representation-using-tensors-57-words)
+    - [Chapter 4: Real-world data representation using tensors (64 words)](#chapter-4-real-world-data-representation-using-tensors-64-words)
 - [Duolingo - Vocabulary (1102 words)](#duolingo---vocabulary-1102-words)
   - [SECTION 1 (1102 words)](#section-1-1102-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
@@ -260,7 +260,7 @@
 
 ---
 
-## Deep Learning with PyTorch - Vocabulary (1230 words)
+## Deep Learning with PyTorch - Vocabulary (1237 words)
 
 ### Deep Learning with PyTorch (37 words)
 - `foreword`  <br> پیش‌گفتار (معمولاً توسط متخصص یا فرد مشهور غیر از نویسنده)
@@ -280,7 +280,7 @@
 - `distinguish`  <br> to see, hear, etc. the difference between two things or people: Some people can't distinguish between me and my twin sister
 - `trademarks`  <br> علامت‌های تجاری
 - `appear (verb)`  /əˈpɪr/ <br> 1. to seem: She appears to be very happy at her new school - It appears that I was wrong <br> 2. to suddenly be seen; to come into sight: The sun suddenly appeared from behind a cloud - We waited for an hour but he didn't appear (OPPOSITE: disappear)
-- `aware`  <br> آگاه
+- `aware (adjective)`  /əˈwer/ <br> If you are aware of something, you know about it: He's not aware of the problem - I was aware that somebody was watching me (OPPOSITE: unaware) - آگاه
 - `caps`  <br> مخفف Capital letters
 - `recognizing`  <br> درک کردن
 - `importance`  <br> اهمیت
@@ -747,7 +747,7 @@
 - `brought back`  <br> دوباره زنده کردن، احیا کردن
 ---
 
-### Part 1: Core PyTorch (766 words)
+### Part 1: Core PyTorch (773 words)
 - `gain`  /ɡeɪn/ <br> 1. to get something that you want or need: I gained useful experience from that job <br> 2. to get more of something: I have gained weight recently
 - `work out`  <br> to find a solution to a problem or understand how something works
 - `relate`  /rɪˈleɪt/ <br> 1. to show or to make a connection between two or more things: I found it difficult to relate the two ideas in my mind <br> 2. relate to somebody or something to be connected to somebody or something: We don't need to listen to this, as it doesn't relate to our situation
@@ -1464,7 +1464,7 @@
 - `interpretable (adjective)`  /ɪnˈtɜːrprətəbl/ <br> capable of being understood; If something is interpretable, it is possible to find its meaning or possible to find a particular meaning in it: interpretable data - A simple model is more interpretable because people can see why it made a decision
 - `utilize (verb)`  /ˈjuːtəlaɪz/ <br> (formal) use
 
-#### Chapter 4: Real-world data representation using tensors (57 words)
+#### Chapter 4: Real-world data representation using tensors (64 words)
 - `central (adjective)`  /ˈsentrəl/ <br> 1. in or near the middle of a place: I live in central Berlin <br> 2. most important; main: Honesty is central to any friendship - She plays the central character Alexandra
 - `dexterity (noun)`  /dekˈster.ə.t̬i/ <br> skill in doing something, especially with your hands: Playing the piano needs a lot of finger dexterity - You need good manual dexterity to be a dentist
 - `appropriate (adjective)`  /əˈproʊ.pri.ət/ <br> suitable or right for a particular situation, person, etc.: Jeans and T-shirts are not appropriate for a job interview (OPPOSITE: inappropriate)
@@ -1522,6 +1522,13 @@
 - `consumption (noun)`  /kənˈsʌmpʃn/ <br> eating, drinking or using something: This car has a high fuel consumption (= it uses a lot of fuel)
 - `characterization (noun)`  /ˌkærəktərəˈzeɪʃn/ <br> 1. the way that a writer makes characters in a book or play seem real: The film is worth seeing for its fine characterizations <br> 2. (formal) the way in which somebody/something is described or defined
 - `sulfur (noun)`  /ˈsʌlfər/ <br> گوگرد <br> <img src='images/sulfur.jpg' alt='sulfur' width='200'>
+- `trajectory (noun)`  /trəˈdʒektəri/ <br> 1. the path of something that moves through the air or space: The ball followed a curved trajectory <br> 2. the path or direction of how something develops over time: we'll avoid introducing an additional library in our learning trajectory - Her career trajectory has been very successful
+- `prescribe (verb)`  /prɪˈskraɪb/ <br> 1. (of a doctor) to say that somebody must take a medicine: The doctor prescribed some tablets <br> 2. (formal) (of a person or an organization with authority) to say what should be done or how something should be done: The law prescribes the minimum age for driving - Police regulations prescribe that an officer's number must be clearly visible
+- `delimiter (noun)`  /dɪˈlɪmɪtər/ <br> (computing) a character, such as a comma or a semicolon, that separates one piece of data from the next: In a CSV file, the delimiter is a comma
+- `continuous (adjective)`  /kənˈtɪn.ju.əs/ <br> not stopping: a continuous line - a continuous noise
+- `ordinal (adjective)`  /ˈɔːrdənl/ <br> (math/statistics) having a clear order, but without a meaningful distance between the values: Small, medium, and large are ordinal values - Ordinal numbers show position in a list: first, second, third
+- `ratio (noun)`  /ˈreɪ.ʃi.oʊ/ <br> the relationship between two groups or amounts that expresses how much bigger one is than the other: The ratio of boys to girls in the class is 2 to 1 <br> `ratio scale` a measurement scale with a true zero point, so it makes sense to say one value is twice another: weight (10 kg is twice 5 kg) is on a ratio scale
+- `scale (noun)`  /skeɪl/ <br> 1. the size or level of something: It was not until morning that the full scale of the damage could be seen <br> 2. a set of levels or numbers used for measuring something: Their work is assessed on a scale from 1 to 10 <br> 3. `scales` (plural) (British) (American scale) a machine for showing how heavy people or things are: bathroom scales <br> 4. how distances are shown on a map: This map has a scale of one centimetre to ten kilometres <br> 5. one of the flat hard things that cover the body of animals like fish and snakes
 ---
 
 ---
