@@ -7478,6 +7478,36 @@
               "phonetic": "/skeɪl/",
               "mean_fa": "",
               "mean_en": "1. the size or level of something: It was not until morning that the full scale of the damage could be seen <br> 2. a set of levels or numbers used for measuring something: Their work is assessed on a scale from 1 to 10 <br> 3. `scales` (plural) (British) (American scale) a machine for showing how heavy people or things are: bathroom scales <br> 4. how distances are shown on a map: This map has a scale of one centimetre to ten kilometres <br> 5. one of the flat hard things that cover the body of animals like fish and snakes"
+            },
+            {
+              "word": "interval (noun)",
+              "phonetic": "/ˈɪntərvl/",
+              "mean_fa": "",
+              "mean_en": "a period of time or a space between two events or things: There was a short interval between the two lessons <br> `interval scale` a numerical measurement scale where values are ordered and the gaps between neighboring values are equal, but there is no true zero point: Celsius temperature is on an interval scale, so 20°C is not twice as hot as 10°C"
+            },
+            {
+              "word": "fluid ounce (noun)",
+              "phonetic": "/ˌfluːɪd ˈaʊns/",
+              "mean_fa": "",
+              "mean_en": "a unit for measuring the volume of a liquid, used in the US, about 30 milliliters: A small drink is 8 fluid ounces - (short form: fl oz)"
+            },
+            {
+              "word": "enumeration (noun)",
+              "phonetic": "/ɪˌnuːməˈreɪʃn/",
+              "mean_fa": "",
+              "mean_en": "the act of naming things one by one in a list; a list of this sort: Days of the week are an enumeration: Monday = 1, Tuesday = 2, and so on"
+            },
+            {
+              "word": "bear (verb)",
+              "phonetic": "/ber/",
+              "mean_fa": "",
+              "mean_en": "1. to be able to accept something unpleasant without complaining: I can't bear the noise - The pain was difficult to bear <br> 2. to carry or support the weight of something: The bridge cannot bear heavy trucks <br> 3. (formal) to show something; to carry something so that it can be seen: The letter bears her signature"
+            },
+            {
+              "word": "nominal (adjective)",
+              "phonetic": "/ˈnɑːmɪnl/",
+              "mean_fa": "",
+              "mean_en": "1. being something in name only, and not in reality: He is the nominal leader, but others make the decisions <br> 2. (of a sum of money) very small in amount; very small and much less than the normal cost or charge: There is only a nominal fee to join the club - We only pay a nominal rent <br> `nominal scale` a scale where the numbers are only names or labels, with no order: Water = 1, coffee = 2, soda = 3 are nominal values"
             }
           ]
         }
