@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1100**
+**Total words: 1102**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1100 words)](#section-1-1100-words)
+- [SECTION 1 (1102 words)](#section-1-1102-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -47,11 +47,11 @@
   - [Cinema (24 words)](#cinema-24-words)
   - [Tournament (20 words)](#tournament-20-words)
   - [Bank (30 words)](#bank-30-words)
-  - [Contacts (21 words)](#contacts-21-words)
+  - [Contacts (23 words)](#contacts-23-words)
 
 ---
 
-## SECTION 1 (1100 words)
+## SECTION 1 (1102 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1216,7 +1216,7 @@
 - `retro (adjective)`  /ˈret.roʊ/ <br> similar to styles, fashions, etc. from the past: retro clothes/music
 - `paycheck (noun)`  /ˈpeɪ.tʃek/ <br> (also `pay check`) the amount of money a person is paid monthly, weekly, etc., for their work
 
-### Contacts (21 words)
+### Contacts (23 words)
 - `assistant (noun)`  /əˈsɪstənt/ <br> a person who helps somebody in a more important position: Ms Dixon is not here today. Would you like to speak to her assistant?
 - `passion (noun)`  /ˈpæʃn/ <br> 1. a very strong feeling, usually of love, but sometimes of anger or hate: I admire the passion and commitment shown by the players <br> 2. something you love doing; a very strong feeling of liking something; a hobby, an activity, etc. that you like very much: Music is my passion
 - `shock (noun)`  /ʃɑːk/ <br> 1. a very bad surprise: The news of his death came as a shock to all of us <br> 2. a sudden pain when electricity goes through your body: Don't touch that wire _ you'll get an electric shock
@@ -1238,4 +1238,6 @@
 - `sightseeing (noun)`  /ˈsaɪtˌsiː.ɪŋ/ <br> the activity of visiting interesting buildings and places as a tourist: to go sightseeing - Did you have a chance to do any sightseeing?
 - `productivity (noun)`  /ˌprəʊdʌkˈtɪvəti/ <br> the rate at which a worker, a company or a country produces goods, and the amount produced, compared with how much time, work and money is needed to produce them: high/improved/increased productivity
 - `announcement (noun)`  /əˈnaʊns.mənt/ <br> important information that somebody tells a lot of people: Ladies and gentlemen, I'd like to make an announcement
+- `hear (verb)`  /hɪr/ <br> 1. to notice sounds with your ears: Can you hear that noise? - I heard somebody laughing in the next room <br> 2. to be told about something: Have you heard the news? <br> `hear from somebody` get a message from somebody; to get a letter or a phone call from somebody: Have you heard from your sister? <br> `hear from somebody or something` to know about somebody or something: Who is he? I've never heard of him <br> `will not hear of something` will not agree to something: My father wouldn't hear of me paying for the meal
+- `tiring (adjective)`  /ˈtaɪ.rɪŋ/ <br> making you feel tired: a tiring journey
 ---
