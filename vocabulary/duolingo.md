@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1110**
+**Total words: 1115**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1110 words)](#section-1-1110-words)
+- [SECTION 1 (1115 words)](#section-1-1115-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -48,11 +48,11 @@
   - [Tournament (20 words)](#tournament-20-words)
   - [Bank (30 words)](#bank-30-words)
   - [Contacts (23 words)](#contacts-23-words)
-  - [Outdoors (8 words)](#outdoors-8-words)
+  - [Outdoors (13 words)](#outdoors-13-words)
 
 ---
 
-## SECTION 1 (1110 words)
+## SECTION 1 (1115 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1242,7 +1242,7 @@
 - `hear (verb)`  /hɪr/ <br> 1. to notice sounds with your ears: Can you hear that noise? - I heard somebody laughing in the next room <br> 2. to be told about something: Have you heard the news? <br> `hear from somebody` get a message from somebody; to get a letter or a phone call from somebody: Have you heard from your sister? <br> `hear from somebody or something` to know about somebody or something: Who is he? I've never heard of him <br> `will not hear of something` will not agree to something: My father wouldn't hear of me paying for the meal
 - `tiring (adjective)`  /ˈtaɪ.rɪŋ/ <br> making you feel tired: a tiring journey
 
-### Outdoors (8 words)
+### Outdoors (13 words)
 - `wildlife (noun)`  /ˈwaɪld.laɪf/ <br> animals and plants in nature
 - `forecast (noun)`  /ˈfɔːr.kæst/ <br> a guess about the future; what somebody thinks will happen, based on the information that is available: The weather forecast said that it would rain today
 - `mountain range (noun)`  /ˈmaʊn.tən ˌreɪndʒ/ <br> one long chain of mountains; a group or line of mountains with a particular name
@@ -1251,4 +1251,9 @@
 - `survive (verb)`  /sərˈvaɪv/ <br> to continue to live in or after a difficult or dangerous time: Camels can survive for many days without water - Only one person survived the plane crash
 - `monsoon (noun)`  /mɑːnˈsuːn/ <br> the season when very heavy rain falls in Southern Asia
 - `pass (verb)`  /pæs/ <br> 1. to go by somebody or something: She passed me in the street - Do you pass any shops on your way to the station? <br> 2. to go or move in a particular direction: A plane passed overhead - The train passes through Oxford on its way to London <br> 3. to give something to somebody: Could you pass me the salt, please? <br> 4. (in some sports) to kick, hit or throw the ball to somebody on your team <br> 5. If time passes, it goes by: A week passed before his letter arrived <br> 6. to spend time: How did you pass the time in hospital? <br> 7. to do well enough in an examination or test: Did you pass your driving test? (OPPOSITE: fail) <br> `pass away` to die: The old man passed away in his sleep <br> `pass something on` to give or tell something to another person: Will you pass on a message to Mike for me? <br> `pass out` to suddenly become unconscious (SAME MEANING: faint)
+- `climate (noun)`  /ˈklaɪ.mət/ <br> the regular pattern of weather conditions of a particular place; the normal weather conditions of a place: Coffee will not grow in a cold climate - a mild/temperate/warm/wet climate
+- `whale (noun)`  /weɪl/ <br> a very big animal that lives in the sea and looks like a very big fish <br> <img src='images/whale.jpg' alt='whale' width='200'>
+- `tacky (adjective)`  /ˈtæki/ <br> (informal) cheap and of bad quality: That shirt looks tacky
+- `gust (noun)`  /ɡʌst/ <br> a sudden strong wind: A gust of wind blew his hat off
+- `migrate (verb)`  /ˈmaɪɡreɪt/ <br> 1. (used about animals and birds) to move from one part of the world to another every year <br> 2. (used about large numbers of people) to go to live and work in another place
 ---
