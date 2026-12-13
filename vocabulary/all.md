@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2585**
+**Total words: 2588**
 
 ## 📑 Table of Contents
 
@@ -24,8 +24,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (69 words)](#chapter-4-real-world-data-representation-using-tensors-69-words)
-- [Duolingo - Vocabulary (1115 words)](#duolingo---vocabulary-1115-words)
-  - [SECTION 1 (1115 words)](#section-1-1115-words)
+- [Duolingo - Vocabulary (1118 words)](#duolingo---vocabulary-1118-words)
+  - [SECTION 1 (1118 words)](#section-1-1118-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -69,7 +69,7 @@
     - [Tournament (20 words)](#tournament-20-words)
     - [Bank (30 words)](#bank-30-words)
     - [Contacts (23 words)](#contacts-23-words)
-    - [Outdoors (13 words)](#outdoors-13-words)
+    - [Outdoors (16 words)](#outdoors-16-words)
 - [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -1539,9 +1539,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1115 words)
+## Duolingo - Vocabulary (1118 words)
 
-### SECTION 1 (1115 words)
+### SECTION 1 (1118 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -2731,7 +2731,7 @@
 - `hear (verb)`  /hɪr/ <br> 1. to notice sounds with your ears: Can you hear that noise? - I heard somebody laughing in the next room <br> 2. to be told about something: Have you heard the news? <br> `hear from somebody` get a message from somebody; to get a letter or a phone call from somebody: Have you heard from your sister? <br> `hear from somebody or something` to know about somebody or something: Who is he? I've never heard of him <br> `will not hear of something` will not agree to something: My father wouldn't hear of me paying for the meal
 - `tiring (adjective)`  /ˈtaɪ.rɪŋ/ <br> making you feel tired: a tiring journey
 
-#### Outdoors (13 words)
+#### Outdoors (16 words)
 - `wildlife (noun)`  /ˈwaɪld.laɪf/ <br> animals and plants in nature
 - `forecast (noun)`  /ˈfɔːr.kæst/ <br> a guess about the future; what somebody thinks will happen, based on the information that is available: The weather forecast said that it would rain today
 - `mountain range (noun)`  /ˈmaʊn.tən ˌreɪndʒ/ <br> one long chain of mountains; a group or line of mountains with a particular name
@@ -2745,6 +2745,9 @@
 - `tacky (adjective)`  /ˈtæki/ <br> (informal) cheap and of bad quality: That shirt looks tacky
 - `gust (noun)`  /ɡʌst/ <br> a sudden strong wind: A gust of wind blew his hat off
 - `migrate (verb)`  /ˈmaɪɡreɪt/ <br> 1. (used about animals and birds) to move from one part of the world to another every year <br> 2. (used about large numbers of people) to go to live and work in another place
+- `sunshine (noun)`  /ˈsʌn.ʃaɪn/ <br> the light and heat from the sun: We sat outside in the sunshine
+- `resort (noun)`  /rɪˈzɔːrt/ <br> a place where a lot of people go on holiday: a popular seaside resort <br> `a last resort` the only person or thing left that can help: Nobody else will lend me the money, so I am asking you as a last resort
+- `torture (noun)`  /ˈtɔːrtʃər/ <br> something very painful or unpleasant: Waiting for the test result is torture
 ---
 
 ---
