@@ -1,6 +1,6 @@
 # Deep Learning with PyTorch - Vocabulary
 
-**Total words: 1242**
+**Total words: 1250**
 
 ## 📑 Table of Contents
 
@@ -11,11 +11,11 @@
 - [about this book (162 words)](#about-this-book-162-words)
 - [about the authors (22 words)](#about-the-authors-22-words)
 - [about the cover illustration (42 words)](#about-the-cover-illustration-42-words)
-- [Part 1: Core PyTorch (778 words)](#part-1-core-pytorch-778-words)
+- [Part 1: Core PyTorch (786 words)](#part-1-core-pytorch-786-words)
   - [Chapter 1: Introducing deep learning and the PyTorch Library (290 words)](#chapter-1-introducing-deep-learning-and-the-pytorch-library-290-words)
   - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
   - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
-  - [Chapter 4: Real-world data representation using tensors (69 words)](#chapter-4-real-world-data-representation-using-tensors-69-words)
+  - [Chapter 4: Real-world data representation using tensors (77 words)](#chapter-4-real-world-data-representation-using-tensors-77-words)
 
 ---
 
@@ -504,7 +504,7 @@
 - `brought back`  <br> دوباره زنده کردن، احیا کردن
 ---
 
-## Part 1: Core PyTorch (778 words)
+## Part 1: Core PyTorch (786 words)
 - `gain`  /ɡeɪn/ <br> 1. to get something that you want or need: I gained useful experience from that job <br> 2. to get more of something: I have gained weight recently
 - `work out`  <br> to find a solution to a problem or understand how something works
 - `relate`  /rɪˈleɪt/ <br> 1. to show or to make a connection between two or more things: I found it difficult to relate the two ideas in my mind <br> 2. relate to somebody or something to be connected to somebody or something: We don't need to listen to this, as it doesn't relate to our situation
@@ -1221,7 +1221,7 @@
 - `interpretable (adjective)`  /ɪnˈtɜːrprətəbl/ <br> capable of being understood; If something is interpretable, it is possible to find its meaning or possible to find a particular meaning in it: interpretable data - A simple model is more interpretable because people can see why it made a decision
 - `utilize (verb)`  /ˈjuːtəlaɪz/ <br> (formal) use
 
-### Chapter 4: Real-world data representation using tensors (69 words)
+### Chapter 4: Real-world data representation using tensors (77 words)
 - `central (adjective)`  /ˈsentrəl/ <br> 1. in or near the middle of a place: I live in central Berlin <br> 2. most important; main: Honesty is central to any friendship - She plays the central character Alexandra
 - `dexterity (noun)`  /dekˈster.ə.t̬i/ <br> skill in doing something, especially with your hands: Playing the piano needs a lot of finger dexterity - You need good manual dexterity to be a dentist
 - `appropriate (adjective)`  /əˈproʊ.pri.ət/ <br> suitable or right for a particular situation, person, etc.: Jeans and T-shirts are not appropriate for a job interview (OPPOSITE: inappropriate)
@@ -1291,4 +1291,12 @@
 - `enumeration (noun)`  /ɪˌnuːməˈreɪʃn/ <br> the act of naming things one by one in a list; a list of this sort: Days of the week are an enumeration: Monday = 1, Tuesday = 2, and so on
 - `bear (verb)`  /ber/ <br> 1. to be able to accept something unpleasant without complaining: I can't bear the noise - The pain was difficult to bear <br> 2. to carry or support the weight of something: The bridge cannot bear heavy trucks <br> 3. (formal) to show something; to carry something so that it can be seen: The letter bears her signature
 - `nominal (adjective)`  /ˈnɑːmɪnl/ <br> 1. being something in name only, and not in reality: He is the nominal leader, but others make the decisions <br> 2. (of a sum of money) very small in amount; very small and much less than the normal cost or charge: There is only a nominal fee to join the club - We only pay a nominal rent <br> `nominal scale` a scale where the numbers are only names or labels, with no order: Water = 1, coffee = 2, soda = 3 are nominal values
+- `regression (noun)`  /rɪˈɡreʃn/ <br> (statistics/machine learning) a type of task where a model predicts a continuous number, such as a price, temperature, or score, rather than a category: A regression model can predict the price of a house from its size
+- `analyze (verb)`  /ˈænlˌaɪz/ <br> to look at or think about the different parts of something carefully so that you can understand it: They will analyze the statistics
+- `analysis (noun)`  /əˈnæləsɪs/ <br> the process of carefully examining the different parts of something: Some samples of the water were sent to a laboratory for analysis
+- `ground truth (noun)`  /ˈɡraʊnd ˌtruːθ/ <br> (machine learning) ground truth data, refers to verified, true data used for training, validating and testing artificial intelligence (AI) models: The ground truth for this photo is 'cat', so a model that says 'dog' is wrong
+- `assign (verb)`  /əˈsaɪn/ <br> 1. to give someone a job or a piece of work to do: The teacher assigned us a long essay <br> 2. to give a value, name, or label to something: assigning an integer number to each string - In programming, `x = 5` assigns the value 5 to x
+- `one-hot (adjective)`  /ˌwʌn ˈhɑːt/ <br> (computing) describing a way of writing a label as a list of numbers where exactly one number is 1 (the 'hot' one) and all the others are 0: In a one-hot encoding with 3 colors, red is (1, 0, 0), green is (0, 1, 0), and blue is (0, 0, 1)
+- `purely (adverb)`  /ˈpjʊrli/ <br> only or completely: He doesn't like his job _ he does it purely for the money
+- `incidental (adjective)`  /ˌɪn.sɪˈden.t̬əl/ <br> happening as a small, less important part of something else, not the main thing: The shop's main job is selling books; the coffee they sell is incidental
 ---
