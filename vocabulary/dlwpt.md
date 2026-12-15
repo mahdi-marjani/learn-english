@@ -156,7 +156,7 @@
 - `kids-of-the-80s`  <br> کودکان دهه ۸۰ میلادی
 - `mind (noun)`  <br> the part of you that thinks and remembers: He has a very quick mind <br> `be or go out of your mind` to be or become mad or very worried: Where were you? I was going out of my mind with worry <br> `change your mind` to have an idea, then decide to do something different: I planned a holiday in France and then changed my mind and went to Italy <br> `have something on your mind` to be worried about something: I've got a lot on my mind at the moment <br> `make up your mind` to decide something: Shall I buy the blue shirt or the red one? I can't make up my mind - ذهن
 - `horizon`  <br> افق
-- `overnight`  <br> یک شبه
+- `overnight (adjective, adverb)`  /ˌoʊvərˈnaɪt/ <br> for or during the night: an overnight journey - They stayed at our house overnight
 - `getting our hands dirty`  <br> کار عملی کردن ، به‌جای فقط مطالعه تئوری
 - `venerable`  <br> محترم
 - `precursor`  /priːˈkɜːr.sər/ <br> a person or thing that comes before another of the same kind - پیش‌کسوت
