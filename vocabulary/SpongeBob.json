@@ -1018,6 +1018,179 @@
               "mean_en": "1. to quickly take something in your hand(s) and hold it firmly: Claire grasped my arm to stop herself from falling <br> 2. to understand something: He couldn't grasp what I was saying"
             }
           ]
+        },
+        {
+          "heading": "E7",
+          "words": [
+            {
+              "word": "swear (verb)",
+              "phonetic": "/swer/",
+              "mean_fa": "",
+              "mean_en": "1. to say bad words: Don't swear at your mother <br> 2. to make a serious promise: He swears that he is telling the truth"
+            },
+            {
+              "word": "saucer (noun)",
+              "phonetic": "/ˈsɑː.sər/",
+              "mean_fa": "",
+              "mean_en": "a small round plate that you put under a cup <br> <img src='images/saucer.jpg' alt='saucer' width='200'>"
+            },
+            {
+              "word": "blasted (adjective)",
+              "phonetic": "/ˈblæstɪd/",
+              "mean_fa": "لعنتی، کوفتی (برای ابراز عصبانیت یا کلافگی)",
+              "mean_en": "(informal) used to show that you are annoyed: I can't open this blasted door!"
+            },
+            {
+              "word": "barnacle head",
+              "phonetic": "/ˈbɑːrnəkl hed/",
+              "mean_fa": "کله‌پوک، احمق (فحش شوخ و قدیمی دریایی). barnacle یعنی صدفک کوچکی که به صخره و بدنه کشتی می‌چسبد",
+              "mean_en": "a silly or stupid person (a funny old-fashioned sea insult)"
+            },
+            {
+              "word": "acquaintance (noun)",
+              "phonetic": "/əˈkweɪntəns/",
+              "mean_fa": "",
+              "mean_en": "a person that you know a little but who is not a close friend"
+            },
+            {
+              "word": "invertebrate (noun)",
+              "phonetic": "/ɪnˈvɜːrtɪbrət/",
+              "mean_fa": "",
+              "mean_en": "any animal with no backbone, for example a worm"
+            },
+            {
+              "word": "compartment (noun)",
+              "phonetic": "/kəmˈpɑːrt.mənt/",
+              "mean_fa": "",
+              "mean_en": "1. one of the sections which a part of a train (called a carriage) is divided into: He found an empty first-class compartment <br> 2. a separate part inside a box, bag or other container: The suitcase had a secret compartment at the back"
+            },
+            {
+              "word": "booster seat (noun)",
+              "phonetic": "/ˈbuːstər siːt/",
+              "mean_fa": "",
+              "mean_en": "a seat for a young child, used in a car, at a table, etc. that raises him or her to a higher level <br> <img src='images/booster-seat.jpg' alt='booster-seat' width='200'>"
+            },
+            {
+              "word": "tender (adjective)",
+              "phonetic": "/ˈtendər/",
+              "mean_fa": "",
+              "mean_en": "1. kind, gentle and loving: a tender look <br> 2. Tender meat is soft and easy to cut or bite (OPPOSITE: tough) <br> 3. If a part of your body is tender, it hurts when you touch it (SAME MEANING: sore)"
+            },
+            {
+              "word": "bet (verb)",
+              "phonetic": "/bet/",
+              "mean_fa": "",
+              "mean_en": "to risk money on a race or a game by saying what the result will be. If you are right, you win money: I bet you $5 that our team will win <br> `I bet` (informal) I am sure: I bet it will rain tomorrow - I bet you can't climb that tree"
+            },
+            {
+              "word": "hand-deliver (verb)",
+              "phonetic": "/ˈhænd dɪˈlɪv ər/",
+              "mean_fa": "",
+              "mean_en": "deliver something personally by hand"
+            },
+            {
+              "word": "weak-minded (adjective)",
+              "phonetic": "/ˌwiːkˈmaɪn.dɪd/",
+              "mean_fa": "",
+              "mean_en": "stupid; having or indicating a weak mind"
+            },
+            {
+              "word": "swine (noun)",
+              "phonetic": "/swaɪn/",
+              "mean_fa": "",
+              "mean_en": "1. (informal) an unpleasant person <br> 2. (old use or specialist) pig: swine fever (= a disease of pigs)"
+            },
+            {
+              "word": "grand (adjective)",
+              "phonetic": "/ɡrænd/",
+              "mean_fa": "",
+              "mean_en": "very big, important or rich: They live in a grand house in the centre of London"
+            },
+            {
+              "word": "shut (verb)",
+              "phonetic": "/ʃʌt/",
+              "mean_fa": "",
+              "mean_en": "to close something; to become closed: The door shut behind me - Could you shut the door? - I can't shut my suitcase—it's too full <br> `shut down` to close and stop working; to make something close and stop working (SAME MEANING: close down): The factory shut down last year <br> `shut up` (informal) to stop talking: Shut up and listen"
+            },
+            {
+              "word": "mouth (noun)",
+              "phonetic": "/maʊθ/",
+              "mean_fa": "",
+              "mean_en": "1. the part of your face below your nose that you use for eating and speaking: Open your mouth, please <br> 2. the place where a river goes into the sea: the mouth of the Thames"
+            },
+            {
+              "word": "mediocre (adjective)",
+              "phonetic": "/ˌmiː.diˈoʊ.kər/",
+              "mean_fa": "",
+              "mean_en": "not very good; of only average standard: a mediocre musician/talent/performance - I thought the play was only mediocre"
+            },
+            {
+              "word": "pretentious (adjective)",
+              "phonetic": "/prɪˈten.ʃəs/",
+              "mean_fa": "",
+              "mean_en": "trying to appear or sound more important or clever than you are, especially in matters of art and literature: He's so pretentious"
+            },
+            {
+              "word": "insignificant (adjective)",
+              "phonetic": "/ˌɪnsɪɡˈnɪfɪkənt/",
+              "mean_fa": "",
+              "mean_en": "of little value or importance: an insignificant detail (OPPOSITE: significant)"
+            },
+            {
+              "word": "protozoan (noun)",
+              "phonetic": "/ˌproʊ.t̬əˈzoʊ.ən/",
+              "mean_fa": "تک‌یاخته‌ای",
+              "mean_en": "a very small living thing, usually with only one cell, that can only be seen under a microscope"
+            },
+            {
+              "word": "takeout (noun)",
+              "phonetic": "/ˈteɪkaʊt/",
+              "mean_fa": "",
+              "mean_en": "1. a restaurant that sells hot food that you take out with you to eat somewhere else: a Chinese takeout <br> 2. food that you buy at this kind of restaurant: Let's have a takeout tonight"
+            },
+            {
+              "word": "brace yourself (verb)",
+              "phonetic": "/breɪs jɔːrˈself/",
+              "mean_fa": "",
+              "mean_en": "to prepare yourself for something unpleasant or difficult that is going to happen: Brace yourself for some bad news"
+            },
+            {
+              "word": "reveal (verb)",
+              "phonetic": "/rɪˈviːl/",
+              "mean_fa": "",
+              "mean_en": "to tell something that was a secret or show something that was hidden: She refused to reveal any names to the police"
+            },
+            {
+              "word": "piggy (noun)",
+              "phonetic": "/ˈpɪɡi/",
+              "mean_fa": "",
+              "mean_en": "a child’s word for a pig"
+            },
+            {
+              "word": "juicy (adjective)",
+              "phonetic": "/ˈdʒuː.si/",
+              "mean_fa": "",
+              "mean_en": "Juicy foods contain a lot of juice and are enjoyable to eat: I had a nice juicy steak with a baked potato and salad - big juicy tomatoes"
+            },
+            {
+              "word": "scrumptious (adjective)",
+              "phonetic": "/ˈskrʌmp.ʃəs/",
+              "mean_fa": "",
+              "mean_en": "tasting very good (SAME MEANING: delicious)"
+            },
+            {
+              "word": "steam (noun)",
+              "phonetic": "/stiːm/",
+              "mean_fa": "",
+              "mean_en": "the gas that water becomes when it gets very hot: There was steam coming from my coffee"
+            },
+            {
+              "word": "steamy (adjective)",
+              "phonetic": "/ˈstiːmi/",
+              "mean_fa": "",
+              "mean_en": "full of steam; covered with steam: a steamy bathroom - steamy summer weather"
+            }
+          ]
         }
       ]
     }

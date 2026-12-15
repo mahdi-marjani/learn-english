@@ -1,19 +1,20 @@
 # SpongeBob SquarePants - Vocabulary
 
-**Total words: 165**
+**Total words: 193**
 
 ## 📑 Table of Contents
 
-- [S1 (165 words)](#s1-165-words)
+- [S1 (193 words)](#s1-193-words)
   - [E1 (68 words)](#e1-68-words)
   - [E3 (29 words)](#e3-29-words)
   - [E4 (20 words)](#e4-20-words)
   - [E5 (36 words)](#e5-36-words)
   - [E6 (12 words)](#e6-12-words)
+  - [E7 (28 words)](#e7-28-words)
 
 ---
 
-## S1 (165 words)
+## S1 (193 words)
 
 ### E1 (68 words)
 - `aye`  /aɪ/ <br> another word for 'yes'
@@ -189,4 +190,34 @@
 - `fix (verb)`  /fɪks/ <br> 1. to put something in a place so that it will not move: We fixed the shelf to the wall <br> 2. to decide a date or an amount for something (SAME MEANING: set): They've fixed a date for the wedding <br> 3. to repair something: The light isn't working _ can you fix it? <br> `fix somebody up (with something)` (informal) to arrange for someone to have something; to provide someone with something: I'll fix you up with a place to stay
 - `specimen (noun)`  /ˈspes.ə.mɪn/ <br> 1. one example of a group of things: specimens of different types of rock <br> 2. a small amount or part of something that shows what the rest is like (SAME MEANING: sample): The doctor took a specimen of blood for testing
 - `grasp (verb)`  /ɡræsp/ <br> 1. to quickly take something in your hand(s) and hold it firmly: Claire grasped my arm to stop herself from falling <br> 2. to understand something: He couldn't grasp what I was saying
+
+### E7 (28 words)
+- `swear (verb)`  /swer/ <br> 1. to say bad words: Don't swear at your mother <br> 2. to make a serious promise: He swears that he is telling the truth
+- `saucer (noun)`  /ˈsɑː.sər/ <br> a small round plate that you put under a cup <br> <img src='images/saucer.jpg' alt='saucer' width='200'>
+- `blasted (adjective)`  /ˈblæstɪd/ <br> (informal) used to show that you are annoyed: I can't open this blasted door! - لعنتی، کوفتی (برای ابراز عصبانیت یا کلافگی)
+- `barnacle head`  /ˈbɑːrnəkl hed/ <br> a silly or stupid person (a funny old-fashioned sea insult) - کله‌پوک، احمق (فحش شوخ و قدیمی دریایی). barnacle یعنی صدفک کوچکی که به صخره و بدنه کشتی می‌چسبد
+- `acquaintance (noun)`  /əˈkweɪntəns/ <br> a person that you know a little but who is not a close friend
+- `invertebrate (noun)`  /ɪnˈvɜːrtɪbrət/ <br> any animal with no backbone, for example a worm
+- `compartment (noun)`  /kəmˈpɑːrt.mənt/ <br> 1. one of the sections which a part of a train (called a carriage) is divided into: He found an empty first-class compartment <br> 2. a separate part inside a box, bag or other container: The suitcase had a secret compartment at the back
+- `booster seat (noun)`  /ˈbuːstər siːt/ <br> a seat for a young child, used in a car, at a table, etc. that raises him or her to a higher level <br> <img src='images/booster-seat.jpg' alt='booster-seat' width='200'>
+- `tender (adjective)`  /ˈtendər/ <br> 1. kind, gentle and loving: a tender look <br> 2. Tender meat is soft and easy to cut or bite (OPPOSITE: tough) <br> 3. If a part of your body is tender, it hurts when you touch it (SAME MEANING: sore)
+- `bet (verb)`  /bet/ <br> to risk money on a race or a game by saying what the result will be. If you are right, you win money: I bet you $5 that our team will win <br> `I bet` (informal) I am sure: I bet it will rain tomorrow - I bet you can't climb that tree
+- `hand-deliver (verb)`  /ˈhænd dɪˈlɪv ər/ <br> deliver something personally by hand
+- `weak-minded (adjective)`  /ˌwiːkˈmaɪn.dɪd/ <br> stupid; having or indicating a weak mind
+- `swine (noun)`  /swaɪn/ <br> 1. (informal) an unpleasant person <br> 2. (old use or specialist) pig: swine fever (= a disease of pigs)
+- `grand (adjective)`  /ɡrænd/ <br> very big, important or rich: They live in a grand house in the centre of London
+- `shut (verb)`  /ʃʌt/ <br> to close something; to become closed: The door shut behind me - Could you shut the door? - I can't shut my suitcase—it's too full <br> `shut down` to close and stop working; to make something close and stop working (SAME MEANING: close down): The factory shut down last year <br> `shut up` (informal) to stop talking: Shut up and listen
+- `mouth (noun)`  /maʊθ/ <br> 1. the part of your face below your nose that you use for eating and speaking: Open your mouth, please <br> 2. the place where a river goes into the sea: the mouth of the Thames
+- `mediocre (adjective)`  /ˌmiː.diˈoʊ.kər/ <br> not very good; of only average standard: a mediocre musician/talent/performance - I thought the play was only mediocre
+- `pretentious (adjective)`  /prɪˈten.ʃəs/ <br> trying to appear or sound more important or clever than you are, especially in matters of art and literature: He's so pretentious
+- `insignificant (adjective)`  /ˌɪnsɪɡˈnɪfɪkənt/ <br> of little value or importance: an insignificant detail (OPPOSITE: significant)
+- `protozoan (noun)`  /ˌproʊ.t̬əˈzoʊ.ən/ <br> a very small living thing, usually with only one cell, that can only be seen under a microscope - تک‌یاخته‌ای
+- `takeout (noun)`  /ˈteɪkaʊt/ <br> 1. a restaurant that sells hot food that you take out with you to eat somewhere else: a Chinese takeout <br> 2. food that you buy at this kind of restaurant: Let's have a takeout tonight
+- `brace yourself (verb)`  /breɪs jɔːrˈself/ <br> to prepare yourself for something unpleasant or difficult that is going to happen: Brace yourself for some bad news
+- `reveal (verb)`  /rɪˈviːl/ <br> to tell something that was a secret or show something that was hidden: She refused to reveal any names to the police
+- `piggy (noun)`  /ˈpɪɡi/ <br> a child’s word for a pig
+- `juicy (adjective)`  /ˈdʒuː.si/ <br> Juicy foods contain a lot of juice and are enjoyable to eat: I had a nice juicy steak with a baked potato and salad - big juicy tomatoes
+- `scrumptious (adjective)`  /ˈskrʌmp.ʃəs/ <br> tasting very good (SAME MEANING: delicious)
+- `steam (noun)`  /stiːm/ <br> the gas that water becomes when it gets very hot: There was steam coming from my coffee
+- `steamy (adjective)`  /ˈstiːmi/ <br> full of steam; covered with steam: a steamy bathroom - steamy summer weather
 ---

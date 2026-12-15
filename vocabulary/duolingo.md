@@ -526,7 +526,7 @@
 - `surprised (adjective)`  <br> If you are surprised, you feel or show surprise: I was surprised to see Tim yesterday _ I thought he was in Canada
 - `surprising (adjective)`  /sərˈpraɪzɪŋ/ <br> If something is surprising, it makes you feel surprise: The news was surprising
 - `embassy`  /ˈem.bə.si/ <br> a group of people whose job is to speak and act for their government in another country, or the building where they work: To get a visa, you should apply to the American embassy
-- `goodness (noun)`  /ˈɡʊd.nəs/ <br> 1. the part of something, especially of food, that is good for health: Don't cook vegetables for too long - they'll lose all their goodness <br> 2. the personal quality of being morally good: Mother Teresa's goodness is an example to us all
+- `goodness (noun)`  /ˈɡʊd.nəs/ <br> 1. the part of something, especially of food, that is good for health: Don't cook vegetables for too long _ they'll lose all their goodness <br> 2. the personal quality of being morally good: Mother Teresa's goodness is an example to us all
 - `goodness (exclamation)`  /ˈɡʊd.nəs/ <br> used to express any strong emotion, especially surprise: Goodness! How did you manage to get here so quickly?
 - `raffle`  /ˈræf.əl/ <br> an activity in which people buy tickets with different numbers, some of which are later chosen to win prizes, that is organized in order to make money for a good social purpose: I have never won anything in a raffle
 - `spare (adjective)`  /sper/ <br> 1. extra; if something is spare, you do not use or need it all the time: a spare key/tyre - Do you have a spare pen? - You can stay with us tonight. We've got a spare room <br> 2. Spare time is time when you are not working: What do you do in your spare time?
