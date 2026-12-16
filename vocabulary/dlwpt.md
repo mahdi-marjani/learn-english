@@ -236,7 +236,7 @@
 - `excerpt`  <br> گزیده، بخش کوتاهی از متن
 - `hugely`  <br> بسیار
 - `appreciate`  /əˈpriːʃieɪt/ <br> 1. to enjoy something or understand how good somebody or something is: Van Gogh's paintings were only appreciate after his death - My boss doesn't appreciate me <br> 2. to understand that a situation is difficult: I appreciate your problem, but I can't help you <br> 3. to be grateful for something that somebody has done for you: Thank you for your help. I appreciate it
-- `delicate`  <br> حساس
+- `delicate (adjective)`  /ˈdelɪkət/ <br> 1. If something is delicate, you can break or damage it very easily: I've got delicate skin, so I use special soap <br> 2. light and pleasant; not strong: delicate colors like pale pink and pale blue - The food had a delicate flavour
 - `respective`  /rɪˈspɛktɪv/ <br> belonging or relating separately to each of two or more people or things: they chatted about their respective childhoods
 - `reaching out`  <br> ارتباط گرفتن
 - `we'd`  <br> we had یا we would

@@ -1,20 +1,20 @@
 # SpongeBob SquarePants - Vocabulary
 
-**Total words: 193**
+**Total words: 204**
 
 ## 📑 Table of Contents
 
-- [S1 (193 words)](#s1-193-words)
+- [S1 (204 words)](#s1-204-words)
   - [E1 (68 words)](#e1-68-words)
   - [E3 (29 words)](#e3-29-words)
   - [E4 (20 words)](#e4-20-words)
   - [E5 (36 words)](#e5-36-words)
   - [E6 (12 words)](#e6-12-words)
-  - [E7 (28 words)](#e7-28-words)
+  - [E7 (39 words)](#e7-39-words)
 
 ---
 
-## S1 (193 words)
+## S1 (204 words)
 
 ### E1 (68 words)
 - `aye`  /aɪ/ <br> another word for 'yes'
@@ -191,7 +191,7 @@
 - `specimen (noun)`  /ˈspes.ə.mɪn/ <br> 1. one example of a group of things: specimens of different types of rock <br> 2. a small amount or part of something that shows what the rest is like (SAME MEANING: sample): The doctor took a specimen of blood for testing
 - `grasp (verb)`  /ɡræsp/ <br> 1. to quickly take something in your hand(s) and hold it firmly: Claire grasped my arm to stop herself from falling <br> 2. to understand something: He couldn't grasp what I was saying
 
-### E7 (28 words)
+### E7 (39 words)
 - `swear (verb)`  /swer/ <br> 1. to say bad words: Don't swear at your mother <br> 2. to make a serious promise: He swears that he is telling the truth
 - `saucer (noun)`  /ˈsɑː.sər/ <br> a small round plate that you put under a cup <br> <img src='images/saucer.jpg' alt='saucer' width='200'>
 - `blasted (adjective)`  /ˈblæstɪd/ <br> (informal) used to show that you are annoyed: I can't open this blasted door! - لعنتی، کوفتی (برای ابراز عصبانیت یا کلافگی)
@@ -218,6 +218,17 @@
 - `piggy (noun)`  /ˈpɪɡi/ <br> a child’s word for a pig
 - `juicy (adjective)`  /ˈdʒuː.si/ <br> Juicy foods contain a lot of juice and are enjoyable to eat: I had a nice juicy steak with a baked potato and salad - big juicy tomatoes
 - `scrumptious (adjective)`  /ˈskrʌmp.ʃəs/ <br> tasting very good (SAME MEANING: delicious)
-- `steam (noun)`  /stiːm/ <br> the gas that water becomes when it gets very hot: There was steam coming from my coffee
+- `steam (noun)`  /stiːm/ <br> the gas that water becomes when it gets very hot: There was steam coming from my coffee <br> <img src='images/steam.jpg' alt='steam' width='200'>
 - `steamy (adjective)`  /ˈstiːmi/ <br> full of steam; covered with steam: a steamy bathroom - steamy summer weather
+- `pickle (noun)`  /ˈpɪkl/ <br> a vegetable or fruit in vinegar or in salty water, especially a cucumber: Have some pickles with your sandwich <br> <img src='images/pickle.jpg' alt='pickle' width='200'>
+- `cucumber (noun)`  /ˈkjuːkʌmbər/ <br> a long, thin, pale green vegetable with dark green skin, usually eaten uncooked in salads <br> <img src='images/cucumber.jpg' alt='cucumber' width='200'>
+- `lettuce (noun)`  /ˈletɪs/ <br> a plant with large, green leaves, eaten uncooked in salads <br> <img src='images/lettuce.jpg' alt='lettuce' width='200'>
+- `evil (adjective)`  /ˈiːvl/ <br> morally bad and cruel: an evil person
+- `morally (adverb)`  /ˈmɔːrəli/ <br> according to principles of good behaviour and what is considered to be right or wrong: to act morally - morally right/wrong/justified/unacceptable - He felt morally responsible for the accident
+- `cruel (adjective)`  /ˈkruːəl/ <br> A person who is cruel is unkind and likes to hurt other people or animals: I think it's cruel to keep animals in cages
+- `stink (verb)`  /stɪŋk/ <br> 1. to have a very bad smell: The garbage stinks <br> 2. (informal) to be very bad, unpleasant, or unfair: This situation stinks - ‘What do you think of the idea?’ ‘I think it stinks.’
+- `unfair (adjective)`  /ʌnˈfer/ <br> Something that is unfair does not treat people in the same way or in the right way: It was unfair to give chocolates to some of the children and not to the others (OPPOSITE: fair)
+- `freak (noun)`  /friːk/ <br> 1. (disapproving) a person who is considered to be unusual because of the way they behave, look or think <br> 2. (informal) a person with a very strong interest in a particular subject: a computer freak - a jazz freak
+- `settle (verb)`  /ˈsetl/ <br> 1. to decide something after talking with somebody; to end a discussion or an argument: That's settled then, we'll go on Monday - Have you settled your argument with Tom? <br> 2. to go to live in a new place and stay there: Ruth left England and settled in America <br> 3. to come down and rest somewhere: The bird settled on a branch <br> 4. to pay something: Have you settled your bill? <br> `settle down` 1. to sit down or lie down so that you are comfortable: I settled down in front of the television <br> 2. to become calm and quiet: The children settled down and went to sleep <br> 3. to begin to have a calm life in one place: When are you going to get married and settle down? <br> `settle in` to start to feel happy in a new place: We only moved to this flat last week and we haven't settled in yet <br> `settle for something` to accept something that is not exactly what you want but is the best that is available: There's no coffee, so I'll settle for a cup of tea
+- `fries (noun)`  /fraɪz/ <br> long thin pieces of fried potato <br> <img src='images/fries.jpg' alt='fries' width='200'>
 ---
