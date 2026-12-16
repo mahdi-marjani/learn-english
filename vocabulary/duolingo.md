@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1124**
+**Total words: 1132**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1124 words)](#section-1-1124-words)
+- [SECTION 1 (1132 words)](#section-1-1132-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -49,10 +49,11 @@
   - [Bank (30 words)](#bank-30-words)
   - [Contacts (23 words)](#contacts-23-words)
   - [Outdoors (22 words)](#outdoors-22-words)
+  - [Dinner (8 words)](#dinner-8-words)
 
 ---
 
-## SECTION 1 (1124 words)
+## SECTION 1 (1132 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -110,7 +111,7 @@
 - `push`  /pʊʃ/ <br> 1. to use force to move somebody or something forward or away from you: The car broke down so we had to push it to a garage - He pushed me over <br> <img src='images/push.jpg' alt='push' width='200'> <br> 2. to press something with your finger: Push the red button to stop the bus <br> `push through` If you push through things that are blocking your way or push your way through them, you use force in order to move past them: Lin pushes through some thick bushes - She pushed through the crowd to get to the front - The crowd was so dense that it took her a while to push through <br> <img src='images/push-through.jpg' alt='push-through' width='200'>
 - `dessert`  /dɪˈzɜːrt/ <br> sweet food eaten at the end of a meal: We had ice cream for dessert - dessert spoon
 - `sour`  /ˈsaʊər/ <br> 1. with a sharp taste like a lemon: If it's too sour, put some sugar in it <br> 2. Sour milk tastes bad because it is not fresh: This milk has gone sour
-- `flavor`  /ˈfleɪvər/ <br> (American) (British flavour) the taste of food: They sell 20 different flavors of ice cream <br> <img src='images/flavor.jpg' alt='flavor' width='200'>
+- `flavor`  /ˈfleɪvər/ <br> (American) (British `flavour`) the taste of food: They sell 20 different flavors of ice cream <br> <img src='images/flavor.jpg' alt='flavor' width='200'>
 - `coconut`  /ˈkoʊkənʌt/ <br> <br> <img src='images/coconut.jpg' alt='coconut' width='200'>
 - `yogurt`  /ˈjoʊɡərt/ <br> (also `yoghurt`) a thick liquid food made from milk: strawberry yogurt - Do you want a yogurt?
 - `beverage`  /ˈbevərɪdʒ/ <br> a drink, especially one that is not water (like tea, coffee, juice, or soda): Hot beverages are served in the café
@@ -192,7 +193,7 @@
 ### Chores (39 words)
 - `chore`  /tʃɔːr/ <br> a routine task, especially a household one
 - `regular`  /ˈrɛ.gjʊ.lər/ <br> 1. happening again and again with the same amount of space or time between: a regular heartbeat - A light flashed at regular intervals (OPPOSITE: irregular) <br> 2. going somewhere or doing something often: I've never seen him before _ he's not one of my regular customers <br> 3. usual: Who is your regular doctor?
-- `garbage`  /ˈɡɑːr.bɪdʒ/ <br> (British: rubbish) - زباله
+- `garbage`  /ˈɡɑːr.bɪdʒ/ <br> (British `rubbish`) - زباله
 - `messy`  /ˈmes.i/ <br> 1. untidy or dirty: a messy kitchen <br> 2. Painting is a messy job
 - `untidy`  /ʌnˈtaɪ.di/ <br> not tidy; not with everything in the right place (SAME MEANING: messy): Your room is always so untidy
 - `dirty`  /dɜr:ti/ <br> not clean: Your hands are dirty _ go and wash them (OPPOSITE: clean)
@@ -406,7 +407,7 @@
 - `mad`  /mæd/ <br> 1. ill in your mind (SAME MEANING: crazy) <br> 2. (British, informal) very stupid (SAME MEANING: crazy): I think you're mad to go out in this snow <br> 3. (American, informal) very angry: He was mad at me for losing his watch <br> `mad about somebody or something` (informal) liking somebody or something very much: Mina is mad about computer games - He's mad about her <br> `drive somebody mad` to make somebody very angry: This noise is driving me mad <br> `go mad` (British, informal) 1. to become ill in your mind: He went mad and killed himself <br> 2. to become very angry: He went mad and killed himself - Mum will go mad when she finds out what you did at school <br> `like mad` (informal) very hard, fast, much, etc.: I had to run like mad to catch the bus
 - `bakery`  /ˈbeɪ.kɜ.ri/ <br> a place where bread and cakes are made and often sold <br> <img src='images/bakery.jpg' alt='bakery' width='200'>
 - `burn (verb)`  /bɜrn/ <br> 1. to make flames and heat; to be on fire: Paper burns easily - She escaped from the burning building <br> 2. to harm or destroy somebody or something with fire or heat: I burnt my fingers on a match - We burned the wood on the fire <br> `burn down; burn something down` to burn, or to make a building burn, until there is nothing left: Their house burnt down
-- `garden (noun)`  /ˈɡɑːr.dən/ <br> 1. (British) (American yard) a piece of land by your house where you can grow flowers, fruit, and vegetables: Let's have lunch in the garden <br> <img src='images/garden.jpg' alt='garden' width='200'> <br> 2. gardens (plural) a public park: Kensington Gardens
+- `garden (noun)`  /ˈɡɑːr.dən/ <br> 1. (British) (American `yard`) a piece of land by your house where you can grow flowers, fruit, and vegetables: Let's have lunch in the garden <br> <img src='images/garden.jpg' alt='garden' width='200'> <br> 2. gardens (plural) a public park: Kensington Gardens
 - `fountain`  /ˈfaʊn.tən/ <br> a structure, often placed in gardens and parks, that shoots up water into the air and then it falls down again <br> <img src='images/fountain.jpg' alt='fountain' width='200'>
 - `shiny`  /ˈʃaɪ.ni/ <br> bright and smooth in a way that reflects light <br> <img src='images/shiny.jpg' alt='shiny' width='200'>
 - `jewelry`  /ˈdʒuːl.ri/ <br> objects such as necklaces, bracelets or rings, typically made from valuable metals such as gold and silver, that we wear as decoration <br> <img src='images/jewelry.jpg' alt='jewelry' width='200'>
@@ -497,7 +498,7 @@
 - `belt`  /belt/ <br> <br> <img src='images/belt.jpg' alt='belt' width='200'>
 - `silk`  /sɪlk/ <br> a soft type of cloth made from a thread produced by an insect (called a silkworm): This scarf is made of silk - a silk shirt
 - `silkworm`  /ˈsɪlkwɜːrm/ <br> <br> <img src='images/silkworm.jpg' alt='silkworm' width='200'>
-- `vest`  /vest/ <br> 1. (British) (American undershirt) a piece of clothing that you wear under your other clothes on the top part of your body <br> <img src='images/vest.jpg' alt='vest' width='200'> <br> 2. American English for waistcoat <br> <img src='images/waistcoat.jpg' alt='waistcoat' width='200'>
+- `vest`  /vest/ <br> 1. (British) (American `undershirt`) a piece of clothing that you wear under your other clothes on the top part of your body <br> <img src='images/vest.jpg' alt='vest' width='200'> <br> 2. American English for waistcoat <br> <img src='images/waistcoat.jpg' alt='waistcoat' width='200'>
 - `backpack`  /ˈbæk.ˌpæk/ <br> a bag designed for carrying on the back <br> <img src='images/backpack.jpg' alt='backpack' width='200'>
 - `zip`  /zɪp/ <br> <br> <img src='images/zip.jpg' alt='zip' width='200'>
 - `pocket`  /ˈpɑ:.kɪt/ <br> a type of small bag in or on clothing, used for carrying small things such as money, keys, etc <br> <img src='images/pocket.jpg' alt='pocket' width='200'>
@@ -536,7 +537,7 @@
 - `crime`  /kraɪm/ <br> something that somebody does that is against the law: Murder and robbery are serious crimes - They had committed a crime
 - `sneeze (verb)`  /sniːz/ <br> to make air come out of your nose and mouth with a sudden loud noise, for example because you have a cold: Pepper makes you sneeze
 - `pass (noun)`  /pæs/ <br> 1. doing well enough in an exam: How many passes did you get in your exams? (OPPOSITE: fail) <br> 2. a special piece of paper or card that says you can go somewhere or do something: You need a pass to get into the factory <br> 3. kicking, throwing or hitting a ball to somebody in a game <br> 4. a road or way through mountains: the Brenner Pass
-- `hall`  /hɑːl/ <br> 1. (American entryway, hallway) the room in a house that is near the front door and has doors to other rooms: You can leave your coat in the hall <br> <img src='images/hallway.jpg' alt='hallway' width='200'> <br> 2. a big room or building where a lot of people meet: a concert hall - We did our exams in the school hall
+- `hall`  /hɑːl/ <br> 1. (American `entryway`, `hallway`) the room in a house that is near the front door and has doors to other rooms: You can leave your coat in the hall <br> <img src='images/hallway.jpg' alt='hallway' width='200'> <br> 2. a big room or building where a lot of people meet: a concert hall - We did our exams in the school hall
 - `seem`  /siːm/ <br> to give the effect of being; to be judged to be: He's 16, but he often seems (to be) younger - The children seemed (as if/as though/like they were) tired - It seems to me (that) (= I think that) he isn't the right person for the job
 
 ### News (27 words)
@@ -737,7 +738,7 @@
 - `branch`  /bræntʃ/ <br> 1. one of the parts of a tree that grow out from the thick main part (called the trunk) <br> 2. an office or a shop that is part of a big company: This bank has branches all over the country
 - `pay (noun)`  /peɪ/ <br> the money that you get for working: There are millions of workers on low pay
 - `savings`  /ˈseɪ·vɪŋz/ <br> money that you are keeping to use later: I keep my savings in the bank
-- `bill`  /bɪl/ <br> (British) (American check) a piece of paper that shows how much money you must pay for something: Can I have the bill, please? (= in a restaurant)
+- `bill`  /bɪl/ <br> (British) (American `check`) a piece of paper that shows how much money you must pay for something: Can I have the bill, please? (= in a restaurant)
 - `banker`  /ˈbæŋkər/ <br> a person who works at a bank
 - `focus (verb)`  /ˈfoʊ.kəs/ <br> pay attention
 - `budget (noun)`  /ˈbʌdʒ.ɪt/ <br> a plan of how much money you will have and how you will spend it: We have a weekly budget for food
@@ -996,7 +997,7 @@
 - `backyard (noun)`  /ˌbækˈjɑːrd/ <br> the area behind and around a house, including the garden
 - `around (preposition, adverb)`  /əˈraʊnd/ <br> 1. (also `round`) in or to different places or in different directions: Her clothes were lying around the room - We walked around for an hour looking for a restaurant - The children were running around the house <br> 2. (also `round`) in the opposite direction or in another direction: Turn around and go back the way you came <br> 3. (also `round`) on or to all sides of something, often in a circle: We sat around the table - He ran around the track - There is a wall around the garden <br> 4. in a place; near here: Is there a bank around here? - Is Helen around? I want to speak to her <br> 5. (also `about`) a little more or less than; a little before or after: I'll see you around seven (= at about 7 o'clock)
 - `sip (verb)`  /sɪp/ <br> to drink something slowly, taking only a little each time: She sipped her coffee
-- `cozy (adjective)`  /ˈkoʊ.zi/ <br> (British: cosy) comfortable and pleasant, especially (of a building) because of being small and warm: a cozy little room
+- `cozy (adjective)`  /ˈkoʊ.zi/ <br> (British `cosy`) comfortable and pleasant, especially (of a building) because of being small and warm: a cozy little room
 - `bathtub (noun)`  /ˈbæθ.tʌb/ <br> a large, long container that you put water in and then get into to wash your whole body <br> <img src='images/bathtub.jpg' alt='bathtub' width='200'>
 - `grill (noun)`  /ɡrɪl/ <br> a frame of metal bars over a fire on which food can be put to be cooked <br> <img src='images/grill.jpg' alt='grill' width='200'>
 - `grill (verb)`  /ɡrɪl/ <br> to cook food such as meat and fish on metal bars under or over heat: grilled steak
@@ -1107,7 +1108,7 @@
 - `south (noun)`  /saʊθ/ <br> the direction that goes towards the part of the earth below the equator, opposite to the north, or the part of an area or country that is in this direction <br> <img src='images/directions.jpg' alt='directions' width='200'>
 - `west (noun)`  /west/ <br> the direction in which the sun goes down in the evening, opposite to the east, or the part of an area or country that is in this direction <br> <img src='images/directions.jpg' alt='directions' width='200'>
 - `orchid (noun)`  /ˈɔːr.kɪd/ <br> a type of flower <br> <img src='images/orchid.jpg' alt='orchid' width='200'>
-- `tap (noun)`  /tæp/ <br> 1. (British) (American faucet) a thing that you turn to make something like water or gas come out of a pipe: Turn the tap off <br> <img src='images/faucet.jpg' alt='faucet' width='200'> <br> 2. a light hit with your hand or fingers: They heard a tap at the door
+- `tap (noun)`  /tæp/ <br> 1. (British) (American `faucet`) a thing that you turn to make something like water or gas come out of a pipe: Turn the tap off <br> <img src='images/faucet.jpg' alt='faucet' width='200'> <br> 2. a light hit with your hand or fingers: They heard a tap at the door
 
 ### Fears (26 words)
 - `shark (noun)`  /ʃɑːrk/ <br> a big fish that lives in the sea. Some sharks have sharp teeth and are dangerous <br> <img src='images/shark.jpg' alt='shark' width='200'>
@@ -1265,4 +1266,14 @@
 - `hometown (noun)`  /ˈhoʊm.taʊn/ <br> the place where you were born or lived as a child: I miss my hometown - He was born in Miami, but he considers New York his hometown since he's lived there most of his life
 - `mild (adjective)`  /maɪld/ <br> 1. not strong: This cheese has a mild taste <br> 2. not too hot and not too cold: a mild winter
 - `cabin (noun)`  /ˈkæbɪn/ <br> 1. a small bedroom on a ship <br> 2. the part of a plane where people sit: the passengers in the first-class cabin <br> 3. a small simple house made of wood: a log cabin at the edge of the lake
+
+### Dinner (8 words)
+- `peanut (noun)`  /ˈpiːnʌt/ <br> an oval-shaped seed of a plant, that grows underground in pairs inside a thin brown shell: peanut/groundnut oil - salted/dry-roast(ed) peanuts <br> <img src='images/peanut.jpg' alt='peanut' width='200'>
+- `starving (adjective)`  /ˈstɑːr.vɪŋ/ <br> very hungry
+- `groceries (noun)`  /ˈɡroʊsəriz/ <br> food and other things for the home that you buy regularly: Can you help me unload the groceries from the car, please?
+- `negotiation (noun)`  /nɪˌɡoʊʃiˈeɪʃn/ <br> formal discussion between people who are trying to reach an agreement: peace/trade/contract negotiations
+- `cart (noun)`  /kɑːrt/ <br> 1. (American) = trolley <br> <img src='images/cart1.jpg' alt='cart1' width='200'> <br> 2. a wooden vehicle with wheels that a horse usually pulls <br> <img src='images/cart2.jpg' alt='cart2' width='200'>
+- `trolley (noun)`  /ˈtrɑːli/ <br> (American `cart`) a small vehicle for carrying things: a supermarket trolley <br> <img src='images/cart1.jpg' alt='cart1' width='200'>
+- `aisle (noun)`  /aɪl/ <br> a narrow way between rows of seats in a church, theatre, train, etc., or between rows of shelves in a supermarket
+- `toss (verb)`  /tɑːs/ <br> 1. to throw something quickly and without care: I tossed the paper into the bin <br> 2. to move quickly up and down or from side to side; to make something do this: The boat was being tossed by the huge waves <br> 3. to decide something by throwing a coin in the air and seeing which side shows when it falls: We tossed a coin to see who would pay for the meal
 ---

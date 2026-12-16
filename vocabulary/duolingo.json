@@ -334,7 +334,7 @@
               "word": "flavor",
               "phonetic": "/ˈfleɪvər/",
               "mean_fa": "",
-              "mean_en": "(American) (British flavour) the taste of food: They sell 20 different flavors of ice cream <br> <img src='images/flavor.jpg' alt='flavor' width='200'>"
+              "mean_en": "(American) (British `flavour`) the taste of food: They sell 20 different flavors of ice cream <br> <img src='images/flavor.jpg' alt='flavor' width='200'>"
             },
             {
               "word": "coconut",
@@ -805,7 +805,7 @@
               "word": "garbage",
               "phonetic": "/ˈɡɑːr.bɪdʒ/",
               "mean_fa": "زباله",
-              "mean_en": "(British: rubbish)"
+              "mean_en": "(British `rubbish`)"
             },
             {
               "word": "messy",
@@ -2047,7 +2047,7 @@
               "word": "garden (noun)",
               "phonetic": "/ˈɡɑːr.dən/",
               "mean_fa": "",
-              "mean_en": "1. (British) (American yard) a piece of land by your house where you can grow flowers, fruit, and vegetables: Let's have lunch in the garden <br> <img src='images/garden.jpg' alt='garden' width='200'> <br> 2. gardens (plural) a public park: Kensington Gardens"
+              "mean_en": "1. (British) (American `yard`) a piece of land by your house where you can grow flowers, fruit, and vegetables: Let's have lunch in the garden <br> <img src='images/garden.jpg' alt='garden' width='200'> <br> 2. gardens (plural) a public park: Kensington Gardens"
             },
             {
               "word": "fountain",
@@ -2565,7 +2565,7 @@
               "word": "vest",
               "phonetic": "/vest/",
               "mean_fa": "",
-              "mean_en": "1. (British) (American undershirt) a piece of clothing that you wear under your other clothes on the top part of your body <br> <img src='images/vest.jpg' alt='vest' width='200'> <br> 2. American English for waistcoat <br> <img src='images/waistcoat.jpg' alt='waistcoat' width='200'>"
+              "mean_en": "1. (British) (American `undershirt`) a piece of clothing that you wear under your other clothes on the top part of your body <br> <img src='images/vest.jpg' alt='vest' width='200'> <br> 2. American English for waistcoat <br> <img src='images/waistcoat.jpg' alt='waistcoat' width='200'>"
             },
             {
               "word": "backpack",
@@ -2792,7 +2792,7 @@
               "word": "hall",
               "phonetic": "/hɑːl/",
               "mean_fa": "",
-              "mean_en": "1. (American entryway, hallway) the room in a house that is near the front door and has doors to other rooms: You can leave your coat in the hall <br> <img src='images/hallway.jpg' alt='hallway' width='200'> <br> 2. a big room or building where a lot of people meet: a concert hall - We did our exams in the school hall"
+              "mean_en": "1. (American `entryway`, `hallway`) the room in a house that is near the front door and has doors to other rooms: You can leave your coat in the hall <br> <img src='images/hallway.jpg' alt='hallway' width='200'> <br> 2. a big room or building where a lot of people meet: a concert hall - We did our exams in the school hall"
             },
             {
               "word": "seem",
@@ -3949,7 +3949,7 @@
               "word": "bill",
               "phonetic": "/bɪl/",
               "mean_fa": "",
-              "mean_en": "(British) (American check) a piece of paper that shows how much money you must pay for something: Can I have the bill, please? (= in a restaurant)"
+              "mean_en": "(British) (American `check`) a piece of paper that shows how much money you must pay for something: Can I have the bill, please? (= in a restaurant)"
             },
             {
               "word": "banker",
@@ -5426,7 +5426,7 @@
               "word": "cozy (adjective)",
               "phonetic": "/ˈkoʊ.zi/",
               "mean_fa": "",
-              "mean_en": "(British: cosy) comfortable and pleasant, especially (of a building) because of being small and warm: a cozy little room"
+              "mean_en": "(British `cosy`) comfortable and pleasant, especially (of a building) because of being small and warm: a cozy little room"
             },
             {
               "word": "bathtub (noun)",
@@ -6064,7 +6064,7 @@
               "word": "tap (noun)",
               "phonetic": "/tæp/",
               "mean_fa": "",
-              "mean_en": "1. (British) (American faucet) a thing that you turn to make something like water or gas come out of a pipe: Turn the tap off <br> <img src='images/faucet.jpg' alt='faucet' width='200'> <br> 2. a light hit with your hand or fingers: They heard a tap at the door"
+              "mean_en": "1. (British) (American `faucet`) a thing that you turn to make something like water or gas come out of a pipe: Turn the tap off <br> <img src='images/faucet.jpg' alt='faucet' width='200'> <br> 2. a light hit with your hand or fingers: They heard a tap at the door"
             }
           ]
         },
@@ -6965,6 +6965,59 @@
               "phonetic": "/ˈkæbɪn/",
               "mean_fa": "",
               "mean_en": "1. a small bedroom on a ship <br> 2. the part of a plane where people sit: the passengers in the first-class cabin <br> 3. a small simple house made of wood: a log cabin at the edge of the lake"
+            }
+          ]
+        },
+        {
+          "heading": "Dinner",
+          "words": [
+            {
+              "word": "peanut (noun)",
+              "phonetic": "/ˈpiːnʌt/",
+              "mean_fa": "",
+              "mean_en": "an oval-shaped seed of a plant, that grows underground in pairs inside a thin brown shell: peanut/groundnut oil - salted/dry-roast(ed) peanuts <br> <img src='images/peanut.jpg' alt='peanut' width='200'>"
+            },
+            {
+              "word": "starving (adjective)",
+              "phonetic": "/ˈstɑːr.vɪŋ/",
+              "mean_fa": "",
+              "mean_en": "very hungry"
+            },
+            {
+              "word": "groceries (noun)",
+              "phonetic": "/ˈɡroʊsəriz/",
+              "mean_fa": "",
+              "mean_en": "food and other things for the home that you buy regularly: Can you help me unload the groceries from the car, please?"
+            },
+            {
+              "word": "negotiation (noun)",
+              "phonetic": "/nɪˌɡoʊʃiˈeɪʃn/",
+              "mean_fa": "",
+              "mean_en": "formal discussion between people who are trying to reach an agreement: peace/trade/contract negotiations"
+            },
+            {
+              "word": "cart (noun)",
+              "phonetic": "/kɑːrt/",
+              "mean_fa": "",
+              "mean_en": "1. (American) = trolley <br> <img src='images/cart1.jpg' alt='cart1' width='200'> <br> 2. a wooden vehicle with wheels that a horse usually pulls <br> <img src='images/cart2.jpg' alt='cart2' width='200'>"
+            },
+            {
+              "word": "trolley (noun)",
+              "phonetic": "/ˈtrɑːli/",
+              "mean_fa": "",
+              "mean_en": "(American `cart`) a small vehicle for carrying things: a supermarket trolley <br> <img src='images/cart1.jpg' alt='cart1' width='200'>"
+            },
+            {
+              "word": "aisle (noun)",
+              "phonetic": "/aɪl/",
+              "mean_fa": "",
+              "mean_en": "a narrow way between rows of seats in a church, theatre, train, etc., or between rows of shelves in a supermarket"
+            },
+            {
+              "word": "toss (verb)",
+              "phonetic": "/tɑːs/",
+              "mean_fa": "",
+              "mean_en": "1. to throw something quickly and without care: I tossed the paper into the bin <br> 2. to move quickly up and down or from side to side; to make something do this: The boat was being tossed by the huge waves <br> 3. to decide something by throwing a coin in the air and seeing which side shows when it falls: We tossed a coin to see who would pay for the meal"
             }
           ]
         }

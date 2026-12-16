@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2641**
+**Total words: 2649**
 
 ## 📑 Table of Contents
 
@@ -25,8 +25,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (77 words)](#chapter-4-real-world-data-representation-using-tensors-77-words)
-- [Duolingo - Vocabulary (1124 words)](#duolingo---vocabulary-1124-words)
-  - [SECTION 1 (1124 words)](#section-1-1124-words)
+- [Duolingo - Vocabulary (1132 words)](#duolingo---vocabulary-1132-words)
+  - [SECTION 1 (1132 words)](#section-1-1132-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -71,6 +71,7 @@
     - [Bank (30 words)](#bank-30-words)
     - [Contacts (23 words)](#contacts-23-words)
     - [Outdoors (22 words)](#outdoors-22-words)
+    - [Dinner (8 words)](#dinner-8-words)
 - [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -94,7 +95,7 @@
 - `sailor`  /ˈseɪlər/ <br> a person who sails ships or boats as their job or as a sport
 - `nonsense`  /ˈnɑːnsens/ <br> words or ideas that have no meaning or that are not true: It's nonsense to say that Jackie is lazy
 - `drop (verb)`  /drɑːp/ <br> 1. to let something fall: I dropped my watch and it broke <br> 2. to fall: The glass dropped from her hands <br> 3. to become lower or less: The temperature has dropped <br> 4. (also `drop somebody off`) to stop your car and let somebody get out: Could you drop me at the station? - He dropped me off at the bus stop <br> 5. to stop doing something: I'm going to drop geography (= stop studying it) at school next year <br> `drop in` to visit somebody who does not know that you are coming: We were in the area so we thought we'd drop in and see you <br> `drop off` to fall asleep: She dropped off in front of the TV <br> `drop someone/something off` to take someone or something to a place, usually by car: I dropped off Ryan at the library because he needed to study. Then I drove to the grocery store <br> `drop out` to stop doing something with a group of people: I dropped out of the football team after I hurt my leg
-- `deck`  /dek/ <br> 1. one of the floors of a ship, plane or bus: He stood on the lower deck of the ship and looked out to sea <br> 2. (American) (British pack) a set of 52 cards for playing games
+- `deck`  /dek/ <br> 1. one of the floors of a ship, plane or bus: He stood on the lower deck of the ship and looked out to sea <br> 2. (American) (British `pack`) a set of 52 cards for playing games
 - `flop`  /flɑːp/ <br> to fall or drop heavily
 - `laugh (verb)`  /læf/ <br> to make sounds to show that you are happy or that you think something is funny: His jokes always make me laugh <br> `laugh at somebody or something` to laugh to show that you think somebody or something is funny or silly: The children laughed at the clown - They all laughed at me when I said I was afraid of dogs
 - `narrator`  /nəˈreɪ.tər/ <br> the character who tells you what is happening in a book or film
@@ -182,7 +183,7 @@
 - `quitter`  /ˈkwɪtər/ <br> a person who gives up easily instead of finishing something: I'm no quitter.
 - `there`  <br> 1. a word that you use with verbs like 'be', 'seem' and 'appear' to show that something is true or that something is happening: There is a man at the door - Is there a film on TV tonight? - There aren't any shops in this village <br> 2. in, at or to that place: Don't put the box there _ put it here - Have you been to Khartoum? I'm going there next week <br> 3. a word that makes people look or listen: Oh look, there's Kate <br> `there you are` words that you say when you give something to somebody: 'There you are,' she said, giving me a cake
 - `blow (verb)`  /bloʊ/ <br> 1. When air or wind blows, it moves: The wind was from the sea <br> 2. to move something through the air: The wind blew my hat off <br> 3. to send air out from your mouth: He blew on the soup to cool it down - Please blow into this tube <br> 4. to send air out from your mouth into a musical instrument, for example, to make a noise: The referee blew his whistle <br> `blow up; blow something up` 1. to explode or make something explode, for example with a bomb: The plane blew up - They blew up the bridge <br> 2. to fill something with air: We blew up some balloons for the party <br> `blow your nose` to clear your nose by blowing strongly through it onto a piece of cloth or paper (called a handkerchief) <br> `blow it` 1. to fail at something: I really blew it in the exam <br> 2. an expression of anger: Oh, blow it! I've forgotten to invite Paul to the party
-- `buddy`  /ˈbʌd.i/ <br> (American, informal) (British mate) a friend: Hey buddy, how are you? - Don't worry buddy, You're doing fine
+- `buddy`  /ˈbʌd.i/ <br> (American, informal) (British `mate`) a friend: Hey buddy, how are you? - Don't worry buddy, You're doing fine
 - `ask`  <br> 1. to try to get an answer by using a question: I asked him what the time was - 'What's your name?' she asked - Liz asked the teacher a question <br> 2. to say that you would like somebody to do something for you: I asked Sara to drive me to the station <br> 3. to try to get permission to do something: I asked my teacher if I could go home - I asked if I could go home early <br> 4. to invite somebody to go somewhere with you: Mark has asked me to a party on Saturday <br> `ask for somebody` to say that you want to speak to somebody: Phone this number and ask for Mrs Green <br> `ask for something` to say that you want somebody to give you something: He asked for a new bike for his birthday
 
 #### E4 (20 words)
@@ -407,7 +408,7 @@
 - `commodore vic 20 (eli)`  <br> نام چند کامپیوتر قدیمی
 - `commodore c16 (thomas)`  <br> نام چند کامپیوتر قدیمی
 - `dawn`  <br> start (of something big or new)
-- `take`  <br> 1. to move something or go with somebody to another place: Take your coat with you it's cold - Mark took me to the station <br> 2. to put your hand round something and hold it: Take this money it's yours - She took my hand and led me outside <br> 3. to remove something from a place or a person, often without asking them: Somebody has taken my bike <br> 4. to eat or drink something: Don't forget to take your medicine <br> 5. to agree to have something; to accept something: if you take my advice you'll forget all about him <br> 6. to need an amount of time: The journey took four hours - It takes a long time to learn a language <br> 7. to travel in a bus, train, etc: I took a taxi to the hospital <br> `take your time` do not rush; use as much time as you need <br> `take a break` to stop something for a short period, often to rest, to eat food, or to have a drink <br> `take something off` 1. to remove clothes from your body: Take off your coat (OPPOSITE: put something on) <br> 2. to have time as a holiday, not working: I am taking a week off in June
+- `take (verb)`  /teɪk/ <br> 1. to move something or go with somebody to another place: Take your coat with you it's cold - Mark took me to the station <br> 2. to put your hand round something and hold it: Take this money it's yours - She took my hand and led me outside <br> 3. to remove something from a place or a person, often without asking them: Somebody has taken my bike <br> 4. to eat or drink something: Don't forget to take your medicine <br> 5. to agree to have something; to accept something: if you take my advice you'll forget all about him <br> 6. to need an amount of time: The journey took four hours - It takes a long time to learn a language <br> 7. to travel in a bus, train, etc: I took a taxi to the hospital <br> `take your time` do not rush; use as much time as you need <br> `take a break` to stop something for a short period, often to rest, to eat food, or to have a drink <br> `take something off` 1. to remove clothes from your body: Take off your coat (OPPOSITE: put something on) <br> 2. to have time as a holiday, not working: I am taking a week off in June <br> `take someone out` to go somewhere with someone and pay for that person: Our boss took us out for lunch
 - `collective`  <br> دسته‌جمعی
 - `rolling our eyes`  <br> چشم‌ها را چرخاندن در واکنش به چیزی احمقانه
 - `spy (noun)`  /spaɪ/ <br> a person who tries to learn secrets about another country, person or company
@@ -1571,7 +1572,7 @@
 - `continuous (adjective)`  /kənˈtɪn.ju.əs/ <br> not stopping: a continuous line - a continuous noise
 - `ordinal (adjective)`  /ˈɔːrdənl/ <br> (math/statistics) having a clear order, but without a meaningful distance between the values: Small, medium, and large are ordinal values - Ordinal numbers show position in a list: first, second, third
 - `ratio (noun)`  /ˈreɪ.ʃi.oʊ/ <br> the relationship between two groups or amounts that expresses how much bigger one is than the other: The ratio of boys to girls in the class is 2 to 1 <br> `ratio scale` a measurement scale with a true zero point, so it makes sense to say one value is twice another: weight (10 kg is twice 5 kg) is on a ratio scale
-- `scale (noun)`  /skeɪl/ <br> 1. the size or level of something: It was not until morning that the full scale of the damage could be seen <br> 2. a set of levels or numbers used for measuring something: Their work is assessed on a scale from 1 to 10 <br> 3. `scales` (plural) (British) (American scale) a machine for showing how heavy people or things are: bathroom scales <br> 4. how distances are shown on a map: This map has a scale of one centimetre to ten kilometres <br> 5. one of the flat hard things that cover the body of animals like fish and snakes
+- `scale (noun)`  /skeɪl/ <br> 1. the size or level of something: It was not until morning that the full scale of the damage could be seen <br> 2. a set of levels or numbers used for measuring something: Their work is assessed on a scale from 1 to 10 <br> 3. `scales` (plural) (British) (American `scale`) a machine for showing how heavy people or things are: bathroom scales <br> 4. how distances are shown on a map: This map has a scale of one centimetre to ten kilometres <br> 5. one of the flat hard things that cover the body of animals like fish and snakes
 - `interval (noun)`  /ˈɪntərvl/ <br> a period of time or a space between two events or things: There was a short interval between the two lessons <br> `interval scale` a numerical measurement scale where values are ordered and the gaps between neighboring values are equal, but there is no true zero point: Celsius temperature is on an interval scale, so 20°C is not twice as hot as 10°C
 - `fluid ounce (noun)`  /ˌfluːɪd ˈaʊns/ <br> a unit for measuring the volume of a liquid, used in the US, about 30 milliliters: A small drink is 8 fluid ounces - (short form: fl oz)
 - `enumeration (noun)`  /ɪˌnuːməˈreɪʃn/ <br> the act of naming things one by one in a list; a list of this sort: Days of the week are an enumeration: Monday = 1, Tuesday = 2, and so on
@@ -1589,9 +1590,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1124 words)
+## Duolingo - Vocabulary (1132 words)
 
-### SECTION 1 (1124 words)
+### SECTION 1 (1132 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1649,7 +1650,7 @@
 - `push`  /pʊʃ/ <br> 1. to use force to move somebody or something forward or away from you: The car broke down so we had to push it to a garage - He pushed me over <br> <img src='images/push.jpg' alt='push' width='200'> <br> 2. to press something with your finger: Push the red button to stop the bus <br> `push through` If you push through things that are blocking your way or push your way through them, you use force in order to move past them: Lin pushes through some thick bushes - She pushed through the crowd to get to the front - The crowd was so dense that it took her a while to push through <br> <img src='images/push-through.jpg' alt='push-through' width='200'>
 - `dessert`  /dɪˈzɜːrt/ <br> sweet food eaten at the end of a meal: We had ice cream for dessert - dessert spoon
 - `sour`  /ˈsaʊər/ <br> 1. with a sharp taste like a lemon: If it's too sour, put some sugar in it <br> 2. Sour milk tastes bad because it is not fresh: This milk has gone sour
-- `flavor`  /ˈfleɪvər/ <br> (American) (British flavour) the taste of food: They sell 20 different flavors of ice cream <br> <img src='images/flavor.jpg' alt='flavor' width='200'>
+- `flavor`  /ˈfleɪvər/ <br> (American) (British `flavour`) the taste of food: They sell 20 different flavors of ice cream <br> <img src='images/flavor.jpg' alt='flavor' width='200'>
 - `coconut`  /ˈkoʊkənʌt/ <br> <br> <img src='images/coconut.jpg' alt='coconut' width='200'>
 - `yogurt`  /ˈjoʊɡərt/ <br> (also `yoghurt`) a thick liquid food made from milk: strawberry yogurt - Do you want a yogurt?
 - `beverage`  /ˈbevərɪdʒ/ <br> a drink, especially one that is not water (like tea, coffee, juice, or soda): Hot beverages are served in the café
@@ -1731,7 +1732,7 @@
 #### Chores (39 words)
 - `chore`  /tʃɔːr/ <br> a routine task, especially a household one
 - `regular`  /ˈrɛ.gjʊ.lər/ <br> 1. happening again and again with the same amount of space or time between: a regular heartbeat - A light flashed at regular intervals (OPPOSITE: irregular) <br> 2. going somewhere or doing something often: I've never seen him before _ he's not one of my regular customers <br> 3. usual: Who is your regular doctor?
-- `garbage`  /ˈɡɑːr.bɪdʒ/ <br> (British: rubbish) - زباله
+- `garbage`  /ˈɡɑːr.bɪdʒ/ <br> (British `rubbish`) - زباله
 - `messy`  /ˈmes.i/ <br> 1. untidy or dirty: a messy kitchen <br> 2. Painting is a messy job
 - `untidy`  /ʌnˈtaɪ.di/ <br> not tidy; not with everything in the right place (SAME MEANING: messy): Your room is always so untidy
 - `dirty`  /dɜr:ti/ <br> not clean: Your hands are dirty _ go and wash them (OPPOSITE: clean)
@@ -1945,7 +1946,7 @@
 - `mad`  /mæd/ <br> 1. ill in your mind (SAME MEANING: crazy) <br> 2. (British, informal) very stupid (SAME MEANING: crazy): I think you're mad to go out in this snow <br> 3. (American, informal) very angry: He was mad at me for losing his watch <br> `mad about somebody or something` (informal) liking somebody or something very much: Mina is mad about computer games - He's mad about her <br> `drive somebody mad` to make somebody very angry: This noise is driving me mad <br> `go mad` (British, informal) 1. to become ill in your mind: He went mad and killed himself <br> 2. to become very angry: He went mad and killed himself - Mum will go mad when she finds out what you did at school <br> `like mad` (informal) very hard, fast, much, etc.: I had to run like mad to catch the bus
 - `bakery`  /ˈbeɪ.kɜ.ri/ <br> a place where bread and cakes are made and often sold <br> <img src='images/bakery.jpg' alt='bakery' width='200'>
 - `burn (verb)`  /bɜrn/ <br> 1. to make flames and heat; to be on fire: Paper burns easily - She escaped from the burning building <br> 2. to harm or destroy somebody or something with fire or heat: I burnt my fingers on a match - We burned the wood on the fire <br> `burn down; burn something down` to burn, or to make a building burn, until there is nothing left: Their house burnt down
-- `garden (noun)`  /ˈɡɑːr.dən/ <br> 1. (British) (American yard) a piece of land by your house where you can grow flowers, fruit, and vegetables: Let's have lunch in the garden <br> <img src='images/garden.jpg' alt='garden' width='200'> <br> 2. gardens (plural) a public park: Kensington Gardens
+- `garden (noun)`  /ˈɡɑːr.dən/ <br> 1. (British) (American `yard`) a piece of land by your house where you can grow flowers, fruit, and vegetables: Let's have lunch in the garden <br> <img src='images/garden.jpg' alt='garden' width='200'> <br> 2. gardens (plural) a public park: Kensington Gardens
 - `fountain`  /ˈfaʊn.tən/ <br> a structure, often placed in gardens and parks, that shoots up water into the air and then it falls down again <br> <img src='images/fountain.jpg' alt='fountain' width='200'>
 - `shiny`  /ˈʃaɪ.ni/ <br> bright and smooth in a way that reflects light <br> <img src='images/shiny.jpg' alt='shiny' width='200'>
 - `jewelry`  /ˈdʒuːl.ri/ <br> objects such as necklaces, bracelets or rings, typically made from valuable metals such as gold and silver, that we wear as decoration <br> <img src='images/jewelry.jpg' alt='jewelry' width='200'>
@@ -2036,7 +2037,7 @@
 - `belt`  /belt/ <br> <br> <img src='images/belt.jpg' alt='belt' width='200'>
 - `silk`  /sɪlk/ <br> a soft type of cloth made from a thread produced by an insect (called a silkworm): This scarf is made of silk - a silk shirt
 - `silkworm`  /ˈsɪlkwɜːrm/ <br> <br> <img src='images/silkworm.jpg' alt='silkworm' width='200'>
-- `vest`  /vest/ <br> 1. (British) (American undershirt) a piece of clothing that you wear under your other clothes on the top part of your body <br> <img src='images/vest.jpg' alt='vest' width='200'> <br> 2. American English for waistcoat <br> <img src='images/waistcoat.jpg' alt='waistcoat' width='200'>
+- `vest`  /vest/ <br> 1. (British) (American `undershirt`) a piece of clothing that you wear under your other clothes on the top part of your body <br> <img src='images/vest.jpg' alt='vest' width='200'> <br> 2. American English for waistcoat <br> <img src='images/waistcoat.jpg' alt='waistcoat' width='200'>
 - `backpack`  /ˈbæk.ˌpæk/ <br> a bag designed for carrying on the back <br> <img src='images/backpack.jpg' alt='backpack' width='200'>
 - `zip`  /zɪp/ <br> <br> <img src='images/zip.jpg' alt='zip' width='200'>
 - `pocket`  /ˈpɑ:.kɪt/ <br> a type of small bag in or on clothing, used for carrying small things such as money, keys, etc <br> <img src='images/pocket.jpg' alt='pocket' width='200'>
@@ -2075,7 +2076,7 @@
 - `crime`  /kraɪm/ <br> something that somebody does that is against the law: Murder and robbery are serious crimes - They had committed a crime
 - `sneeze (verb)`  /sniːz/ <br> to make air come out of your nose and mouth with a sudden loud noise, for example because you have a cold: Pepper makes you sneeze
 - `pass (noun)`  /pæs/ <br> 1. doing well enough in an exam: How many passes did you get in your exams? (OPPOSITE: fail) <br> 2. a special piece of paper or card that says you can go somewhere or do something: You need a pass to get into the factory <br> 3. kicking, throwing or hitting a ball to somebody in a game <br> 4. a road or way through mountains: the Brenner Pass
-- `hall`  /hɑːl/ <br> 1. (American entryway, hallway) the room in a house that is near the front door and has doors to other rooms: You can leave your coat in the hall <br> <img src='images/hallway.jpg' alt='hallway' width='200'> <br> 2. a big room or building where a lot of people meet: a concert hall - We did our exams in the school hall
+- `hall`  /hɑːl/ <br> 1. (American `entryway`, `hallway`) the room in a house that is near the front door and has doors to other rooms: You can leave your coat in the hall <br> <img src='images/hallway.jpg' alt='hallway' width='200'> <br> 2. a big room or building where a lot of people meet: a concert hall - We did our exams in the school hall
 - `seem`  /siːm/ <br> to give the effect of being; to be judged to be: He's 16, but he often seems (to be) younger - The children seemed (as if/as though/like they were) tired - It seems to me (that) (= I think that) he isn't the right person for the job
 
 #### News (27 words)
@@ -2276,7 +2277,7 @@
 - `branch`  /bræntʃ/ <br> 1. one of the parts of a tree that grow out from the thick main part (called the trunk) <br> 2. an office or a shop that is part of a big company: This bank has branches all over the country
 - `pay (noun)`  /peɪ/ <br> the money that you get for working: There are millions of workers on low pay
 - `savings`  /ˈseɪ·vɪŋz/ <br> money that you are keeping to use later: I keep my savings in the bank
-- `bill`  /bɪl/ <br> (British) (American check) a piece of paper that shows how much money you must pay for something: Can I have the bill, please? (= in a restaurant)
+- `bill`  /bɪl/ <br> (British) (American `check`) a piece of paper that shows how much money you must pay for something: Can I have the bill, please? (= in a restaurant)
 - `banker`  /ˈbæŋkər/ <br> a person who works at a bank
 - `focus (verb)`  /ˈfoʊ.kəs/ <br> pay attention
 - `budget (noun)`  /ˈbʌdʒ.ɪt/ <br> a plan of how much money you will have and how you will spend it: We have a weekly budget for food
@@ -2535,7 +2536,7 @@
 - `backyard (noun)`  /ˌbækˈjɑːrd/ <br> the area behind and around a house, including the garden
 - `around (preposition, adverb)`  /əˈraʊnd/ <br> 1. (also `round`) in or to different places or in different directions: Her clothes were lying around the room - We walked around for an hour looking for a restaurant - The children were running around the house <br> 2. (also `round`) in the opposite direction or in another direction: Turn around and go back the way you came <br> 3. (also `round`) on or to all sides of something, often in a circle: We sat around the table - He ran around the track - There is a wall around the garden <br> 4. in a place; near here: Is there a bank around here? - Is Helen around? I want to speak to her <br> 5. (also `about`) a little more or less than; a little before or after: I'll see you around seven (= at about 7 o'clock)
 - `sip (verb)`  /sɪp/ <br> to drink something slowly, taking only a little each time: She sipped her coffee
-- `cozy (adjective)`  /ˈkoʊ.zi/ <br> (British: cosy) comfortable and pleasant, especially (of a building) because of being small and warm: a cozy little room
+- `cozy (adjective)`  /ˈkoʊ.zi/ <br> (British `cosy`) comfortable and pleasant, especially (of a building) because of being small and warm: a cozy little room
 - `bathtub (noun)`  /ˈbæθ.tʌb/ <br> a large, long container that you put water in and then get into to wash your whole body <br> <img src='images/bathtub.jpg' alt='bathtub' width='200'>
 - `grill (noun)`  /ɡrɪl/ <br> a frame of metal bars over a fire on which food can be put to be cooked <br> <img src='images/grill.jpg' alt='grill' width='200'>
 - `grill (verb)`  /ɡrɪl/ <br> to cook food such as meat and fish on metal bars under or over heat: grilled steak
@@ -2646,7 +2647,7 @@
 - `south (noun)`  /saʊθ/ <br> the direction that goes towards the part of the earth below the equator, opposite to the north, or the part of an area or country that is in this direction <br> <img src='images/directions.jpg' alt='directions' width='200'>
 - `west (noun)`  /west/ <br> the direction in which the sun goes down in the evening, opposite to the east, or the part of an area or country that is in this direction <br> <img src='images/directions.jpg' alt='directions' width='200'>
 - `orchid (noun)`  /ˈɔːr.kɪd/ <br> a type of flower <br> <img src='images/orchid.jpg' alt='orchid' width='200'>
-- `tap (noun)`  /tæp/ <br> 1. (British) (American faucet) a thing that you turn to make something like water or gas come out of a pipe: Turn the tap off <br> <img src='images/faucet.jpg' alt='faucet' width='200'> <br> 2. a light hit with your hand or fingers: They heard a tap at the door
+- `tap (noun)`  /tæp/ <br> 1. (British) (American `faucet`) a thing that you turn to make something like water or gas come out of a pipe: Turn the tap off <br> <img src='images/faucet.jpg' alt='faucet' width='200'> <br> 2. a light hit with your hand or fingers: They heard a tap at the door
 
 #### Fears (26 words)
 - `shark (noun)`  /ʃɑːrk/ <br> a big fish that lives in the sea. Some sharks have sharp teeth and are dangerous <br> <img src='images/shark.jpg' alt='shark' width='200'>
@@ -2804,6 +2805,16 @@
 - `hometown (noun)`  /ˈhoʊm.taʊn/ <br> the place where you were born or lived as a child: I miss my hometown - He was born in Miami, but he considers New York his hometown since he's lived there most of his life
 - `mild (adjective)`  /maɪld/ <br> 1. not strong: This cheese has a mild taste <br> 2. not too hot and not too cold: a mild winter
 - `cabin (noun)`  /ˈkæbɪn/ <br> 1. a small bedroom on a ship <br> 2. the part of a plane where people sit: the passengers in the first-class cabin <br> 3. a small simple house made of wood: a log cabin at the edge of the lake
+
+#### Dinner (8 words)
+- `peanut (noun)`  /ˈpiːnʌt/ <br> an oval-shaped seed of a plant, that grows underground in pairs inside a thin brown shell: peanut/groundnut oil - salted/dry-roast(ed) peanuts <br> <img src='images/peanut.jpg' alt='peanut' width='200'>
+- `starving (adjective)`  /ˈstɑːr.vɪŋ/ <br> very hungry
+- `groceries (noun)`  /ˈɡroʊsəriz/ <br> food and other things for the home that you buy regularly: Can you help me unload the groceries from the car, please?
+- `negotiation (noun)`  /nɪˌɡoʊʃiˈeɪʃn/ <br> formal discussion between people who are trying to reach an agreement: peace/trade/contract negotiations
+- `cart (noun)`  /kɑːrt/ <br> 1. (American) = trolley <br> <img src='images/cart1.jpg' alt='cart1' width='200'> <br> 2. a wooden vehicle with wheels that a horse usually pulls <br> <img src='images/cart2.jpg' alt='cart2' width='200'>
+- `trolley (noun)`  /ˈtrɑːli/ <br> (American `cart`) a small vehicle for carrying things: a supermarket trolley <br> <img src='images/cart1.jpg' alt='cart1' width='200'>
+- `aisle (noun)`  /aɪl/ <br> a narrow way between rows of seats in a church, theatre, train, etc., or between rows of shelves in a supermarket
+- `toss (verb)`  /tɑːs/ <br> 1. to throw something quickly and without care: I tossed the paper into the bin <br> 2. to move quickly up and down or from side to side; to make something do this: The boat was being tossed by the huge waves <br> 3. to decide something by throwing a coin in the air and seeing which side shows when it falls: We tossed a coin to see who would pay for the meal
 ---
 
 ---
@@ -2864,11 +2875,11 @@
 - `cause (noun)`  /kɔːz/ <br> 1. a thing or person that makes something happen: Bad driving is the cause of most road accidents <br> 2. something that people care about and want to help: They gave the money to a good cause _ it was used to build a new hospital
 - `against`  /əˈɡenst/ <br> 1. on the other side in a game, fight, etc.: They played against a football team from another village <br> 2. if you are against something, you do not agree with it: Many people are against the plan <br> 3. touching somebody or something for support: I put the ladder against the wall <br> 4. to stop something: Have you had an injection against the disease?
 - `vehicle`  /ˈviːəkl/ <br> a car, bus, lorry, bicycle, etc.; a thing that takes people or things from place to place: Are you the owner of this vehicle?
-- `vacation`  /veɪˈkeɪʃən/ <br> (British holiday) a period of time when you are not working or studying: They're on vacation in Hawaii
+- `vacation`  /veɪˈkeɪʃən/ <br> (British `holiday`) a period of time when you are not working or studying: They're on vacation in Hawaii
 - `to`  <br> 1. a word that shows direction: She went to Italy - James has gone to school - this bus goes to the city center <br> 2. a word that shows the person or thing that receives something: I gave the book to Paula - He sent a letter to his parents - Be kind to animals <br> 3. a word that shows the end or limit of something: The museum is open from 9:30 to 5:30 - Jeans cost from $20 to $45 <br> 4. on or against something: He put his hands to his ears - They were sitting back to back <br> 5. a word that shows how something changes: The sky changed from blue to grey <br> 6. a word that shows why: I came to help <br> 7. a word that you use for comparing things: I prefer football to tennis <br> 8. a word that shows how many minutes it is before the hour: It's two minutes to six <br> 9. a word that you use before verbs to make the infinitive (= the simple from of a verb): I want to go home - Don't forget to write - She asked me to go but I didn't want to (= to go)
 - `for (preposition)`  <br> 1. a word that shows who will get or have something: These flowers are for you <br> 2. a word that shows how something is used or why something is done: We had fish and chips for dinner - Take this medicine for your cold - He was sent to prison for murder <br> 3. a word that shows how long something has been happening: She has lived here for 20 years <br> 4. a word that shows how far somebody or something goes: We walked for miles (= a very long way) <br> 5. a word that shows where a person or thing is going: Is this the train for Glasgow? <br> 6. a word that shows the person or thing you are talking about: It's time for us to go <br> 7. a word that shows how much something is: I bought this book for $9 <br> 8. a word that shows that you like an idea: Some people were for the strike and others were against it (OPPOSITE: against) <br> 9. on the side of somebody or something: He plays football for Italy <br> 10. with the meaning of: What is the word for 'table' in Persian?
 - `abbreviation`  /əˌbriːviˈeɪʃən/ <br> a short form of a word or phrase
-- `autumn`  /ˈɑːtəm/ <br> (American fall) the season of the year between summer and winter, when leaves fall from trees <br> <img src='images/autumn.jpg' alt='autumn' width='200'>
+- `autumn`  /ˈɑːtəm/ <br> (American `fall`) the season of the year between summer and winter, when leaves fall from trees <br> <img src='images/autumn.jpg' alt='autumn' width='200'>
 - `ahead`  /əˈhed/ <br> 1. in front of somebody or something: We could see a light ahead of us <br> 2. before or more advanced than somebody or something: Inga and Nils arrived a few minutes ahead of us - London is about five hours ahead of New york <br> 3. into the future: He's got a difficult time ahead of him - We must think ahead and make a plan <br> 4. winning in a game, competition, etc.: Italy were one goal ahead at half time <br> `go ahead` used to give somebody permission to do something: 'Can I borrow your bike?' 'Sure, go ahead' <br> `ahead of time` before the scheduled or expected time
 - `likely`  <br> if something is likely, it will probably happen: It's likely that she will agree - They are likely to be late (OPPOSITE: unlikely)
 - `what (pronoun, adjective)`  /wɑːt/ <br> 1. a words that you use when you ask about somebody or something: What's your name? - What are you reading? - What time is it? - What kind of music do you like? <br> 2. the thing that: I don't know what this word means - Tell me what to do <br> 3. a word that you use to show surprise or other strong feelings: What a terrible day - What beautiful flowers <br> `what about ...?` words that you use when you suggest something (SAME MEANING: how about ...?): What about going to the cinema tonight? <br> `what ... for?` for what purpose or reason?: What did you say that for? - What's this machine for? <br> `what is ... like?` words that you use when you want to know more about somebody or something: 'What's her brother like?' 'He's very nice.' <br> `what's on?` words that you use when you want to know what television programmes or films are being shown: What's on TV tonight? <br> `what's up?` what is wrong?: You look sad. What's up?
