@@ -4715,7 +4715,7 @@
               "word": "property",
               "phonetic": "/ˈprɑ.pər.ti/",
               "mean_fa": "",
-              "mean_en": "1. (no plural) something that you have or own: This book is the property of James Waters <br> 2. (plural properties) a building and the land around it <br> 3. a feature or quality of something"
+              "mean_en": "1. (no plural) something that you have or own: This book is the property of James Waters <br> 2. (plural properties) a building and the land around it <br> 3. (plural properties) a feature or quality of something"
             },
             {
               "word": "satisfy",
@@ -7556,6 +7556,30 @@
               "phonetic": "/ˌɪn.sɪˈden.t̬əl/",
               "mean_fa": "",
               "mean_en": "happening as a small, less important part of something else, not the main thing: The shop's main job is selling books; the coffee they sell is incidental"
+            },
+            {
+              "word": "marked (adjective)",
+              "phonetic": "/mɑːrkt/",
+              "mean_fa": "",
+              "mean_en": "A marked change or difference in behavior or in a situation is very obvious or noticeable: There's a marked difference between these two representation approaches - There has been a marked improvement in her English"
+            },
+            {
+              "word": "rating (noun)",
+              "phonetic": "/ˈreɪtɪŋ/",
+              "mean_fa": "",
+              "mean_en": "1. a score or level that shows how good something is: This restaurant has a high rating - The hotel has a five-star rating <br> 2. (plural) the number of people who watch a TV show: The show had low ratings last year"
+            },
+            {
+              "word": "discrete (adjective)",
+              "phonetic": "/dɪˈskriːt/",
+              "mean_fa": "",
+              "mean_en": "separate and different from other things of the same type (SAME MEANING: separate): The organisms can be divided into discrete categories - The test has three discrete levels: easy, medium, and hard"
+            },
+            {
+              "word": "intermediate (adjective)",
+              "phonetic": "/ˌɪntərˈmiːdiət/",
+              "mean_fa": "",
+              "mean_en": "being between two other related things, levels, or points: an intermediate stage/step in a process - There are three levels of difficulty in this game: low, intermediate, and high"
             }
           ]
         }

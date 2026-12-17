@@ -1,6 +1,6 @@
 # Deep Learning with PyTorch - Vocabulary
 
-**Total words: 1250**
+**Total words: 1254**
 
 ## 📑 Table of Contents
 
@@ -11,11 +11,11 @@
 - [about this book (162 words)](#about-this-book-162-words)
 - [about the authors (22 words)](#about-the-authors-22-words)
 - [about the cover illustration (42 words)](#about-the-cover-illustration-42-words)
-- [Part 1: Core PyTorch (786 words)](#part-1-core-pytorch-786-words)
+- [Part 1: Core PyTorch (790 words)](#part-1-core-pytorch-790-words)
   - [Chapter 1: Introducing deep learning and the PyTorch Library (290 words)](#chapter-1-introducing-deep-learning-and-the-pytorch-library-290-words)
   - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
   - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
-  - [Chapter 4: Real-world data representation using tensors (77 words)](#chapter-4-real-world-data-representation-using-tensors-77-words)
+  - [Chapter 4: Real-world data representation using tensors (81 words)](#chapter-4-real-world-data-representation-using-tensors-81-words)
 
 ---
 
@@ -504,7 +504,7 @@
 - `brought back`  <br> دوباره زنده کردن، احیا کردن
 ---
 
-## Part 1: Core PyTorch (786 words)
+## Part 1: Core PyTorch (790 words)
 - `gain`  /ɡeɪn/ <br> 1. to get something that you want or need: I gained useful experience from that job <br> 2. to get more of something: I have gained weight recently
 - `work out`  <br> to find a solution to a problem or understand how something works
 - `relate`  /rɪˈleɪt/ <br> 1. to show or to make a connection between two or more things: I found it difficult to relate the two ideas in my mind <br> 2. relate to somebody or something to be connected to somebody or something: We don't need to listen to this, as it doesn't relate to our situation
@@ -822,7 +822,7 @@
 - `perfect storm`  <br> a very powerful and rare combination of different events, conditions, or factors that come together at the same time to cause a major, significant outcome (can be good or bad)
 - `rare`  /rer/ <br> 1. if something is rare, you do not find or see it often: Pandas are rare animals - It's rare to see snow in April (OPPOSITE: common) <br> 2. Meat that is rare is not cooked for very long, so that the inside is still red
 - `dictate`  /ˈdɪk.teɪt/ <br> 1. to say words so that another person can write them: The boss dictated a letter to his secretary <br> 2. to tell someone what to do or not to do: The behavior is dictated by the architecture
-- `property`  /ˈprɑ.pər.ti/ <br> 1. (no plural) something that you have or own: This book is the property of James Waters <br> 2. (plural properties) a building and the land around it <br> 3. a feature or quality of something
+- `property`  /ˈprɑ.pər.ti/ <br> 1. (no plural) something that you have or own: This book is the property of James Waters <br> 2. (plural properties) a building and the land around it <br> 3. (plural properties) a feature or quality of something
 - `satisfy`  /ˈsæt̬.ɪs.faɪ/ <br> to give somebody what they want or need; to be good enough to make somebody pleased: Nothing he does satisfies his father
 - `off the shelf`  <br> pre built
 - `according to`  /əˈkɔːr.dɪŋ ˌtuː/ <br> as somebody or something says: According to Mike, this film is really good - The church was built in 1395, according to this book
@@ -1221,7 +1221,7 @@
 - `interpretable (adjective)`  /ɪnˈtɜːrprətəbl/ <br> capable of being understood; If something is interpretable, it is possible to find its meaning or possible to find a particular meaning in it: interpretable data - A simple model is more interpretable because people can see why it made a decision
 - `utilize (verb)`  /ˈjuːtəlaɪz/ <br> (formal) use
 
-### Chapter 4: Real-world data representation using tensors (77 words)
+### Chapter 4: Real-world data representation using tensors (81 words)
 - `central (adjective)`  /ˈsentrəl/ <br> 1. in or near the middle of a place: I live in central Berlin <br> 2. most important; main: Honesty is central to any friendship - She plays the central character Alexandra
 - `dexterity (noun)`  /dekˈster.ə.t̬i/ <br> skill in doing something, especially with your hands: Playing the piano needs a lot of finger dexterity - You need good manual dexterity to be a dentist
 - `appropriate (adjective)`  /əˈproʊ.pri.ət/ <br> suitable or right for a particular situation, person, etc.: Jeans and T-shirts are not appropriate for a job interview (OPPOSITE: inappropriate)
@@ -1299,4 +1299,8 @@
 - `one-hot (adjective)`  /ˌwʌn ˈhɑːt/ <br> (computing) describing a way of writing a label as a list of numbers where exactly one number is 1 (the 'hot' one) and all the others are 0: In a one-hot encoding with 3 colors, red is (1, 0, 0), green is (0, 1, 0), and blue is (0, 0, 1)
 - `purely (adverb)`  /ˈpjʊrli/ <br> only or completely: He doesn't like his job _ he does it purely for the money
 - `incidental (adjective)`  /ˌɪn.sɪˈden.t̬əl/ <br> happening as a small, less important part of something else, not the main thing: The shop's main job is selling books; the coffee they sell is incidental
+- `marked (adjective)`  /mɑːrkt/ <br> A marked change or difference in behavior or in a situation is very obvious or noticeable: There's a marked difference between these two representation approaches - There has been a marked improvement in her English
+- `rating (noun)`  /ˈreɪtɪŋ/ <br> 1. a score or level that shows how good something is: This restaurant has a high rating - The hotel has a five-star rating <br> 2. (plural) the number of people who watch a TV show: The show had low ratings last year
+- `discrete (adjective)`  /dɪˈskriːt/ <br> separate and different from other things of the same type (SAME MEANING: separate): The organisms can be divided into discrete categories - The test has three discrete levels: easy, medium, and hard
+- `intermediate (adjective)`  /ˌɪntərˈmiːdiət/ <br> being between two other related things, levels, or points: an intermediate stage/step in a process - There are three levels of difficulty in this game: low, intermediate, and high
 ---
