@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2649**
+**Total words: 2654**
 
 ## 📑 Table of Contents
 
@@ -25,8 +25,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (77 words)](#chapter-4-real-world-data-representation-using-tensors-77-words)
-- [Duolingo - Vocabulary (1132 words)](#duolingo---vocabulary-1132-words)
-  - [SECTION 1 (1132 words)](#section-1-1132-words)
+- [Duolingo - Vocabulary (1137 words)](#duolingo---vocabulary-1137-words)
+  - [SECTION 1 (1137 words)](#section-1-1137-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -57,7 +57,7 @@
     - [Halloween (22 words)](#halloween-22-words)
     - [Marriage (17 words)](#marriage-17-words)
     - [Hiking (34 words)](#hiking-34-words)
-    - [Secrets (17 words)](#secrets-17-words)
+    - [Secrets (19 words)](#secrets-19-words)
     - [Doctor (23 words)](#doctor-23-words)
     - [Studies (16 words)](#studies-16-words)
     - [Moving (22 words)](#moving-22-words)
@@ -71,7 +71,7 @@
     - [Bank (30 words)](#bank-30-words)
     - [Contacts (23 words)](#contacts-23-words)
     - [Outdoors (22 words)](#outdoors-22-words)
-    - [Dinner (8 words)](#dinner-8-words)
+    - [Dinner (11 words)](#dinner-11-words)
 - [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -1590,9 +1590,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1132 words)
+## Duolingo - Vocabulary (1137 words)
 
-### SECTION 1 (1132 words)
+### SECTION 1 (1137 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -2465,14 +2465,16 @@
 - `oops`  /uːps/ <br> a word you say when something has gone wrong, for example when somebody has fallen over or has dropped something: Oops! Are you ok?
 - `steep (adjective)`  /stiːp/ <br> A steep hill, mountain or road goes up quickly from a low place to a high place: I can't cycle up the hill _ it's too steep
 
-#### Secrets (17 words)
+#### Secrets (19 words)
 - `secret (noun)`  /ˈsiː.krət/ <br> something that you do not or must not tell other people: I can't tell you where I'm going _ It's a secret - Can you keep a secret (= not tell other people)? <br> `in secret` without other people knowing: They met in secret
 - `tip jar`  /ˈtɪp dʒɑːr/ <br> a container where customers put extra money to thank someone for good service <br> <img src='images/tip-jar.jpg' alt='tip-jar' width='200'>
 - `alley (noun)`  /ˈæl.i/ <br> a narrow road or path between buildings: She walked quickly down the alley
 - `about (preposition, adverb)`  /əˈbaʊt/ <br> 1. (also `around`) a little more or less than; a little before or after: She's about 30 years old - There were about 2,000 people at the concert - I got there at about two o'clock <br> 2. of; on the subject of: a book about cats - We talked about the problem - What are you thinking about? <br> 3. (also `around`) in a lot of different directions or places: The children were running about in the garden - There were books lying about on the floor <br> 4. almost; nearly: Dinner is just about ready <br> 5. (also `around`) in a place; here: It was late and there weren't many people about <br> `be about to do something` to be going to do something very soon: The film is about to start
 - `put (verb)`  /pʊt/ <br> 1. to move something to a place or position: She put the book on the table - He put his hand in his pocket <br> 2. to write something: Put your name at the top of the page <br> `put something away` to put something back in its usual place: She put the box away in the cupboard <br> `put something down` to stop holding something and put it on another thing, for example on the floor or a table: Let me put my bags down first <br> `put somebody off` to make somebody not like someone or something: The accident put me off driving <br> `put something off` to not do something until later (SAME MEANING: delay): He put off his holiday because the children were ill <br> `put something on` 1. to take clothes and wear them: Put on your coat - Put your shoes on (OPPOSITE: take something off) <br> 2. to make a piece of electrical equipment start to work: I put on the TV - Put the lights on - Shall we put some music on? <br> `put something out` to stop a fire or to stop a light shining: She put out the fire with a bucket of water - Put the lights out before you go <br> `put somebody through` to connect somebody on the telephone to the person they want to speak to: Can you put me through to the manager, please? <br> `put somebody up` to let somebody sleep in your home: Can you put me up for the night? <br> `put up with somebody or something` to have pain or problems without complaining: We can't change the bad weather, so we have to put up with it
 - `yawn (verb)`  /jɑːn/ <br> to open your mouth wide and breathe in deeply because you are tired: I can't stop yawning _ I must be tired
-- `well (adverb)`  /wel/ <br> 1. in a good or right way: You speak English very well - These shoes are very well made (OPPOSITE: badly) <br> 2. completely or very much: I don't know Cathy very well - Shake the bottle well before you open it <br> `as well` also (SAME MEANING: too): 'I'm going out' 'Can I come as well?' <br> `as well as` and also: She has a flat in London as well as a house in Edinburgh <br> `do well` to be successful: He did well in his exams <br> `may or might as well` words that you use to say that you will do something, often because there is nothing else to do: If you've finished your work, you may as well go home <br> `well done` words that you say to somebody who has done something good: 'I got the job!' 'Well done!'
+- `well (adverb)`  /wel/ <br> 1. in a good or right way: You speak English very well - These shoes are very well made (OPPOSITE: badly) <br> 2. completely or very much: I don't know Cathy very well - Shake the bottle well before you open it <br> `as well` also (SAME MEANING: too): 'I'm going out' 'Can I come as well?' <br> `as well as` and also: She has a flat in London as well as a house in Edinburgh <br> `do well` to be successful: He did well in his exams <br> `may or might as well` words that you use to say that you will do something, often because there is nothing else to do: If you've finished your work, you may as well go home
+- `well done (idiom)`  /ˌwel ˈdʌn/ <br> words that you say to somebody who has done something good: 'I got the job!' 'Well done!'
+- `well done (adjective)`  /ˌwel ˈdʌn/ <br> 1. done in a good way or to a high standard: the decoration was very well done <br> 2. (of meat) completely cooked: He prefers his steak well done
 - `suddenly`  /ˈsʌd.ən.li/ <br> quickly and unexpectedly: He left very suddenly - Suddenly there was a loud noise
 - `past (adjective)`  /pæst/ <br> 1. connected with the time that has gone: We will forget your past mistakes <br> 2. just before now (SAME MEANING: last): He has been ill for the past week
 - `criminal (noun)`  /ˈkrɪmɪnl/ <br> a person who does something that is against the law: is the criminal still free?
@@ -2806,7 +2808,7 @@
 - `mild (adjective)`  /maɪld/ <br> 1. not strong: This cheese has a mild taste <br> 2. not too hot and not too cold: a mild winter
 - `cabin (noun)`  /ˈkæbɪn/ <br> 1. a small bedroom on a ship <br> 2. the part of a plane where people sit: the passengers in the first-class cabin <br> 3. a small simple house made of wood: a log cabin at the edge of the lake
 
-#### Dinner (8 words)
+#### Dinner (11 words)
 - `peanut (noun)`  /ˈpiːnʌt/ <br> an oval-shaped seed of a plant, that grows underground in pairs inside a thin brown shell: peanut/groundnut oil - salted/dry-roast(ed) peanuts <br> <img src='images/peanut.jpg' alt='peanut' width='200'>
 - `starving (adjective)`  /ˈstɑːr.vɪŋ/ <br> very hungry
 - `groceries (noun)`  /ˈɡroʊsəriz/ <br> food and other things for the home that you buy regularly: Can you help me unload the groceries from the car, please?
@@ -2815,6 +2817,9 @@
 - `trolley (noun)`  /ˈtrɑːli/ <br> (American `cart`) a small vehicle for carrying things: a supermarket trolley <br> <img src='images/cart1.jpg' alt='cart1' width='200'>
 - `aisle (noun)`  /aɪl/ <br> a narrow way between rows of seats in a church, theatre, train, etc., or between rows of shelves in a supermarket
 - `toss (verb)`  /tɑːs/ <br> 1. to throw something quickly and without care: I tossed the paper into the bin <br> 2. to move quickly up and down or from side to side; to make something do this: The boat was being tossed by the huge waves <br> 3. to decide something by throwing a coin in the air and seeing which side shows when it falls: We tossed a coin to see who would pay for the meal
+- `any (adjective, pronoun)`  /ˈeni/ <br> 1. a word that you use instead of 'some' in questions and after 'not' and 'if': Have you got any money? - I don't speak any Spanish - She asked if I had any milk - I want some chocolate but there isn't any <br> 2. used for saying that it does not matter which thing or person you choose: Come any day next week - Take any book you want
+- `any (adverb)`  /ˈeni/ <br> used in negative sentences or questions to make an adjective or an adverb stronger: I can't walk any faster - Is your dad feeling any better? - I don't want any more
+- `casual (adjective)`  /ˈkæʒuəl/ <br> 1. showing that you are not worried about something; relaxed: She gave us a casual wave as she passed <br> 2. (used about clothes) not formal: I wear casual clothes like jeans and T-shirts when I'm not at work
 ---
 
 ---
