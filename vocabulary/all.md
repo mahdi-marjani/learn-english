@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2658**
+**Total words: 2666**
 
 ## 📑 Table of Contents
 
@@ -25,8 +25,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (81 words)](#chapter-4-real-world-data-representation-using-tensors-81-words)
-- [Duolingo - Vocabulary (1137 words)](#duolingo---vocabulary-1137-words)
-  - [SECTION 1 (1137 words)](#section-1-1137-words)
+- [Duolingo - Vocabulary (1145 words)](#duolingo---vocabulary-1145-words)
+  - [SECTION 1 (1145 words)](#section-1-1145-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -71,7 +71,7 @@
     - [Bank (30 words)](#bank-30-words)
     - [Contacts (23 words)](#contacts-23-words)
     - [Outdoors (22 words)](#outdoors-22-words)
-    - [Dinner (11 words)](#dinner-11-words)
+    - [Dinner (19 words)](#dinner-19-words)
 - [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -1594,9 +1594,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1137 words)
+## Duolingo - Vocabulary (1145 words)
 
-### SECTION 1 (1137 words)
+### SECTION 1 (1145 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -2812,7 +2812,7 @@
 - `mild (adjective)`  /maɪld/ <br> 1. not strong: This cheese has a mild taste <br> 2. not too hot and not too cold: a mild winter
 - `cabin (noun)`  /ˈkæbɪn/ <br> 1. a small bedroom on a ship <br> 2. the part of a plane where people sit: the passengers in the first-class cabin <br> 3. a small simple house made of wood: a log cabin at the edge of the lake
 
-#### Dinner (11 words)
+#### Dinner (19 words)
 - `peanut (noun)`  /ˈpiːnʌt/ <br> an oval-shaped seed of a plant, that grows underground in pairs inside a thin brown shell: peanut/groundnut oil - salted/dry-roast(ed) peanuts <br> <img src='images/peanut.jpg' alt='peanut' width='200'>
 - `starving (adjective)`  /ˈstɑːr.vɪŋ/ <br> very hungry
 - `groceries (noun)`  /ˈɡroʊsəriz/ <br> food and other things for the home that you buy regularly: Can you help me unload the groceries from the car, please?
@@ -2824,6 +2824,14 @@
 - `any (adjective, pronoun)`  /ˈeni/ <br> 1. a word that you use instead of 'some' in questions and after 'not' and 'if': Have you got any money? - I don't speak any Spanish - She asked if I had any milk - I want some chocolate but there isn't any <br> 2. used for saying that it does not matter which thing or person you choose: Come any day next week - Take any book you want
 - `any (adverb)`  /ˈeni/ <br> used in negative sentences or questions to make an adjective or an adverb stronger: I can't walk any faster - Is your dad feeling any better? - I don't want any more
 - `casual (adjective)`  /ˈkæʒuəl/ <br> 1. showing that you are not worried about something; relaxed: She gave us a casual wave as she passed <br> 2. (used about clothes) not formal: I wear casual clothes like jeans and T-shirts when I'm not at work
+- `for here or to go`  <br> to eat inside or take out: Do you want this food for here or to go? - Here at this restaurant you can get fresh food for here or to go
+- `out of (preposition)`  <br> 1. words that show where from: She took a cake out of the box - She got out of bed (OPPOSITE: into) <br> 2. not in: Fish can't live out of water <br> 3. using something; from: He made a table out of some old pieces of wood <br> 4. from a number or set: Nine out of ten people think that the government is right <br> 5. because of a particular feeling: I was just asking out of curiosity <br> 6. without: We're out of coffee - She's been out of work for six months
+- `olive (noun)`  /ˈɑːlɪv/ <br> a small green or black fruit, that people eat or make into oil <br> <img src='images/olive.jpg' alt='olive' width='200'>
+- `Can I offer you...?`  <br> Would you like...?; Do you want...?: Can I offer you a drink?
+- `server (noun)`  /ˈsɜːrvər/ <br> 1. (computing) a computer program that controls or supplies information to several computers connected in a network; the main computer on which this program is run <br> 2. (sport) a player who is serving, for example in tennis <br> 3. [usually plural] a kitchen utensil (= tool) used for putting food onto somebody’s plate <br> 4. (especially North American English) a person who serves food in a restaurant; a waiter or waitress <br> 5. a person who helps a priest during a church service
+- `crush (verb)`  /krʌʃ/ <br> to press something very hard so that you break or damage it: She sat on my hat and crushed it
+- `lemonade (noun)`  /ˌleməˈneɪd/ <br> 1. (British) a sweet clear drink with bubbles in it: a glass of lemonade <br> 2. a drink that is made from fresh lemon juice, sugar and water
+- `import (verb)`  /ˈɪmpɔːrt/ <br> to buy things from another country and bring them into your country: Britain imports oranges from Spain (OPPOSITE: export)
 ---
 
 ---
