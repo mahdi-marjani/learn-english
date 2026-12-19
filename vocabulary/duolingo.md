@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1145**
+**Total words: 1153**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1145 words)](#section-1-1145-words)
+- [SECTION 1 (1153 words)](#section-1-1153-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -49,11 +49,11 @@
   - [Bank (30 words)](#bank-30-words)
   - [Contacts (23 words)](#contacts-23-words)
   - [Outdoors (22 words)](#outdoors-22-words)
-  - [Dinner (19 words)](#dinner-19-words)
+  - [Dinner (27 words)](#dinner-27-words)
 
 ---
 
-## SECTION 1 (1145 words)
+## SECTION 1 (1153 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1210,7 +1210,7 @@
 - `interest (noun)`  /ˈɪntrəst/ <br> 1. (no plural) wanting to know or learn about somebody or something: He read the story with interest - He takes no interest in politics <br> 2. (plural interests) something that you like doing or learning about: His interests are computers and rock music <br> 3. (no plural) the extra money that you pay back if you borrow money or that you receive if you put money in a bank
 - `limit (noun)`  /ˈlɪmɪt/ <br> the most that is possible or allowed: There is a limit to the amount of pain we can bear - What is the speed limit (= how fast are you allowed to go)?
 - `business (noun)`  /ˈbɪznəs/ <br> company
-- `treat (noun)`  /triːt/ <br> something special or enjoyable that makes somebody happy: My parents took me to the theatre as a treat for my birthday - This cake is my treat - Let's go out for lunch _ my treat (= I will pay)
+- `treat (noun)`  /triːt/ <br> something very pleasant that somebody can enjoy, especially something that you give somebody or do for them: My parents took me to the theatre as a treat for my birthday - This cake is my treat - Let's go out for lunch _ my treat (= I will pay)
 - `afford (verb)`  /əˈfɔːrd/ <br> `can afford something` If you can afford something, you have enough money to pay for it: I can't afford a holiday this year
 - `balance (noun)`  /ˈbæləns/ <br> 1. (no plural) when two things are the same, so that one is not bigger or more important, for example: You need a balance between work and play <br> 2. (no plural) the ability to keep steady with an equal amount of weight on each side of the body: I struggled to keep my balance on my new skates - She cycled round the corner, lost her balance and fell off <br> 3. (plural balances) the amount of money that is left after you have used some money: I must check my bank balance (= find out how much I have in my account)
 - `up to date (adjective)`  <br> modern; using new information: Is this information up to date?
@@ -1269,7 +1269,7 @@
 - `mild (adjective)`  /maɪld/ <br> 1. not strong: This cheese has a mild taste <br> 2. not too hot and not too cold: a mild winter
 - `cabin (noun)`  /ˈkæbɪn/ <br> 1. a small bedroom on a ship <br> 2. the part of a plane where people sit: the passengers in the first-class cabin <br> 3. a small simple house made of wood: a log cabin at the edge of the lake
 
-### Dinner (19 words)
+### Dinner (27 words)
 - `peanut (noun)`  /ˈpiːnʌt/ <br> an oval-shaped seed of a plant, that grows underground in pairs inside a thin brown shell: peanut/groundnut oil - salted/dry-roast(ed) peanuts <br> <img src='images/peanut.jpg' alt='peanut' width='200'>
 - `starving (adjective)`  /ˈstɑːr.vɪŋ/ <br> very hungry
 - `groceries (noun)`  /ˈɡroʊsəriz/ <br> food and other things for the home that you buy regularly: Can you help me unload the groceries from the car, please?
@@ -1289,4 +1289,12 @@
 - `crush (verb)`  /krʌʃ/ <br> to press something very hard so that you break or damage it: She sat on my hat and crushed it
 - `lemonade (noun)`  /ˌleməˈneɪd/ <br> 1. (British) a sweet clear drink with bubbles in it: a glass of lemonade <br> 2. a drink that is made from fresh lemon juice, sugar and water
 - `import (verb)`  /ˈɪmpɔːrt/ <br> to buy things from another country and bring them into your country: Britain imports oranges from Spain (OPPOSITE: export)
+- `disgusting (adjective)`  /dɪsˈɡʌstɪŋ/ <br> very unpleasant: What a disgusting smell
+- `yuck (exclamation)`  /jʌk/ <br> (informal) a word that you say when you think something looks or tastes disgusting: Yuck! I hate cabbage
+- `send (verb)`  /send/ <br> 1. to make something go somewhere, especially a letter or a message: I sent a message to John - Have you sent your parents a postcard? <br> 2. to make somebody go somewhere: My company is sending me to New York - He was sent to prison for ten years <br> `send for somebody or something` to ask for somebody or something to come to you: Send for an ambulance <br> `send something off` to post something: I'll send the letter off today <br> `send something back` If you send back something that's been delivered to you, you return it because there's a problem with it (SAME MEANING: return): Bob sent back the soup because it was cold - The jacket I ordered arrived in the mail, but it was the wrong colour so I sent it back - The tuna smelled strange, so we sent it back
+- `noodle (noun)`  /ˈnuːdl/ <br> a food in the form of long, thin strips made from flour or rice, water, and often egg, cooked in boiling liquid: chicken noodle soup <br> <img src='images/noodle.jpg' alt='noodle' width='200'>
+- `gross (adjective)`  /ɡroʊs/ <br> 1. [only before noun] being the total amount of something before anything is taken away: gross weight (= including the container or wrapping) - gross income/wage (= before taxes, etc. are taken away) - The family have three children and a gross income of £50,000 <br> 2. [only before noun] (formal or law) (of a crime, etc.) very obvious and unacceptable: a gross violation of human rights <br> 3. (informal) very unpleasant (SAME MEANING: disgusting): ‘He ate it with mustard.’ ‘Oh, gross!’ <br> 4. very rude (SAME MEANING: crude): gross behaviour <br> 5. (offensive) used to describe somebody/something that you think is very fat and ugly
+- `eat (verb)`  /iːt/ <br> 1. to put food in your mouth and swallow it: Have you eaten all the chocolates? - Do you want something to eat? <br> 2. to have a meal: What time shall we eat? <br> `eat out` to have a meal in a restaurant: We don't eat out very often
+- `here (adverb)`  /hɪr/ <br> in, at or to this place: Your glasses are here - Come here, please - Here's my car - Here comes the bus - Here is your coffee <br> `here and there` in different places: There were groups of people here and there along the beach <br> `here goes` (informal) words that you say before you do something exciting or dangerous: ‘Here goes,’ said Sue, and jumped into the river <br> `here you are` words that you say when you give something to somebody: ‘Can I borrow a pen, please?’ ‘Yes, here you are.’
+- `split (verb)`  /splɪt/ <br> 1. to divide or separate; to make this happen: I split the wood with an axe - We split the money between us - The teacher told us to split into groups <br> 2. to tear or break apart; to make this happen: His jeans split when he sat down - How did you split your lip? <br> `split up` to stop being together: He has split up with his girlfriend
 ---
