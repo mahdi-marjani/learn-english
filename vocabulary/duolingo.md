@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1153**
+**Total words: 1155**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1153 words)](#section-1-1153-words)
+- [SECTION 1 (1155 words)](#section-1-1155-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -50,10 +50,11 @@
   - [Contacts (23 words)](#contacts-23-words)
   - [Outdoors (22 words)](#outdoors-22-words)
   - [Dinner (27 words)](#dinner-27-words)
+  - [Concert (2 words)](#concert-2-words)
 
 ---
 
-## SECTION 1 (1153 words)
+## SECTION 1 (1155 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1297,4 +1298,8 @@
 - `eat (verb)`  /iːt/ <br> 1. to put food in your mouth and swallow it: Have you eaten all the chocolates? - Do you want something to eat? <br> 2. to have a meal: What time shall we eat? <br> `eat out` to have a meal in a restaurant: We don't eat out very often
 - `here (adverb)`  /hɪr/ <br> in, at or to this place: Your glasses are here - Come here, please - Here's my car - Here comes the bus - Here is your coffee <br> `here and there` in different places: There were groups of people here and there along the beach <br> `here goes` (informal) words that you say before you do something exciting or dangerous: ‘Here goes,’ said Sue, and jumped into the river <br> `here you are` words that you say when you give something to somebody: ‘Can I borrow a pen, please?’ ‘Yes, here you are.’
 - `split (verb)`  /splɪt/ <br> 1. to divide or separate; to make this happen: I split the wood with an axe - We split the money between us - The teacher told us to split into groups <br> 2. to tear or break apart; to make this happen: His jeans split when he sat down - How did you split your lip? <br> `split up` to stop being together: He has split up with his girlfriend
+
+### Concert (2 words)
+- `guitarist (noun)`  /ɡɪˈtɑːr.ɪst/ <br> a person who plays the guitar: a classical/folk/rock guitarist
+- `revelation (noun)`  /ˌrevəˈleɪʃn/ <br> a surprising and secret fact or idea: The revelation that she was a great guitarist shocked us
 ---
