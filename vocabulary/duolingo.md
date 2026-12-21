@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1155**
+**Total words: 1166**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1155 words)](#section-1-1155-words)
+- [SECTION 1 (1166 words)](#section-1-1166-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -50,11 +50,11 @@
   - [Contacts (23 words)](#contacts-23-words)
   - [Outdoors (22 words)](#outdoors-22-words)
   - [Dinner (27 words)](#dinner-27-words)
-  - [Concert (2 words)](#concert-2-words)
+  - [Concert (13 words)](#concert-13-words)
 
 ---
 
-## SECTION 1 (1155 words)
+## SECTION 1 (1166 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1299,7 +1299,18 @@
 - `here (adverb)`  /hɪr/ <br> in, at or to this place: Your glasses are here - Come here, please - Here's my car - Here comes the bus - Here is your coffee <br> `here and there` in different places: There were groups of people here and there along the beach <br> `here goes` (informal) words that you say before you do something exciting or dangerous: ‘Here goes,’ said Sue, and jumped into the river <br> `here you are` words that you say when you give something to somebody: ‘Can I borrow a pen, please?’ ‘Yes, here you are.’
 - `split (verb)`  /splɪt/ <br> 1. to divide or separate; to make this happen: I split the wood with an axe - We split the money between us - The teacher told us to split into groups <br> 2. to tear or break apart; to make this happen: His jeans split when he sat down - How did you split your lip? <br> `split up` to stop being together: He has split up with his girlfriend
 
-### Concert (2 words)
+### Concert (13 words)
 - `guitarist (noun)`  /ɡɪˈtɑːr.ɪst/ <br> a person who plays the guitar: a classical/folk/rock guitarist
 - `revelation (noun)`  /ˌrevəˈleɪʃn/ <br> a surprising and secret fact or idea: The revelation that she was a great guitarist shocked us
+- `out (adjective, adverb)`  /ɑʊt/ <br> 1. away from the inside of a place: When you go out, please close the door - She opened the box and took out a picture (OPPOSITE: in) <br> 2. not at home or not in the place where you work: I phoned Steve but he was out - I went out to the cinema last night (OPPOSITE: in) <br> 3. not burning or shining: The fire went out <br> 4. not hidden; that you can see: Look! The sun is out! - All the flowers are out (= open) <br> 5. in a loud voice: She cried out in pain <br> 6. (esp. of a book, movie, or recording) published; available to the public: it's a great album, and it's out now
+- `play (verb)`  /pleɪ/ <br> 1. to have fun; to do something to enjoy yourself: The children were playing with their toys <br> 2. to take part in a game: I like playing tennis - Do you know how to play chess? <br> 3. to make music with a musical instrument: My sister plays the piano very well <br> 4. to put a record, CD, DVD, etc. in a machine and listen to it: Shall I play the CD again? <br> 5. to act the part of somebody in a play: Who wants to play the policeman?
+- `hit (noun)`  /hɪt/ <br> 1. touching somebody or something hard: That was a good hit! (= in a game of cricket or baseball, for example) <br> 2. a person or thing that is very popular (= a lot of people like): This song was a hit in the US <br> 3. a successful pop song or record: That singer has so many hits - She played all her old hits <br> 4. (computers) a result of a search on a computer, especially on the internet
+- `hustle (verb)`  /ˈhʌsl/ <br> 1. `hustle somebody + adv./prep.` to make somebody move quickly by pushing them in a rough, aggressive way: He grabbed her arm and hustled her out of the room - I was hustled into a waiting car - After giving his speech, Johnson was hustled out of the hall by bodyguards <br> 2. `hustle somebody (into something)` to force somebody to make a decision before they are ready or sure: The salesman hustled me into buying a new phone <br> 3. `hustle (something)` (especially North American English, informal) to sell or obtain something, often illegally: They survive by hustling on the streets <br> 4. (North American English, informal) to act in an aggressive way or with a lot of energy <br> 5. (North American English) to work as a prostitute
+- `hustler (noun)`  /ˈhʌslər/ <br> 1. (especially North American English) a person who tries to trick somebody into giving them money: a street hustler selling fake designer T-shirts <br> 2. (North American English) a person who works as a prostitute
+- `board game (noun)`  /ˈbɔːrd ˌɡeɪm/ <br> any game played on a board, often using dice and small pieces that are moved around <br> <img src='images/board-game.jpg' alt='board-game' width='200'>
+- `push-up (noun)`  /ˈpʊʃ.ʌp/ <br> a physical exercise in which you lie flat with your face towards the floor and try to push up your body with your arms while keeping your legs and your back straight <br> <img src='images/push-up.jpg' alt='push-up' width='200'>
+- `punching bag (noun)`  /ˈpʌntʃɪŋ bæɡ/ <br> a heavy leather bag, hung on a rope, which is hit with the fists (= closed hands), especially by boxers as part of training, or as a form of exercise <br> <img src='images/punching-bag.jpg' alt='punching-bag' width='200'>
+- `punch (verb)`  /pʌntʃ/ <br> 1. to hit somebody or something hard with your closed hand (your fist): He punched me on the nose <br> 2. to make a hole in something with a special tool: The ticket collector punched my ticket
+- `punch (noun)`  /pʌntʃ/ <br> a hard hit made with the fist (= closed hand): a punch on the chin/face
+- `book (verb)`  /bʊk/ <br> reserve a place: She booked a table for dinner - The hotel is fully booked (= all the rooms are full)
 ---
