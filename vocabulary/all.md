@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2691**
+**Total words: 2693**
 
 ## 📑 Table of Contents
 
@@ -12,7 +12,7 @@
     - [E5 (36 words)](#e5-36-words)
     - [E6 (12 words)](#e6-12-words)
     - [E7 (39 words)](#e7-39-words)
-- [Deep Learning with PyTorch - Vocabulary (1254 words)](#deep-learning-with-pytorch---vocabulary-1254-words)
+- [Deep Learning with PyTorch - Vocabulary (1256 words)](#deep-learning-with-pytorch---vocabulary-1256-words)
   - [Deep Learning with PyTorch (37 words)](#deep-learning-with-pytorch-37-words)
   - [foreword (52 words)](#foreword-52-words)
   - [preface (91 words)](#preface-91-words)
@@ -20,11 +20,11 @@
   - [about this book (162 words)](#about-this-book-162-words)
   - [about the authors (22 words)](#about-the-authors-22-words)
   - [about the cover illustration (42 words)](#about-the-cover-illustration-42-words)
-  - [Part 1: Core PyTorch (790 words)](#part-1-core-pytorch-790-words)
+  - [Part 1: Core PyTorch (792 words)](#part-1-core-pytorch-792-words)
     - [Chapter 1: Introducing deep learning and the PyTorch Library (290 words)](#chapter-1-introducing-deep-learning-and-the-pytorch-library-290-words)
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
-    - [Chapter 4: Real-world data representation using tensors (81 words)](#chapter-4-real-world-data-representation-using-tensors-81-words)
+    - [Chapter 4: Real-world data representation using tensors (83 words)](#chapter-4-real-world-data-representation-using-tensors-83-words)
 - [Duolingo - Vocabulary (1170 words)](#duolingo---vocabulary-1170-words)
   - [SECTION 1 (1170 words)](#section-1-1170-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
@@ -305,7 +305,7 @@
 
 ---
 
-## Deep Learning with PyTorch - Vocabulary (1254 words)
+## Deep Learning with PyTorch - Vocabulary (1256 words)
 
 ### Deep Learning with PyTorch (37 words)
 - `foreword`  <br> پیش‌گفتار (معمولاً توسط متخصص یا فرد مشهور غیر از نویسنده)
@@ -792,7 +792,7 @@
 - `brought back`  <br> دوباره زنده کردن، احیا کردن
 ---
 
-### Part 1: Core PyTorch (790 words)
+### Part 1: Core PyTorch (792 words)
 - `gain`  /ɡeɪn/ <br> 1. to get something that you want or need: I gained useful experience from that job <br> 2. to get more of something: I have gained weight recently
 - `work out`  <br> to find a solution to a problem or understand how something works
 - `relate`  /rɪˈleɪt/ <br> 1. to show or to make a connection between two or more things: I found it difficult to relate the two ideas in my mind <br> 2. relate to somebody or something to be connected to somebody or something: We don't need to listen to this, as it doesn't relate to our situation
@@ -1509,7 +1509,7 @@
 - `interpretable (adjective)`  /ɪnˈtɜːrprətəbl/ <br> capable of being understood; If something is interpretable, it is possible to find its meaning or possible to find a particular meaning in it: interpretable data - A simple model is more interpretable because people can see why it made a decision
 - `utilize (verb)`  /ˈjuːtəlaɪz/ <br> (formal) use
 
-#### Chapter 4: Real-world data representation using tensors (81 words)
+#### Chapter 4: Real-world data representation using tensors (83 words)
 - `central (adjective)`  /ˈsentrəl/ <br> 1. in or near the middle of a place: I live in central Berlin <br> 2. most important; main: Honesty is central to any friendship - She plays the central character Alexandra
 - `dexterity (noun)`  /dekˈster.ə.t̬i/ <br> skill in doing something, especially with your hands: Playing the piano needs a lot of finger dexterity - You need good manual dexterity to be a dentist
 - `appropriate (adjective)`  /əˈproʊ.pri.ət/ <br> suitable or right for a particular situation, person, etc.: Jeans and T-shirts are not appropriate for a job interview (OPPOSITE: inappropriate)
@@ -1591,6 +1591,8 @@
 - `rating (noun)`  /ˈreɪtɪŋ/ <br> 1. a score or level that shows how good something is: This restaurant has a high rating - The hotel has a five-star rating <br> 2. (plural) the number of people who watch a TV show: The show had low ratings last year
 - `discrete (adjective)`  /dɪˈskriːt/ <br> separate and different from other things of the same type (SAME MEANING: separate): The organisms can be divided into discrete categories - The test has three discrete levels: easy, medium, and hard
 - `intermediate (adjective)`  /ˌɪntərˈmiːdiət/ <br> being between two other related things, levels, or points: an intermediate stage/step in a process - There are three levels of difficulty in this game: low, intermediate, and high
+- `counterpart (noun)`  /ˈkaʊntərpɑːrt/ <br> a person or thing that has the same job or purpose as another one in a different place or group: The French minister met his German counterpart
+- `minister (noun)`  /ˈmɪnɪstər/ <br> 1. an important person in the government: the Health Minister <br> 2. a priest in some Christian churches
 ---
 
 ---
