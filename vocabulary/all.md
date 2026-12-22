@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2687**
+**Total words: 2691**
 
 ## 📑 Table of Contents
 
@@ -25,8 +25,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (81 words)](#chapter-4-real-world-data-representation-using-tensors-81-words)
-- [Duolingo - Vocabulary (1166 words)](#duolingo---vocabulary-1166-words)
-  - [SECTION 1 (1166 words)](#section-1-1166-words)
+- [Duolingo - Vocabulary (1170 words)](#duolingo---vocabulary-1170-words)
+  - [SECTION 1 (1170 words)](#section-1-1170-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -72,7 +72,7 @@
     - [Contacts (23 words)](#contacts-23-words)
     - [Outdoors (22 words)](#outdoors-22-words)
     - [Dinner (27 words)](#dinner-27-words)
-    - [Concert (13 words)](#concert-13-words)
+    - [Concert (17 words)](#concert-17-words)
 - [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -1595,9 +1595,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1166 words)
+## Duolingo - Vocabulary (1170 words)
 
-### SECTION 1 (1166 words)
+### SECTION 1 (1170 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -2842,7 +2842,7 @@
 - `here (adverb)`  /hɪr/ <br> in, at or to this place: Your glasses are here - Come here, please - Here's my car - Here comes the bus - Here is your coffee <br> `here and there` in different places: There were groups of people here and there along the beach <br> `here goes` (informal) words that you say before you do something exciting or dangerous: ‘Here goes,’ said Sue, and jumped into the river <br> `here you are` words that you say when you give something to somebody: ‘Can I borrow a pen, please?’ ‘Yes, here you are.’
 - `split (verb)`  /splɪt/ <br> 1. to divide or separate; to make this happen: I split the wood with an axe - We split the money between us - The teacher told us to split into groups <br> 2. to tear or break apart; to make this happen: His jeans split when he sat down - How did you split your lip? <br> `split up` to stop being together: He has split up with his girlfriend
 
-#### Concert (13 words)
+#### Concert (17 words)
 - `guitarist (noun)`  /ɡɪˈtɑːr.ɪst/ <br> a person who plays the guitar: a classical/folk/rock guitarist
 - `revelation (noun)`  /ˌrevəˈleɪʃn/ <br> a surprising and secret fact or idea: The revelation that she was a great guitarist shocked us
 - `out (adjective, adverb)`  /ɑʊt/ <br> 1. away from the inside of a place: When you go out, please close the door - She opened the box and took out a picture (OPPOSITE: in) <br> 2. not at home or not in the place where you work: I phoned Steve but he was out - I went out to the cinema last night (OPPOSITE: in) <br> 3. not burning or shining: The fire went out <br> 4. not hidden; that you can see: Look! The sun is out! - All the flowers are out (= open) <br> 5. in a loud voice: She cried out in pain <br> 6. (esp. of a book, movie, or recording) published; available to the public: it's a great album, and it's out now
@@ -2856,6 +2856,10 @@
 - `punch (verb)`  /pʌntʃ/ <br> 1. to hit somebody or something hard with your closed hand (your fist): He punched me on the nose <br> 2. to make a hole in something with a special tool: The ticket collector punched my ticket
 - `punch (noun)`  /pʌntʃ/ <br> a hard hit made with the fist (= closed hand): a punch on the chin/face
 - `book (verb)`  /bʊk/ <br> reserve a place: She booked a table for dinner - The hotel is fully booked (= all the rooms are full)
+- `have fun (collocation)`  <br> to enjoy yourself: Invite a friend to the party, and have fun! - I believe people should spend their twenties living and having fun
+- `beautifully (adverb)`  /ˈbjuː.tɪ.fəl.i/ <br> 1. in a beautiful way: She sings beautifully - a beautifully decorated house <br> 2. very well; in a pleasing way: My leg has healed beautifully
+- `heal (verb)`  /hiːl/ <br> to become well again; to make something well again: The cut on his leg healed slowly
+- `karaoke (noun)`  /ˌker.iˈoʊ.ki/ <br> singing songs with music but no voice; a type of entertainment in which a machine plays only the music of popular songs so that people can sing the words themselves: a karaoke machine/night/bar
 ---
 
 ---
