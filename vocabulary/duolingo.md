@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1170**
+**Total words: 1183**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1170 words)](#section-1-1170-words)
+- [SECTION 1 (1183 words)](#section-1-1183-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -50,11 +50,11 @@
   - [Contacts (23 words)](#contacts-23-words)
   - [Outdoors (22 words)](#outdoors-22-words)
   - [Dinner (27 words)](#dinner-27-words)
-  - [Concert (17 words)](#concert-17-words)
+  - [Concert (30 words)](#concert-30-words)
 
 ---
 
-## SECTION 1 (1170 words)
+## SECTION 1 (1183 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1299,7 +1299,7 @@
 - `here (adverb)`  /hɪr/ <br> in, at or to this place: Your glasses are here - Come here, please - Here's my car - Here comes the bus - Here is your coffee <br> `here and there` in different places: There were groups of people here and there along the beach <br> `here goes` (informal) words that you say before you do something exciting or dangerous: ‘Here goes,’ said Sue, and jumped into the river <br> `here you are` words that you say when you give something to somebody: ‘Can I borrow a pen, please?’ ‘Yes, here you are.’
 - `split (verb)`  /splɪt/ <br> 1. to divide or separate; to make this happen: I split the wood with an axe - We split the money between us - The teacher told us to split into groups <br> 2. to tear or break apart; to make this happen: His jeans split when he sat down - How did you split your lip? <br> `split up` to stop being together: He has split up with his girlfriend
 
-### Concert (17 words)
+### Concert (30 words)
 - `guitarist (noun)`  /ɡɪˈtɑːr.ɪst/ <br> a person who plays the guitar: a classical/folk/rock guitarist
 - `revelation (noun)`  /ˌrevəˈleɪʃn/ <br> a surprising and secret fact or idea: The revelation that she was a great guitarist shocked us
 - `out (adjective, adverb)`  /ɑʊt/ <br> 1. away from the inside of a place: When you go out, please close the door - She opened the box and took out a picture (OPPOSITE: in) <br> 2. not at home or not in the place where you work: I phoned Steve but he was out - I went out to the cinema last night (OPPOSITE: in) <br> 3. not burning or shining: The fire went out <br> 4. not hidden; that you can see: Look! The sun is out! - All the flowers are out (= open) <br> 5. in a loud voice: She cried out in pain <br> 6. (esp. of a book, movie, or recording) published; available to the public: it's a great album, and it's out now
@@ -1317,4 +1317,17 @@
 - `beautifully (adverb)`  /ˈbjuː.tɪ.fəl.i/ <br> 1. in a beautiful way: She sings beautifully - a beautifully decorated house <br> 2. very well; in a pleasing way: My leg has healed beautifully
 - `heal (verb)`  /hiːl/ <br> to become well again; to make something well again: The cut on his leg healed slowly
 - `karaoke (noun)`  /ˌker.iˈoʊ.ki/ <br> singing songs with music but no voice; a type of entertainment in which a machine plays only the music of popular songs so that people can sing the words themselves: a karaoke machine/night/bar
+- `admission (noun)`  /ədˈmɪʃn/ <br> 1. (no plural) allowing somebody to go into a school, club, public place, etc.: There is no admission to the park after 8 p.m - All those who were not wearing a tie were refused admission to the club <br> 2. (no plural) the amount of money that you have to pay to go into a place: Admission to the zoo is $10 <br> 3. when you agree that you did something wrong or bad: an admission of guilt
+- `unforgettable (adjective)`  /ˌʌnfərˈɡetəbl/ <br> impossible to forget
+- `historic (adjective)`  /hɪˈstɔːrɪk/ <br> important because of its past: It was a historic moment when man first walked on the moon
+- `balcony (noun)`  /ˈbæl.kə.ni/ <br> 1. an area with a wall or bars around it that is joined to the outside wall of a building on an upper level: We had a drink on the hotel balcony <br> <img src='images/balcony1.jpg' alt='balcony1' width='200'> <br> 2. an area of seats at an upper level in a theatre: Our seats are in row F of the balcony <br> <img src='images/balcony2.jpg' alt='balcony2' width='200'>
+- `backstage (noun)`  /ˌbækˈsteɪdʒ/ <br> 1. behind the stage; in the part of a theatre where the actors and artists get ready and wait to perform: After the show, we were allowed to go backstage to meet the cast <br> 2. away from the attention of the public; in secret: I'd like to know what really goes on backstage in government
+- `bouncing (adjective)`  /ˈbaʊnsɪŋ/ <br> 1. jumping up and down: The ball is bouncing <br> 2. (of a baby) healthy and full of energy: a bouncing baby boy
+- `excitement (noun)`  /ɪkˈsaɪtmənt/ <br> a feeling of being excited: There was a great excitement in the stadium before the match began
+- `script (noun)`  /skrɪpt/ <br> the written words that actors speak in a play or film: I read the movie script
+- `flat (adjective)`  /flæt/ <br> 1. having a level surface, not curved or sloping, and without holes or any bits sticking out: I need a flat surface to write on <br> 2. (of land) without any slopes or hills: The road stretched ahead across the flat landscape - The desert was flat, mile after mile <br> 3. (of an area of water) calm and without waves: The sea was almost completely flat <br> 4. broad but not very high: Chapattis are a kind of flat Indian bread <br> 5. not exciting; not feeling or showing interest or enthusiasm: He felt very flat after his friends had gone home <br> 6. (of a voice) not showing much emotion; not changing much in tone: Her voice was flat and expressionless <br> 7. (of colours/pictures) very smooth, with no contrast between light and dark, and giving no impression of depth: Acrylic paints can be used to create large, flat blocks of colour <br> 8. (business) not very successful because very little is being sold; not changing or increasing: The housing market has been flat for months <br> 9. [only before noun] (of an answer) firm and direct, leaving no room for discussion; not allowing discussion or argument; definite: My request got a flat 'no' - Her request was met with a flat refusal <br> 10. (of a drink) with no bubbles left: The soda was warm and had gone flat <br> 11. (of a tyre) not containing enough air, usually because of a hole: We got a flat tyre on the way to the airport <br> 12. (of feet) with little or no natural raised curves under the feet: He has flat feet <br> `as flat as a pancake` (informal) completely flat: I sat on the box and now it's as flat as a pancake <br> `flat on your back` (informal) in bed because you are ill: The flu had me flat on my back all week <br> `in a (flat) spin` very confused, worried or excited: The surprise visit put us all in a flat spin
+- `bulletin board (noun)`  /ˈbʊlətɪn bɔːrd/ <br> 1. (American) (British `noticeboard`) a board for notices; a board on a wall for information: The teacher put the exam results on the bulletin board <br> <img src='images/bulletin-board.jpg' alt='bulletin-board' width='200'> <br> 2. (computing) a place on a computer network where any user can write or read messages
+- `board (noun)`  /bɔːrd/ <br> 1. a long thin flat piece of wood: I nailed a board across the broken window - floorboards <br> 2. a flat piece of wood, for example, that you use for a special purpose: There is a list of names on the noticeboard - a chessboard - an ironing board <br> 3. a group of people who have a special job, for example controlling a company: the board of directors <br> `on board` on a ship or a plane: How many passengers are on board?
+- `nest (noun)`  /nest/ <br> a place where a bird, snake, insect, etc. keeps its eggs or its babies: a bird's nest <br> <img src='images/nest.jpg' alt='nest' width='200'>
+- `nest (verb)`  /nest/ <br> to make and live in a nest: The ducks are nesting by the river
 ---
