@@ -2875,7 +2875,7 @@
               "word": "rob (verb)",
               "phonetic": "/rɑːb/",
               "mean_fa": "",
-              "mean_en": "steal from: They robbed a bank"
+              "mean_en": "to steal money or property from a person or place: They robbed a bank"
             },
             {
               "word": "jail",
@@ -7329,6 +7329,47 @@
               "phonetic": "/nest/",
               "mean_fa": "",
               "mean_en": "to make and live in a nest: The ducks are nesting by the river"
+            },
+            {
+              "word": "section (noun)",
+              "phonetic": "/ˈsekʃn/",
+              "mean_fa": "",
+              "mean_en": "one of the parts of something: This section of the road is closed"
+            },
+            {
+              "word": "upper-level (noun)",
+              "phonetic": "/ˌʌpər ˈlevl/",
+              "mean_fa": "",
+              "mean_en": "at or of a level that is higher in position or status"
+            }
+          ]
+        },
+        {
+          "heading": "Crime",
+          "words": [
+            {
+              "word": "protect (verb)",
+              "phonetic": "/prəˈtekt/",
+              "mean_fa": "",
+              "mean_en": "to keep somebody or something safe: Parents try to protect their children from danger - Wear a hat to protect your head against the sun"
+            },
+            {
+              "word": "robbery (noun)",
+              "phonetic": "/ˈrɑːbəri/",
+              "mean_fa": "",
+              "mean_en": "the crime of stealing; taking something that is not yours from a person or a place: armed robbery (= using a gun, knife, etc.) - What time did the robbery take place?"
+            },
+            {
+              "word": "suspicious (adjective)",
+              "phonetic": "/səˈspɪʃəs/",
+              "mean_fa": "",
+              "mean_en": "1. If you are suspicious, you do not believe somebody or something, or you feel that something is wrong: The police are suspicious of her story <br> 2. A person or thing that is suspicious makes you feel that something is wrong: Anyone who sees anything suspicious should contact the police"
+            },
+            {
+              "word": "guard (noun)",
+              "phonetic": "/ɡɑːrd/",
+              "mean_fa": "",
+              "mean_en": "a person who keeps somebody or something safe from other people, or who stops somebody from escaping: There are security guards outside the bank - The soldiers were on guard outside the palace (= guarding the palace) <br> `be on your guard` to be ready if something bad happens"
             }
           ]
         }

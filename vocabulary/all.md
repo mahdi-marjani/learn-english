@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2706**
+**Total words: 2712**
 
 ## 📑 Table of Contents
 
@@ -25,8 +25,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (83 words)](#chapter-4-real-world-data-representation-using-tensors-83-words)
-- [Duolingo - Vocabulary (1183 words)](#duolingo---vocabulary-1183-words)
-  - [SECTION 1 (1183 words)](#section-1-1183-words)
+- [Duolingo - Vocabulary (1189 words)](#duolingo---vocabulary-1189-words)
+  - [SECTION 1 (1189 words)](#section-1-1189-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -72,7 +72,8 @@
     - [Contacts (23 words)](#contacts-23-words)
     - [Outdoors (22 words)](#outdoors-22-words)
     - [Dinner (27 words)](#dinner-27-words)
-    - [Concert (30 words)](#concert-30-words)
+    - [Concert (32 words)](#concert-32-words)
+    - [Crime (4 words)](#crime-4-words)
 - [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -808,7 +809,7 @@
 - `by`  <br> 1. very near (SAME MEANING: beside): The telephone is by the door - They live by the sea <br> 2. a word that shows who or what did something: a painting by Matisse - She was caught by the police <br> 3. using or doing something: I go to work by train - He paid by cheque - You turn the computer on by pressing this button <br> 4. as a result of something: I got on the wrong bus by mistake - We met by chance <br> 5. not later than: I must finish this work by six o'clock <br> 6. from one side of somebody or something to the other (SAME MEANING: past): He walked by me without speaking <br> 7. used for showing the measurements of an area: The table is six feet by three feet (= six feet long and three feet wide)
 
 #### Chapter 1: Introducing deep learning and the PyTorch Library (290 words)
-- `poor`  /pʊr/ <br> not good enough; of low quality
+- `poor`  /pʊr/ <br> 1. with very little money: She was too poor to buy clothes for her children (OPPOSITE: rich) <br> 2. a word that you use when you feel sad because somebody has problems: Poor Tina! She's feeling ill <br> 3. bad: My grandfather is in very poor health
 - `term`  /tɜːrm/ <br> a word or group of words used to describe something
 - `set (noun)`  /set/ <br> a group of things of the same kind, or a group of things that you use together: a set of six glasses - a tool set
 - `discipline (noun)`  /ˈdɪsəplɪn/ <br> 1. (no plural) teaching you to control yourself and follow rules: Children learn discipline at school - The new manager brought more discipline to the team <br> 2. (plural disciplines) a specific area of academic study or professional practice; a branch of knowledge, typically one studied in higher education: We're looking for people from a wide range of disciplines - Engineering is a discipline that combines math and creativity
@@ -1597,9 +1598,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1183 words)
+## Duolingo - Vocabulary (1189 words)
 
-### SECTION 1 (1183 words)
+### SECTION 1 (1189 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -2098,7 +2099,7 @@
 - `yay`  /jeɪ/ <br> used to show that you are very pleased about something: 'We won.' 'Yay!' - هورا
 - `accuse (verb)`  /əˈkjuːz/ <br> to say that somebody has done something wrong or broken the law: His classmates accused him of cheating in the exam - She was accused of murder
 - `secretary`  /ˈsek.rə.ter.i/ <br> 1. a person who types letters, answers the telephone and does other things in an office <br> 2. one of the most important people in a government: the Secretary of State (= head of the department) for Education
-- `rob (verb)`  /rɑːb/ <br> steal from: They robbed a bank
+- `rob (verb)`  /rɑːb/ <br> to steal money or property from a person or place: They robbed a bank
 - `jail`  /dʒeɪl/ <br> a prison: He was sent to jail for two years <br> <img src='images/jail.jpg' alt='jail' width='200'>
 - `court`  /kɔːrt/ <br> 1. the place where a judge or a group of people (called  a jury) decide if a person has done something wrong, and what the punishment will be: The man will appear in court tomorrow <br> 2. a piece of ground where you can play certain sports: a tennis court - a basketball court
 - `billion`  /ˈbɪl.jən/ <br> one thousand million; 1,000,000,000
@@ -2844,7 +2845,7 @@
 - `here (adverb)`  /hɪr/ <br> in, at or to this place: Your glasses are here - Come here, please - Here's my car - Here comes the bus - Here is your coffee <br> `here and there` in different places: There were groups of people here and there along the beach <br> `here goes` (informal) words that you say before you do something exciting or dangerous: ‘Here goes,’ said Sue, and jumped into the river <br> `here you are` words that you say when you give something to somebody: ‘Can I borrow a pen, please?’ ‘Yes, here you are.’
 - `split (verb)`  /splɪt/ <br> 1. to divide or separate; to make this happen: I split the wood with an axe - We split the money between us - The teacher told us to split into groups <br> 2. to tear or break apart; to make this happen: His jeans split when he sat down - How did you split your lip? <br> `split up` to stop being together: He has split up with his girlfriend
 
-#### Concert (30 words)
+#### Concert (32 words)
 - `guitarist (noun)`  /ɡɪˈtɑːr.ɪst/ <br> a person who plays the guitar: a classical/folk/rock guitarist
 - `revelation (noun)`  /ˌrevəˈleɪʃn/ <br> a surprising and secret fact or idea: The revelation that she was a great guitarist shocked us
 - `out (adjective, adverb)`  /ɑʊt/ <br> 1. away from the inside of a place: When you go out, please close the door - She opened the box and took out a picture (OPPOSITE: in) <br> 2. not at home or not in the place where you work: I phoned Steve but he was out - I went out to the cinema last night (OPPOSITE: in) <br> 3. not burning or shining: The fire went out <br> 4. not hidden; that you can see: Look! The sun is out! - All the flowers are out (= open) <br> 5. in a loud voice: She cried out in pain <br> 6. (esp. of a book, movie, or recording) published; available to the public: it's a great album, and it's out now
@@ -2875,6 +2876,14 @@
 - `board (noun)`  /bɔːrd/ <br> 1. a long thin flat piece of wood: I nailed a board across the broken window - floorboards <br> 2. a flat piece of wood, for example, that you use for a special purpose: There is a list of names on the noticeboard - a chessboard - an ironing board <br> 3. a group of people who have a special job, for example controlling a company: the board of directors <br> `on board` on a ship or a plane: How many passengers are on board?
 - `nest (noun)`  /nest/ <br> a place where a bird, snake, insect, etc. keeps its eggs or its babies: a bird's nest <br> <img src='images/nest.jpg' alt='nest' width='200'>
 - `nest (verb)`  /nest/ <br> to make and live in a nest: The ducks are nesting by the river
+- `section (noun)`  /ˈsekʃn/ <br> one of the parts of something: This section of the road is closed
+- `upper-level (noun)`  /ˌʌpər ˈlevl/ <br> at or of a level that is higher in position or status
+
+#### Crime (4 words)
+- `protect (verb)`  /prəˈtekt/ <br> to keep somebody or something safe: Parents try to protect their children from danger - Wear a hat to protect your head against the sun
+- `robbery (noun)`  /ˈrɑːbəri/ <br> the crime of stealing; taking something that is not yours from a person or a place: armed robbery (= using a gun, knife, etc.) - What time did the robbery take place?
+- `suspicious (adjective)`  /səˈspɪʃəs/ <br> 1. If you are suspicious, you do not believe somebody or something, or you feel that something is wrong: The police are suspicious of her story <br> 2. A person or thing that is suspicious makes you feel that something is wrong: Anyone who sees anything suspicious should contact the police
+- `guard (noun)`  /ɡɑːrd/ <br> a person who keeps somebody or something safe from other people, or who stops somebody from escaping: There are security guards outside the bank - The soldiers were on guard outside the palace (= guarding the palace) <br> `be on your guard` to be ready if something bad happens
 ---
 
 ---
