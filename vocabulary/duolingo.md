@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1189**
+**Total words: 1195**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1189 words)](#section-1-1189-words)
+- [SECTION 1 (1195 words)](#section-1-1195-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -51,11 +51,11 @@
   - [Outdoors (22 words)](#outdoors-22-words)
   - [Dinner (27 words)](#dinner-27-words)
   - [Concert (32 words)](#concert-32-words)
-  - [Crime (4 words)](#crime-4-words)
+  - [Crime (10 words)](#crime-10-words)
 
 ---
 
-## SECTION 1 (1189 words)
+## SECTION 1 (1195 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1334,9 +1334,15 @@
 - `section (noun)`  /ˈsekʃn/ <br> one of the parts of something: This section of the road is closed
 - `upper-level (noun)`  /ˌʌpər ˈlevl/ <br> at or of a level that is higher in position or status
 
-### Crime (4 words)
+### Crime (10 words)
 - `protect (verb)`  /prəˈtekt/ <br> to keep somebody or something safe: Parents try to protect their children from danger - Wear a hat to protect your head against the sun
 - `robbery (noun)`  /ˈrɑːbəri/ <br> the crime of stealing; taking something that is not yours from a person or a place: armed robbery (= using a gun, knife, etc.) - What time did the robbery take place?
 - `suspicious (adjective)`  /səˈspɪʃəs/ <br> 1. If you are suspicious, you do not believe somebody or something, or you feel that something is wrong: The police are suspicious of her story <br> 2. A person or thing that is suspicious makes you feel that something is wrong: Anyone who sees anything suspicious should contact the police
 - `guard (noun)`  /ɡɑːrd/ <br> a person who keeps somebody or something safe from other people, or who stops somebody from escaping: There are security guards outside the bank - The soldiers were on guard outside the palace (= guarding the palace) <br> `be on your guard` to be ready if something bad happens
+- `search (verb)`  /sɜːrtʃ/ <br> to look carefully because you are trying to find somebody or something: I searched everywhere for my pen
+- `mask (noun)`  /mæsk/ <br> a thing that you wear over your face to hide or protect it: a gas mask - The doctors and nurses all wore masks
+- `half-asleep (adjective)`  <br> not completely awake: I was half asleep when you called
+- `eye (noun)`  /aɪ/ <br> one of the two parts in your head that you see with: She's got blue eyes - Open your eyes! <br> `catch somebody's eye` 1. to make somebody look at you: Try to catch the waiter's eye the next time he comes this way <br> 2. If something catches your eye, you see it suddenly: Her bright yellow hat caught my eye <br> `in somebody's eyes` in the opinion of somebody: Richard is 42, but in his mother's eyes, he's still a little boy! <br> `keep an eye on somebody or something` to look after or watch somebody or something: keep an eye out for his car - Will you keep an eye on my bag while I go to the toilet? <br> `see eye to eye with somebody` to agree with somebody: Mr Harper doesn't always see eye to eye with his neighbours
+- `arrange (verb)`  /əˈreɪndʒ/ <br> 1. to make a plan for the future: I have arranged to meet Tim at six o'clock - We arranged a big party for Debbie's birthday <br> 2. to put things in a certain order or place: Arrange the chairs in a circle
+- `ghost (noun)`  /ɡoʊst/ <br> the form of a dead person that a living person thinks they see: Do you believe in ghosts?
 ---
