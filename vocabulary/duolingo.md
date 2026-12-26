@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1195**
+**Total words: 1206**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1195 words)](#section-1-1195-words)
+- [SECTION 1 (1206 words)](#section-1-1206-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -51,11 +51,11 @@
   - [Outdoors (22 words)](#outdoors-22-words)
   - [Dinner (27 words)](#dinner-27-words)
   - [Concert (32 words)](#concert-32-words)
-  - [Crime (10 words)](#crime-10-words)
+  - [Crime (21 words)](#crime-21-words)
 
 ---
 
-## SECTION 1 (1195 words)
+## SECTION 1 (1206 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1334,7 +1334,7 @@
 - `section (noun)`  /ˈsekʃn/ <br> one of the parts of something: This section of the road is closed
 - `upper-level (noun)`  /ˌʌpər ˈlevl/ <br> at or of a level that is higher in position or status
 
-### Crime (10 words)
+### Crime (21 words)
 - `protect (verb)`  /prəˈtekt/ <br> to keep somebody or something safe: Parents try to protect their children from danger - Wear a hat to protect your head against the sun
 - `robbery (noun)`  /ˈrɑːbəri/ <br> the crime of stealing; taking something that is not yours from a person or a place: armed robbery (= using a gun, knife, etc.) - What time did the robbery take place?
 - `suspicious (adjective)`  /səˈspɪʃəs/ <br> 1. If you are suspicious, you do not believe somebody or something, or you feel that something is wrong: The police are suspicious of her story <br> 2. A person or thing that is suspicious makes you feel that something is wrong: Anyone who sees anything suspicious should contact the police
@@ -1345,4 +1345,15 @@
 - `eye (noun)`  /aɪ/ <br> one of the two parts in your head that you see with: She's got blue eyes - Open your eyes! <br> `catch somebody's eye` 1. to make somebody look at you: Try to catch the waiter's eye the next time he comes this way <br> 2. If something catches your eye, you see it suddenly: Her bright yellow hat caught my eye <br> `in somebody's eyes` in the opinion of somebody: Richard is 42, but in his mother's eyes, he's still a little boy! <br> `keep an eye on somebody or something` to look after or watch somebody or something: keep an eye out for his car - Will you keep an eye on my bag while I go to the toilet? <br> `see eye to eye with somebody` to agree with somebody: Mr Harper doesn't always see eye to eye with his neighbours
 - `arrange (verb)`  /əˈreɪndʒ/ <br> 1. to make a plan for the future: I have arranged to meet Tim at six o'clock - We arranged a big party for Debbie's birthday <br> 2. to put things in a certain order or place: Arrange the chairs in a circle
 - `ghost (noun)`  /ɡoʊst/ <br> the form of a dead person that a living person thinks they see: Do you believe in ghosts?
+- `attack (noun)`  /əˈtæk/ <br> 1. a violent act which is done in order to hurt somebody or damage something: There was a terrorist attack on the city <br> 2. a time when you are ill: an attack of flu
+- `attack (verb)`  /əˈtæk/ <br> to start fighting or hurting somebody or something: The army attacked the town - The old man was attacked and his money was stolen
+- `innocent (adjective)`  /ˈɪnəsnt/ <br> If you are innocent, you have not done anything wrong: I didn't steal that money! I'm innocent! - They have imprisoned an innocent man - He claims he's innocent of the crime (OPPOSITE: guilty)
+- `bomb (verb)`  /bɑːm/ <br> to attack people or place with bombs: The city was bombed in the war
+- `explode (verb)`  /ɪkˈsploʊd/ <br> to burst suddenly with a very loud noise: A bomb exploded in the city centre, killing two people <br> <img src='images/explosion.jpg' alt='explosion' width='200'>
+- `burst (verb)`  /bɜːrst/ <br> 1. to break open suddenly or to make something do this: The bag was so full that it burst - he burst the balloon <br> 2. to go or come suddenly: Steve burst into the room
+- `so many`  <br> a large number of: There are so many people here
+- `dresser (noun)`  /ˈdresər/ <br> 1. a piece of furniture containing several drawers, usually for keeping clothes <br> <img src='images/dresser1.jpg' alt='dresser1' width='200'> <br> 2. a low table or cabinet with a mirror or mirrors used while dressing or applying makeup <br> <img src='images/dresser2.jpg' alt='dresser2' width='200'> <br> 3. someone whose job is to help an actor get dressed for a play or is in charge of their costumes <br> <img src='images/dresser3.jpg' alt='dresser3' width='200'> <br> 4. a cabinet or sideboard with shelves for holding items such as dishes or decorative objects <br> <img src='images/dresser4.jpg' alt='dresser4' width='200'> <br> 5. a person who dresses in a distinctive or particular manner: He is a stylish dresser, always wearing tailored suits
+- `report (noun)`  /rɪˈpɔːrt/ <br> 1. something that somebody says or writes about something that has happened: Did you read the newspaper reports about the earthquake? <br> 2. (British) (American `report card`) something that teachers write about a student's work
+- `quiz (noun)`  /kwɪz/ <br> 1. a competition or game in which people try to answer questions: a quiz on television <br> 2. (especially American) an informal test given to students: a reading comprehension quiz
+- `comprehension (noun)`  /ˌkɑːmprɪˈhenʃn/ <br> understanding something that you hear or read: a test in listening comprehension
 ---
