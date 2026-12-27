@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2729**
+**Total words: 2735**
 
 ## 📑 Table of Contents
 
@@ -25,8 +25,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (83 words)](#chapter-4-real-world-data-representation-using-tensors-83-words)
-- [Duolingo - Vocabulary (1206 words)](#duolingo---vocabulary-1206-words)
-  - [SECTION 1 (1206 words)](#section-1-1206-words)
+- [Duolingo - Vocabulary (1212 words)](#duolingo---vocabulary-1212-words)
+  - [SECTION 1 (1212 words)](#section-1-1212-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -73,7 +73,7 @@
     - [Outdoors (22 words)](#outdoors-22-words)
     - [Dinner (27 words)](#dinner-27-words)
     - [Concert (32 words)](#concert-32-words)
-    - [Crime (21 words)](#crime-21-words)
+    - [Crime (27 words)](#crime-27-words)
 - [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -699,7 +699,7 @@
 - `commitment`  /kəˈmɪt.mənt/ <br> 1. (plural commitments) a promise to do something: When I make a commitment, I always stick to it <br> 2. (no plural) being prepared to give a lot of your time and attention to something: I admire his commitment to his work
 - `venue`  <br> the place where an event or meeting happens
 - `dialogue`  <br> conversation
-- `take place`  <br> happen
+- `take place`  <br> to happen: The film festival takes place in October - We may never discover what took place that night
 - `participation`  <br> contribution
 - `remain`  <br> 1. to stay in the same way; to not change: I asked her a question but she remained silent. <br> 2. to stay after other people or things have gone: After the fire, very little remained of the house.
 - `gone`  <br> رفته
@@ -1598,9 +1598,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1206 words)
+## Duolingo - Vocabulary (1212 words)
 
-### SECTION 1 (1206 words)
+### SECTION 1 (1212 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -2879,7 +2879,7 @@
 - `section (noun)`  /ˈsekʃn/ <br> one of the parts of something: This section of the road is closed
 - `upper-level (noun)`  /ˌʌpər ˈlevl/ <br> at or of a level that is higher in position or status
 
-#### Crime (21 words)
+#### Crime (27 words)
 - `protect (verb)`  /prəˈtekt/ <br> to keep somebody or something safe: Parents try to protect their children from danger - Wear a hat to protect your head against the sun
 - `robbery (noun)`  /ˈrɑːbəri/ <br> the crime of stealing; taking something that is not yours from a person or a place: armed robbery (= using a gun, knife, etc.) - What time did the robbery take place?
 - `suspicious (adjective)`  /səˈspɪʃəs/ <br> 1. If you are suspicious, you do not believe somebody or something, or you feel that something is wrong: The police are suspicious of her story <br> 2. A person or thing that is suspicious makes you feel that something is wrong: Anyone who sees anything suspicious should contact the police
@@ -2901,6 +2901,12 @@
 - `report (noun)`  /rɪˈpɔːrt/ <br> 1. something that somebody says or writes about something that has happened: Did you read the newspaper reports about the earthquake? <br> 2. (British) (American `report card`) something that teachers write about a student's work
 - `quiz (noun)`  /kwɪz/ <br> 1. a competition or game in which people try to answer questions: a quiz on television <br> 2. (especially American) an informal test given to students: a reading comprehension quiz
 - `comprehension (noun)`  /ˌkɑːmprɪˈhenʃn/ <br> understanding something that you hear or read: a test in listening comprehension
+- `arrest (verb)`  /əˈrest/ <br> When the police arrest somebody, they take that person away to ask them questions about a crime: The man was arrested for carrying a weapon
+- `commit (verb)`  /kəˈmɪt/ <br> to do something bad: This man has committed a very serious crime
+- `emergency (noun)`  /ɪˈmɜːrdʒənsi/ <br> an issue that needs help fast
+- `smoky (adjective)`  /ˈsmoʊ.ki/ <br> 1. full of smoke: a smoky kitchen <br> 2. producing a lot of smoke: a smoky fire <br> 3. tasting or smelling like smoke: a smoky flavour <br> 4. having the colour or appearance of smoke: smoky blue glass (OPPOSITE: clear)
+- `chase (verb)`  /tʃeɪs/ <br> to run behind somebody or something and try to catch them: The dog chased the cat around the garden - The police chased after the thief but he escaped
+- `wherever (adverb, conjunction)`  /werˈevər/ <br> 1. at, in or to any place: Sit wherever you like <br> 2. a way of saying 'where' more strongly: Wherever did I put my keys?
 ---
 
 ---

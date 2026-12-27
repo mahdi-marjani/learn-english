@@ -410,7 +410,7 @@
 - `commitment`  /kəˈmɪt.mənt/ <br> 1. (plural commitments) a promise to do something: When I make a commitment, I always stick to it <br> 2. (no plural) being prepared to give a lot of your time and attention to something: I admire his commitment to his work
 - `venue`  <br> the place where an event or meeting happens
 - `dialogue`  <br> conversation
-- `take place`  <br> happen
+- `take place`  <br> to happen: The film festival takes place in October - We may never discover what took place that night
 - `participation`  <br> contribution
 - `remain`  <br> 1. to stay in the same way; to not change: I asked her a question but she remained silent. <br> 2. to stay after other people or things have gone: After the fire, very little remained of the house.
 - `gone`  <br> رفته
