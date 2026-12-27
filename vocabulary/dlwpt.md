@@ -1,6 +1,6 @@
 # Deep Learning with PyTorch - Vocabulary
 
-**Total words: 1260**
+**Total words: 1261**
 
 ## 📑 Table of Contents
 
@@ -11,11 +11,11 @@
 - [about this book (162 words)](#about-this-book-162-words)
 - [about the authors (22 words)](#about-the-authors-22-words)
 - [about the cover illustration (42 words)](#about-the-cover-illustration-42-words)
-- [Part 1: Core PyTorch (796 words)](#part-1-core-pytorch-796-words)
+- [Part 1: Core PyTorch (797 words)](#part-1-core-pytorch-797-words)
   - [Chapter 1: Introducing deep learning and the PyTorch Library (290 words)](#chapter-1-introducing-deep-learning-and-the-pytorch-library-290-words)
   - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
   - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
-  - [Chapter 4: Real-world data representation using tensors (87 words)](#chapter-4-real-world-data-representation-using-tensors-87-words)
+  - [Chapter 4: Real-world data representation using tensors (88 words)](#chapter-4-real-world-data-representation-using-tensors-88-words)
 
 ---
 
@@ -504,7 +504,7 @@
 - `brought back`  <br> دوباره زنده کردن، احیا کردن
 ---
 
-## Part 1: Core PyTorch (796 words)
+## Part 1: Core PyTorch (797 words)
 - `gain`  /ɡeɪn/ <br> 1. to get something that you want or need: I gained useful experience from that job <br> 2. to get more of something: I have gained weight recently
 - `work out`  <br> to find a solution to a problem or understand how something works
 - `relate`  /rɪˈleɪt/ <br> 1. to show or to make a connection between two or more things: I found it difficult to relate the two ideas in my mind <br> 2. relate to somebody or something to be connected to somebody or something: We don't need to listen to this, as it doesn't relate to our situation
@@ -1221,7 +1221,7 @@
 - `interpretable (adjective)`  /ɪnˈtɜːrprətəbl/ <br> capable of being understood; If something is interpretable, it is possible to find its meaning or possible to find a particular meaning in it: interpretable data - A simple model is more interpretable because people can see why it made a decision
 - `utilize (verb)`  /ˈjuːtəlaɪz/ <br> (formal) use
 
-### Chapter 4: Real-world data representation using tensors (87 words)
+### Chapter 4: Real-world data representation using tensors (88 words)
 - `central (adjective)`  /ˈsentrəl/ <br> 1. in or near the middle of a place: I live in central Berlin <br> 2. most important; main: Honesty is central to any friendship - She plays the central character Alexandra
 - `dexterity (noun)`  /dekˈster.ə.t̬i/ <br> skill in doing something, especially with your hands: Playing the piano needs a lot of finger dexterity - You need good manual dexterity to be a dentist
 - `appropriate (adjective)`  /əˈproʊ.pri.ət/ <br> suitable or right for a particular situation, person, etc.: Jeans and T-shirts are not appropriate for a job interview (OPPOSITE: inappropriate)
@@ -1309,4 +1309,5 @@
 - `case (noun)`  /keɪs/ <br> 1. a situation or an example of something: In some cases, students had to wait six months for their exam results - There were four cases of this disease in the school last month <br> 2. a crime that the police must find an answer to: a murder case <br> 3. a question that people in a court of law must decide about: a divorce case <br> 4. a container or cover for keeping something in: Put the camera back in its case - a pencil case <br> `in any case` words that you use when you give a second reason for something (SAME MEANING: anyway): I don't want to see the film, and in any case I'm too busy <br> `in case` because something might happen: Take an umbrella in case it rains <br> `in that case` if that is the situation: 'There's no coffee' 'Well, in that case we'll have tea'
 - `summarize (verb)`  /ˈsʌməraɪz/ <br> to give a summary of something: The results of the research are summarized at the end of the chapter
 - `flow chart (noun)`  <br> a drawing that shows the stages of a process or activity from the beginning to the end using different shapes connected by lines <br> <img src='images/flow-chart.jpg' alt='flow-chart' width='200'>
+- `along (preposition)`  /əˈlɑːŋ/ <br> 1. from one end of something towards the other end: We walked along the road <br> 2. in a line next to something long: There are trees along the river bank
 ---
