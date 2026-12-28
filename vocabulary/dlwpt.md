@@ -1,6 +1,6 @@
 # Deep Learning with PyTorch - Vocabulary
 
-**Total words: 1261**
+**Total words: 1268**
 
 ## 📑 Table of Contents
 
@@ -11,11 +11,11 @@
 - [about this book (162 words)](#about-this-book-162-words)
 - [about the authors (22 words)](#about-the-authors-22-words)
 - [about the cover illustration (42 words)](#about-the-cover-illustration-42-words)
-- [Part 1: Core PyTorch (797 words)](#part-1-core-pytorch-797-words)
+- [Part 1: Core PyTorch (804 words)](#part-1-core-pytorch-804-words)
   - [Chapter 1: Introducing deep learning and the PyTorch Library (290 words)](#chapter-1-introducing-deep-learning-and-the-pytorch-library-290-words)
   - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
   - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
-  - [Chapter 4: Real-world data representation using tensors (88 words)](#chapter-4-real-world-data-representation-using-tensors-88-words)
+  - [Chapter 4: Real-world data representation using tensors (95 words)](#chapter-4-real-world-data-representation-using-tensors-95-words)
 
 ---
 
@@ -504,7 +504,7 @@
 - `brought back`  <br> دوباره زنده کردن، احیا کردن
 ---
 
-## Part 1: Core PyTorch (797 words)
+## Part 1: Core PyTorch (804 words)
 - `gain`  /ɡeɪn/ <br> 1. to get something that you want or need: I gained useful experience from that job <br> 2. to get more of something: I have gained weight recently
 - `work out`  <br> to find a solution to a problem or understand how something works
 - `relate`  /rɪˈleɪt/ <br> 1. to show or to make a connection between two or more things: I found it difficult to relate the two ideas in my mind <br> 2. relate to somebody or something to be connected to somebody or something: We don't need to listen to this, as it doesn't relate to our situation
@@ -1221,7 +1221,7 @@
 - `interpretable (adjective)`  /ɪnˈtɜːrprətəbl/ <br> capable of being understood; If something is interpretable, it is possible to find its meaning or possible to find a particular meaning in it: interpretable data - A simple model is more interpretable because people can see why it made a decision
 - `utilize (verb)`  /ˈjuːtəlaɪz/ <br> (formal) use
 
-### Chapter 4: Real-world data representation using tensors (88 words)
+### Chapter 4: Real-world data representation using tensors (95 words)
 - `central (adjective)`  /ˈsentrəl/ <br> 1. in or near the middle of a place: I live in central Berlin <br> 2. most important; main: Honesty is central to any friendship - She plays the central character Alexandra
 - `dexterity (noun)`  /dekˈster.ə.t̬i/ <br> skill in doing something, especially with your hands: Playing the piano needs a lot of finger dexterity - You need good manual dexterity to be a dentist
 - `appropriate (adjective)`  /əˈproʊ.pri.ət/ <br> suitable or right for a particular situation, person, etc.: Jeans and T-shirts are not appropriate for a job interview (OPPOSITE: inappropriate)
@@ -1310,4 +1310,11 @@
 - `summarize (verb)`  /ˈsʌməraɪz/ <br> to give a summary of something: The results of the research are summarized at the end of the chapter
 - `flow chart (noun)`  <br> a drawing that shows the stages of a process or activity from the beginning to the end using different shapes connected by lines <br> <img src='images/flow-chart.jpg' alt='flow-chart' width='200'>
 - `along (preposition)`  /əˈlɑːŋ/ <br> 1. from one end of something towards the other end: We walked along the road <br> 2. in a line next to something long: There are trees along the river bank
+- `threshold (noun)`  /ˈθreʃ.hoʊld/ <br> 1. the floor or ground at the bottom of a doorway, considered as the entrance to a building or room: He stepped across the threshold <br> 2. the level at which something starts to happen or have an effect: My earnings are just above the tax threshold (= more than the amount at which you start paying tax) <br> 3. the point just before a new situation, period of life, etc. begins: She felt as though she was on the threshold of a new life
+- `glance (noun)`  /ɡlæns/ <br> a quick look: a glance at the newspaper <br> `at a glance` immediately; with only a quick look: I could see at a glance that he was ill
+- `note (verb)`  /noʊt/ <br> to notice and remember something: Please note that all the shops are closed on Sundays <br> `note something down` to write something so that you can remember it: The police officer noted down my name and address
+- `essentially (adverb)`  /ɪˈsenʃəli/ <br> basically; used to say what the most important or basic part of something is: The two phones are essentially the same, but one has a bigger screen
+- `group (verb)`  /ɡruːp/ <br> to put people or things together into groups: The students were grouped by age
+- `middling (adjective)`  /ˈmɪdlɪŋ/ <br> of average size, quality, status, etc. (SAME MEANING: moderate): The weather was middling, neither sunny nor rainy - ‘Do you like your coffee weak or strong?’ ‘Oh, middling, please.’
+- `be onto (phrasal verb)`  <br> `be onto somebody` 1. (informal) to know about what somebody has done wrong: She knew the police would be onto them <br> 2. to be talking to somebody, usually in order to ask or tell them something: They've been onto me for ages to get a job <br> `be onto something` to have found or discovered something important or useful that may lead to a good result: Scientists believe they are onto something big
 ---
