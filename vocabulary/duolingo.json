@@ -2228,7 +2228,7 @@
               "mean_en": "a part of a town or city; the people who live there: They live in a friendly neighborhood"
             },
             {
-              "word": "glad",
+              "word": "glad (adjective)",
               "phonetic": "/ɡlæd/",
               "mean_fa": "",
               "mean_en": "happy about something (SAME MEANING: pleased): He was glad to see us"
@@ -7508,6 +7508,24 @@
               "phonetic": "/werˈevər/",
               "mean_fa": "",
               "mean_en": "1. at, in or to any place: Sit wherever you like <br> 2. a way of saying 'where' more strongly: Wherever did I put my keys?"
+            },
+            {
+              "word": "file (verb)",
+              "phonetic": "/faɪl/",
+              "mean_fa": "",
+              "mean_en": "1. to put and keep paper documents in a particular place and in a particular order so that you can find them easily; to put a paper document in a box, file, etc.: The forms should be filed alphabetically <br> 2. (law) to present something so that it can be officially recorded and dealt with: She filed a police report after her bike was stolen - He filed to divorce his wife <br> 3. (of a journalist) to send a report or a story to your employer: Newspaper and television reporters filed dozens of stories from the scene of the fire <br> 4. to walk in a line of people, one after the other, in a particular direction: The doors of the museum opened and the visitors began to file in <br> 5. to cut or shape something or make something smooth using a file: to file your nails"
+            },
+            {
+              "word": "police report (noun)",
+              "phonetic": "",
+              "mean_fa": "",
+              "mean_en": "a document the police make"
+            },
+            {
+              "word": "lose (verb)",
+              "phonetic": "/luːz/",
+              "mean_fa": "",
+              "mean_en": "1. to not be able to find something: I can't open the door because I've lost my key <br> 2. to not have somebody or something that you had before: I lost my job when the factory closed <br> 3. to not win: Our team lost the match"
             }
           ]
         }

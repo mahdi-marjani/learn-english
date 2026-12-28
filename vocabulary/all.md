@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2740**
+**Total words: 2743**
 
 ## 📑 Table of Contents
 
@@ -25,8 +25,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (88 words)](#chapter-4-real-world-data-representation-using-tensors-88-words)
-- [Duolingo - Vocabulary (1212 words)](#duolingo---vocabulary-1212-words)
-  - [SECTION 1 (1212 words)](#section-1-1212-words)
+- [Duolingo - Vocabulary (1215 words)](#duolingo---vocabulary-1215-words)
+  - [SECTION 1 (1215 words)](#section-1-1215-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -73,7 +73,7 @@
     - [Outdoors (22 words)](#outdoors-22-words)
     - [Dinner (27 words)](#dinner-27-words)
     - [Concert (32 words)](#concert-32-words)
-    - [Crime (27 words)](#crime-27-words)
+    - [Crime (30 words)](#crime-30-words)
 - [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -1603,9 +1603,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1212 words)
+## Duolingo - Vocabulary (1215 words)
 
-### SECTION 1 (1212 words)
+### SECTION 1 (1215 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1992,7 +1992,7 @@
 - `trumpet`  /ˈtrʌm.pət/ <br> <br> <img src='images/trumpet.jpg' alt='trumpet' width='200'>
 - `pack (verb)`  /pæk/ <br> 1. to put things into a bag or suitcase before you go somewhere: Have you packed your suitcase? - Don't forget to pack your toothbrush <br> 2. to put things into a box, bag, etc.: Pack all these books into boxes (OPPOSITE: unpack) <br> `pack up` 1. to stop doing something: At two o'clock we packed up and went home <br> 2. (British, informal) If a machine packs up, it stops working
 - `neighborhood`  /ˈneɪbərhʊd/ <br> a part of a town or city; the people who live there: They live in a friendly neighborhood
-- `glad`  /ɡlæd/ <br> happy about something (SAME MEANING: pleased): He was glad to see us
+- `glad (adjective)`  /ɡlæd/ <br> happy about something (SAME MEANING: pleased): He was glad to see us
 - `hurt (adjective)`  /hɜrt/ <br> 1. physically harmed (SAME MEANING: injured): Was anyone hurt in the accident? <br> 2. upset: I was very hurt by what you said
 - `anymore`  /ˌeniˈmɔːr/ <br> used at the end of negative sentences and questions to mean 'now': She doesn't live here anymore - Why doesn't he speak to me anymore?
 - `knee`  /ni:/ <br> the body part that is in the middle of the leg and helps it bend <br> <img src='images/knee.jpg' alt='knee' width='200'>
@@ -2884,7 +2884,7 @@
 - `section (noun)`  /ˈsekʃn/ <br> one of the parts of something: This section of the road is closed
 - `upper-level (noun)`  /ˌʌpər ˈlevl/ <br> at or of a level that is higher in position or status
 
-#### Crime (27 words)
+#### Crime (30 words)
 - `protect (verb)`  /prəˈtekt/ <br> to keep somebody or something safe: Parents try to protect their children from danger - Wear a hat to protect your head against the sun
 - `robbery (noun)`  /ˈrɑːbəri/ <br> the crime of stealing; taking something that is not yours from a person or a place: armed robbery (= using a gun, knife, etc.) - What time did the robbery take place?
 - `suspicious (adjective)`  /səˈspɪʃəs/ <br> 1. If you are suspicious, you do not believe somebody or something, or you feel that something is wrong: The police are suspicious of her story <br> 2. A person or thing that is suspicious makes you feel that something is wrong: Anyone who sees anything suspicious should contact the police
@@ -2912,6 +2912,9 @@
 - `smoky (adjective)`  /ˈsmoʊ.ki/ <br> 1. full of smoke: a smoky kitchen <br> 2. producing a lot of smoke: a smoky fire <br> 3. tasting or smelling like smoke: a smoky flavour <br> 4. having the colour or appearance of smoke: smoky blue glass (OPPOSITE: clear)
 - `chase (verb)`  /tʃeɪs/ <br> to run behind somebody or something and try to catch them: The dog chased the cat around the garden - The police chased after the thief but he escaped
 - `wherever (adverb, conjunction)`  /werˈevər/ <br> 1. at, in or to any place: Sit wherever you like <br> 2. a way of saying 'where' more strongly: Wherever did I put my keys?
+- `file (verb)`  /faɪl/ <br> 1. to put and keep paper documents in a particular place and in a particular order so that you can find them easily; to put a paper document in a box, file, etc.: The forms should be filed alphabetically <br> 2. (law) to present something so that it can be officially recorded and dealt with: She filed a police report after her bike was stolen - He filed to divorce his wife <br> 3. (of a journalist) to send a report or a story to your employer: Newspaper and television reporters filed dozens of stories from the scene of the fire <br> 4. to walk in a line of people, one after the other, in a particular direction: The doors of the museum opened and the visitors began to file in <br> 5. to cut or shape something or make something smooth using a file: to file your nails
+- `police report (noun)`  <br> a document the police make
+- `lose (verb)`  /luːz/ <br> 1. to not be able to find something: I can't open the door because I've lost my key <br> 2. to not have somebody or something that you had before: I lost my job when the factory closed <br> 3. to not win: Our team lost the match
 ---
 
 ---
