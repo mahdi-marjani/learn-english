@@ -5045,7 +5045,7 @@
               "word": "about (preposition, adverb)",
               "phonetic": "/əˈbaʊt/",
               "mean_fa": "",
-              "mean_en": "1. (also `around`) a little more or less than; a little before or after: She's about 30 years old - There were about 2,000 people at the concert - I got there at about two o'clock <br> 2. of; on the subject of: a book about cats - We talked about the problem - What are you thinking about? <br> 3. (also `around`) in a lot of different directions or places: The children were running about in the garden - There were books lying about on the floor <br> 4. almost; nearly: Dinner is just about ready <br> 5. (also `around`) in a place; here: It was late and there weren't many people about <br> `be about to do something` to be going to do something very soon: The film is about to start"
+              "mean_en": "1. (also `around`) a little more or less than; a little before or after: She's about 30 years old - There were about 2,000 people at the concert - I got there at about two o'clock <br> 2. of; on the subject of: a book about cats - We talked about the problem - What are you thinking about? <br> 3. (also `around`) in a lot of different directions or places: The children were running about in the garden - There were books lying about on the floor <br> 4. almost; nearly: Dinner is just about ready <br> 5. (also `around`) in a place; here: It was late and there weren't many people about <br> `be about to do something` to be going to do something very soon: The film is about to start - Watch out, those books are about to fall"
             },
             {
               "word": "put (verb)",
@@ -7526,6 +7526,83 @@
               "phonetic": "/luːz/",
               "mean_fa": "",
               "mean_en": "1. to not be able to find something: I can't open the door because I've lost my key <br> 2. to not have somebody or something that you had before: I lost my job when the factory closed <br> 3. to not win: Our team lost the match"
+            }
+          ]
+        },
+        {
+          "heading": "Day Off",
+          "words": [
+            {
+              "word": "supervise (verb)",
+              "phonetic": "/ˈsuːpərvaɪz/",
+              "mean_fa": "",
+              "mean_en": "to watch somebody or something in order to see that people are working or behaving correctly: It was his job to supervise the builders"
+            },
+            {
+              "word": "reluctant (adjective)",
+              "phonetic": "/rɪˈlʌktənt/",
+              "mean_fa": "",
+              "mean_en": "If you are reluctant to do something, you don't want to do it: He was reluctant to give me the money"
+            },
+            {
+              "word": "change (verb)",
+              "phonetic": "/tʃeɪndʒ/",
+              "mean_fa": "",
+              "mean_en": "1. to become different: She has changed a lot since the last time I saw her _ she looks much older - Water changes into ice when it gets very cold - Caterpillars change into butterflies <br> 2. to make something different: At this restaurant they change the menu every week <br> 3. to put or take something in place of another thing: My new watch didn't work, so I took it back to the shop and changed it - I went to the bank to change my euros into dollars - Can you change a £5 note please? I need some pound coins <br> 4. (also `get changed`) to put on different clothes: I need to change before I go out - You need to get changed for football - Eddy changes into jeans (= he takes off his current clothes and puts on jeans) <br> 5. to get off a train or bus and get on another one: I have to change trains at Kings Cross"
+            },
+            {
+              "word": "jeans (noun)",
+              "phonetic": "/dʒiːnz/",
+              "mean_fa": "",
+              "mean_en": "trousers made of strong cotton material (called denim). Jeans are usually blue: a pair of jeans - He wore jeans and a T-shirt <br> <img src='images/jeans.jpg' alt='jeans' width='200'>"
+            },
+            {
+              "word": "trousers (noun)",
+              "phonetic": "/ˈtraʊzərz/",
+              "mean_fa": "",
+              "mean_en": "(British) (American `pants`) (plural) a piece of clothing for your legs and the lower part of your body: Your trousers are on the chair"
+            },
+            {
+              "word": "mouthwash (noun)",
+              "phonetic": "/ˈmaʊθ.wɑːʃ/",
+              "mean_fa": "",
+              "mean_en": "a liquid to clean your mouth"
+            },
+            {
+              "word": "gargle (verb)",
+              "phonetic": "/ˈɡɑːrɡl/",
+              "mean_fa": "",
+              "mean_en": "to wash your mouth and throat by keeping a liquid at the back of your mouth and blowing air through it, without swallowing it: Gargle with salt water if your throat is sore - He gargled with mouthwash and then spat it out"
+            },
+            {
+              "word": "swallow (verb)",
+              "phonetic": "/ˈswɑː.loʊ/",
+              "mean_fa": "",
+              "mean_en": "to make food or drink move down your throat from your mouth to your stomach: I can't swallow these tablets without water - Chew your food well before you swallow it"
+            },
+            {
+              "word": "cologne (noun)",
+              "phonetic": "/kəˈloʊn/",
+              "mean_fa": "ادکلن",
+              "mean_en": "a type of light perfume"
+            },
+            {
+              "word": "nod (verb)",
+              "phonetic": "/nɑːd/",
+              "mean_fa": "",
+              "mean_en": "to move your head up and down again quickly as a way of saying 'yes' or 'hello' to somebody: 'Do you understand?' asked the teacher, and everybody nodded <br> `nod off` to go to sleep: Grandma nodded off in her chair"
+            },
+            {
+              "word": "playlist (noun)",
+              "phonetic": "/ˈpleɪ.lɪst/",
+              "mean_fa": "",
+              "mean_en": "a list of songs, videos, or other media that you save to play one after another: I made a playlist of my favorite songs - She saved all the English lessons in one playlist"
+            },
+            {
+              "word": "gate (noun)",
+              "phonetic": "/ɡeɪt/",
+              "mean_fa": "",
+              "mean_en": "1. a thing like a door in a fence or wall, that opens so that you can go through: Please close the gate <br> 2. a door in an airport that you go through to reach the plane: Please go to gate 15"
             }
           ]
         }

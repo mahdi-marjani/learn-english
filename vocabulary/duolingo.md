@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1215**
+**Total words: 1227**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1215 words)](#section-1-1215-words)
+- [SECTION 1 (1227 words)](#section-1-1227-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -52,10 +52,11 @@
   - [Dinner (27 words)](#dinner-27-words)
   - [Concert (32 words)](#concert-32-words)
   - [Crime (30 words)](#crime-30-words)
+  - [Day Off (12 words)](#day-off-12-words)
 
 ---
 
-## SECTION 1 (1215 words)
+## SECTION 1 (1227 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -932,7 +933,7 @@
 - `secret (noun)`  /ˈsiː.krət/ <br> something that you do not or must not tell other people: I can't tell you where I'm going _ It's a secret - Can you keep a secret (= not tell other people)? <br> `in secret` without other people knowing: They met in secret
 - `tip jar`  /ˈtɪp dʒɑːr/ <br> a container where customers put extra money to thank someone for good service <br> <img src='images/tip-jar.jpg' alt='tip-jar' width='200'>
 - `alley (noun)`  /ˈæl.i/ <br> a narrow road or path between buildings: She walked quickly down the alley
-- `about (preposition, adverb)`  /əˈbaʊt/ <br> 1. (also `around`) a little more or less than; a little before or after: She's about 30 years old - There were about 2,000 people at the concert - I got there at about two o'clock <br> 2. of; on the subject of: a book about cats - We talked about the problem - What are you thinking about? <br> 3. (also `around`) in a lot of different directions or places: The children were running about in the garden - There were books lying about on the floor <br> 4. almost; nearly: Dinner is just about ready <br> 5. (also `around`) in a place; here: It was late and there weren't many people about <br> `be about to do something` to be going to do something very soon: The film is about to start
+- `about (preposition, adverb)`  /əˈbaʊt/ <br> 1. (also `around`) a little more or less than; a little before or after: She's about 30 years old - There were about 2,000 people at the concert - I got there at about two o'clock <br> 2. of; on the subject of: a book about cats - We talked about the problem - What are you thinking about? <br> 3. (also `around`) in a lot of different directions or places: The children were running about in the garden - There were books lying about on the floor <br> 4. almost; nearly: Dinner is just about ready <br> 5. (also `around`) in a place; here: It was late and there weren't many people about <br> `be about to do something` to be going to do something very soon: The film is about to start - Watch out, those books are about to fall
 - `put (verb)`  /pʊt/ <br> 1. to move something to a place or position: She put the book on the table - He put his hand in his pocket <br> 2. to write something: Put your name at the top of the page <br> `put something away` to put something back in its usual place: She put the box away in the cupboard <br> `put something down` to stop holding something and put it on another thing, for example on the floor or a table: Let me put my bags down first <br> `put somebody off` to make somebody not like someone or something: The accident put me off driving <br> `put something off` to not do something until later (SAME MEANING: delay): He put off his holiday because the children were ill <br> `put something on` 1. to take clothes and wear them: Put on your coat - Put your shoes on (OPPOSITE: take something off) <br> 2. to make a piece of electrical equipment start to work: I put on the TV - Put the lights on - Shall we put some music on? <br> `put something out` to stop a fire or to stop a light shining: She put out the fire with a bucket of water - Put the lights out before you go <br> `put somebody through` to connect somebody on the telephone to the person they want to speak to: Can you put me through to the manager, please? <br> `put somebody up` to let somebody sleep in your home: Can you put me up for the night? <br> `put up with somebody or something` to have pain or problems without complaining: We can't change the bad weather, so we have to put up with it
 - `yawn (verb)`  /jɑːn/ <br> to open your mouth wide and breathe in deeply because you are tired: I can't stop yawning _ I must be tired
 - `well (adverb)`  /wel/ <br> 1. in a good or right way: You speak English very well - These shoes are very well made (OPPOSITE: badly) <br> 2. completely or very much: I don't know Cathy very well - Shake the bottle well before you open it <br> `as well` also (SAME MEANING: too): 'I'm going out' 'Can I come as well?' <br> `as well as` and also: She has a flat in London as well as a house in Edinburgh <br> `do well` to be successful: He did well in his exams <br> `may or might as well` words that you use to say that you will do something, often because there is nothing else to do: If you've finished your work, you may as well go home
@@ -1365,4 +1366,18 @@
 - `file (verb)`  /faɪl/ <br> 1. to put and keep paper documents in a particular place and in a particular order so that you can find them easily; to put a paper document in a box, file, etc.: The forms should be filed alphabetically <br> 2. (law) to present something so that it can be officially recorded and dealt with: She filed a police report after her bike was stolen - He filed to divorce his wife <br> 3. (of a journalist) to send a report or a story to your employer: Newspaper and television reporters filed dozens of stories from the scene of the fire <br> 4. to walk in a line of people, one after the other, in a particular direction: The doors of the museum opened and the visitors began to file in <br> 5. to cut or shape something or make something smooth using a file: to file your nails
 - `police report (noun)`  <br> a document the police make
 - `lose (verb)`  /luːz/ <br> 1. to not be able to find something: I can't open the door because I've lost my key <br> 2. to not have somebody or something that you had before: I lost my job when the factory closed <br> 3. to not win: Our team lost the match
+
+### Day Off (12 words)
+- `supervise (verb)`  /ˈsuːpərvaɪz/ <br> to watch somebody or something in order to see that people are working or behaving correctly: It was his job to supervise the builders
+- `reluctant (adjective)`  /rɪˈlʌktənt/ <br> If you are reluctant to do something, you don't want to do it: He was reluctant to give me the money
+- `change (verb)`  /tʃeɪndʒ/ <br> 1. to become different: She has changed a lot since the last time I saw her _ she looks much older - Water changes into ice when it gets very cold - Caterpillars change into butterflies <br> 2. to make something different: At this restaurant they change the menu every week <br> 3. to put or take something in place of another thing: My new watch didn't work, so I took it back to the shop and changed it - I went to the bank to change my euros into dollars - Can you change a £5 note please? I need some pound coins <br> 4. (also `get changed`) to put on different clothes: I need to change before I go out - You need to get changed for football - Eddy changes into jeans (= he takes off his current clothes and puts on jeans) <br> 5. to get off a train or bus and get on another one: I have to change trains at Kings Cross
+- `jeans (noun)`  /dʒiːnz/ <br> trousers made of strong cotton material (called denim). Jeans are usually blue: a pair of jeans - He wore jeans and a T-shirt <br> <img src='images/jeans.jpg' alt='jeans' width='200'>
+- `trousers (noun)`  /ˈtraʊzərz/ <br> (British) (American `pants`) (plural) a piece of clothing for your legs and the lower part of your body: Your trousers are on the chair
+- `mouthwash (noun)`  /ˈmaʊθ.wɑːʃ/ <br> a liquid to clean your mouth
+- `gargle (verb)`  /ˈɡɑːrɡl/ <br> to wash your mouth and throat by keeping a liquid at the back of your mouth and blowing air through it, without swallowing it: Gargle with salt water if your throat is sore - He gargled with mouthwash and then spat it out
+- `swallow (verb)`  /ˈswɑː.loʊ/ <br> to make food or drink move down your throat from your mouth to your stomach: I can't swallow these tablets without water - Chew your food well before you swallow it
+- `cologne (noun)`  /kəˈloʊn/ <br> a type of light perfume - ادکلن
+- `nod (verb)`  /nɑːd/ <br> to move your head up and down again quickly as a way of saying 'yes' or 'hello' to somebody: 'Do you understand?' asked the teacher, and everybody nodded <br> `nod off` to go to sleep: Grandma nodded off in her chair
+- `playlist (noun)`  /ˈpleɪ.lɪst/ <br> a list of songs, videos, or other media that you save to play one after another: I made a playlist of my favorite songs - She saved all the English lessons in one playlist
+- `gate (noun)`  /ɡeɪt/ <br> 1. a thing like a door in a fence or wall, that opens so that you can go through: Please close the gate <br> 2. a door in an airport that you go through to reach the plane: Please go to gate 15
 ---
