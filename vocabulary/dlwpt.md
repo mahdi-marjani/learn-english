@@ -1,6 +1,6 @@
 # Deep Learning with PyTorch - Vocabulary
 
-**Total words: 1271**
+**Total words: 1273**
 
 ## 📑 Table of Contents
 
@@ -11,11 +11,11 @@
 - [about this book (162 words)](#about-this-book-162-words)
 - [about the authors (22 words)](#about-the-authors-22-words)
 - [about the cover illustration (42 words)](#about-the-cover-illustration-42-words)
-- [Part 1: Core PyTorch (807 words)](#part-1-core-pytorch-807-words)
+- [Part 1: Core PyTorch (809 words)](#part-1-core-pytorch-809-words)
   - [Chapter 1: Introducing deep learning and the PyTorch Library (290 words)](#chapter-1-introducing-deep-learning-and-the-pytorch-library-290-words)
   - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
   - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
-  - [Chapter 4: Real-world data representation using tensors (98 words)](#chapter-4-real-world-data-representation-using-tensors-98-words)
+  - [Chapter 4: Real-world data representation using tensors (100 words)](#chapter-4-real-world-data-representation-using-tensors-100-words)
 
 ---
 
@@ -504,7 +504,7 @@
 - `brought back`  <br> دوباره زنده کردن، احیا کردن
 ---
 
-## Part 1: Core PyTorch (807 words)
+## Part 1: Core PyTorch (809 words)
 - `gain`  /ɡeɪn/ <br> 1. to get something that you want or need: I gained useful experience from that job <br> 2. to get more of something: I have gained weight recently
 - `work out`  <br> to find a solution to a problem or understand how something works
 - `relate`  /rɪˈleɪt/ <br> 1. to show or to make a connection between two or more things: I found it difficult to relate the two ideas in my mind <br> 2. relate to somebody or something to be connected to somebody or something: We don't need to listen to this, as it doesn't relate to our situation
@@ -1221,7 +1221,7 @@
 - `interpretable (adjective)`  /ɪnˈtɜːrprətəbl/ <br> capable of being understood; If something is interpretable, it is possible to find its meaning or possible to find a particular meaning in it: interpretable data - A simple model is more interpretable because people can see why it made a decision
 - `utilize (verb)`  /ˈjuːtəlaɪz/ <br> (formal) use
 
-### Chapter 4: Real-world data representation using tensors (98 words)
+### Chapter 4: Real-world data representation using tensors (100 words)
 - `central (adjective)`  /ˈsentrəl/ <br> 1. in or near the middle of a place: I live in central Berlin <br> 2. most important; main: Honesty is central to any friendship - She plays the central character Alexandra
 - `dexterity (noun)`  /dekˈster.ə.t̬i/ <br> skill in doing something, especially with your hands: Playing the piano needs a lot of finger dexterity - You need good manual dexterity to be a dentist
 - `appropriate (adjective)`  /əˈproʊ.pri.ət/ <br> suitable or right for a particular situation, person, etc.: Jeans and T-shirts are not appropriate for a job interview (OPPOSITE: inappropriate)
@@ -1320,4 +1320,6 @@
 - `crude (adjective)`  /kruːd/ <br> 1. simple and not showing much skill or care: The method was crude but effective <br> 2. rude in a way that many people do not like: crude jokes
 - `discriminate (verb)`  /dɪˈskrɪmɪneɪt/ <br> 1. to recognize that there is a difference between people or things; to show a difference between people or things: The computer program was unable to discriminate between letters and numbers <br> 2. to treat one person or group worse/better than another in an unfair way: This company discriminates against women _ it pays them less than men for doing the same work
 - `like so (phrase)`  /laɪk soʊ/ <br> (informal) in this way; like this; used when you are showing someone how to do something: Fold the paper in half, like so - Write your name at the top, like so: Mahdi
+- `imply (verb)`  /ɪmˈplaɪ/ <br> 1. to say something in an indirect way, without saying it clearly: Are you implying (that) I am wrong? - His silence seemed to imply agreement <br> 2. to be a sign that something is probably true or real: Dark clouds imply that rain is coming - Our threshold implies that just over half of all the wines are going to be high quality <br> 3. (of an idea, action, etc.) to make something necessary: Learning a language implies practicing every day
+- `evidence (noun)`  /ˈevɪdəns/ <br> the facts, signs or objects that make you believe that something is true: The police searched the room, looking for evidence - There is evidence of a link between smoking and cancer <br> `give evidence` to say what you know about somebody or something in a court of law: The man who saw the accident will give evidence in court
 ---
