@@ -3465,10 +3465,10 @@
               "mean_en": "a feeling of wanting something very much: a desire for peace"
             },
             {
-              "word": "criterion",
-              "phonetic": "/kraɪˈtɪr.i.ən/",
+              "word": "criterion (noun)",
+              "phonetic": "/kraɪˈtɪriən/",
               "mean_fa": "",
-              "mean_en": "a standard by which you judge, decide about, or deal with something"
+              "mean_en": "(plural criteria) a rule or standard that you use to judge something or to make a decision: Cost is the main criterion for picking a laptop"
             },
             {
               "word": "judge (verb)",
@@ -7664,6 +7664,24 @@
               "phonetic": "",
               "mean_fa": "",
               "mean_en": "`be onto somebody` 1. (informal) to know about what somebody has done wrong: She knew the police would be onto them <br> 2. to be talking to somebody, usually in order to ask or tell them something: They've been onto me for ages to get a job <br> `be onto something` to have found or discovered something important or useful that may lead to a good result: Scientists believe they are onto something big"
+            },
+            {
+              "word": "crude (adjective)",
+              "phonetic": "/kruːd/",
+              "mean_fa": "",
+              "mean_en": "1. simple and not showing much skill or care: The method was crude but effective <br> 2. rude in a way that many people do not like: crude jokes"
+            },
+            {
+              "word": "discriminate (verb)",
+              "phonetic": "/dɪˈskrɪmɪneɪt/",
+              "mean_fa": "",
+              "mean_en": "1. to recognize that there is a difference between people or things; to show a difference between people or things: The computer program was unable to discriminate between letters and numbers <br> 2. to treat one person or group worse/better than another in an unfair way: This company discriminates against women _ it pays them less than men for doing the same work"
+            },
+            {
+              "word": "like so (phrase)",
+              "phonetic": "/laɪk soʊ/",
+              "mean_fa": "",
+              "mean_en": "(informal) in this way; like this; used when you are showing someone how to do something: Fold the paper in half, like so - Write your name at the top, like so: Mahdi"
             }
           ]
         }
