@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1233**
+**Total words: 1235**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1233 words)](#section-1-1233-words)
+- [SECTION 1 (1235 words)](#section-1-1235-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -52,11 +52,11 @@
   - [Dinner (27 words)](#dinner-27-words)
   - [Concert (32 words)](#concert-32-words)
   - [Crime (30 words)](#crime-30-words)
-  - [Day Off (18 words)](#day-off-18-words)
+  - [Day Off (20 words)](#day-off-20-words)
 
 ---
 
-## SECTION 1 (1233 words)
+## SECTION 1 (1235 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -1367,7 +1367,7 @@
 - `police report (noun)`  <br> a document the police make
 - `lose (verb)`  /luːz/ <br> 1. to not be able to find something: I can't open the door because I've lost my key <br> 2. to not have somebody or something that you had before: I lost my job when the factory closed <br> 3. to not win: Our team lost the match
 
-### Day Off (18 words)
+### Day Off (20 words)
 - `supervise (verb)`  /ˈsuːpərvaɪz/ <br> to watch somebody or something in order to see that people are working or behaving correctly: It was his job to supervise the builders
 - `reluctant (adjective)`  /rɪˈlʌktənt/ <br> If you are reluctant to do something, you don't want to do it: He was reluctant to give me the money
 - `change (verb)`  /tʃeɪndʒ/ <br> 1. to become different: She has changed a lot since the last time I saw her _ she looks much older - Water changes into ice when it gets very cold - Caterpillars change into butterflies <br> 2. to make something different: At this restaurant they change the menu every week <br> 3. to put or take something in place of another thing: My new watch didn't work, so I took it back to the shop and changed it - I went to the bank to change my euros into dollars - Can you change a £5 note please? I need some pound coins <br> 4. (also `get changed`) to put on different clothes: I need to change before I go out - You need to get changed for football - Eddy changes into jeans (= he takes off his current clothes and puts on jeans) <br> 5. to get off a train or bus and get on another one: I have to change trains at Kings Cross
@@ -1386,4 +1386,6 @@
 - `championship (noun)`  /ˈtʃæm.pi.ən.ʃɪp/ <br> a competition to find the best player or team in a sport or game: Our team won the championship this year
 - `pitch (verb)`  /pɪtʃ/ <br> 1. to put up a tent: We pitched our tent under a big tree <br> 2. to present an idea or a product to someone to persuade them to support it or buy it: Rachel pitches a gardening app - She pitched her idea to the manager
 - `persuade (verb)`  /pərˈsweɪd/ <br> 1. to make somebody do something by giving them good reasons for doing it: Try to persuade him to come <br> 2. to make somebody believe that something is true (SAME MEANING: `convince`): It will be difficult to persuade them that there's no other choice - She had persuaded herself that life was not worth living - No one was persuaded by his arguments
+- `department (noun)`  /dɪˈpɑːrtmənt/ <br> one of the parts of a university, school, government, shop, big company, etc.: The book department is on the second floor - the sales department
+- `excuse (noun)`  /ɪkˈskjuːs/ <br> words you say or write to explain why you have done something wrong: You're late! What's your excuse this time? - There's no excuse for rudeness
 ---

@@ -313,7 +313,7 @@
 - `collaborative`  <br> مشارکتی
 - `act (noun)`  /ækt/ <br> 1. a thing that you do: an act of kindness <br> 2. one of the main parts of a play or an opera (= a musical play): This play has five acts <br> 3. a law that a government makes: an act of Parliament <br> 4. behaviour that hides your true feelings: She seems very happy, but she's just putting on an act <br> `in the act (of doing something)` while doing something wrong: I caught him in the act of stealing the money
 - `primarily`  <br> عمدتاً، به طور اصلی
-- `charge`  <br> مسئولیت
+- `charge (noun)`  /tʃɑːrdʒ/ <br> 1. the money that you must pay for something: There is a charge of $50 for the use of the hall - We deliver free of charge <br> 2. when the police say that somebody has done something wrong: a murder charge <br> `be in charge of somebody or something` to take care of or be responsible for somebody or something: Tim is in charge of his baby brother while his mother is out - I'm in charge of the office party this year. That means I have to plan everything
 - `came`  <br> past of come
 - `came along`  <br> joined
 - `blend`  <br> combine
