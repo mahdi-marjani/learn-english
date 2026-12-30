@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2767**
+**Total words: 2773**
 
 ## 📑 Table of Contents
 
@@ -25,8 +25,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (100 words)](#chapter-4-real-world-data-representation-using-tensors-100-words)
-- [Duolingo - Vocabulary (1227 words)](#duolingo---vocabulary-1227-words)
-  - [SECTION 1 (1227 words)](#section-1-1227-words)
+- [Duolingo - Vocabulary (1233 words)](#duolingo---vocabulary-1233-words)
+  - [SECTION 1 (1233 words)](#section-1-1233-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -74,7 +74,7 @@
     - [Dinner (27 words)](#dinner-27-words)
     - [Concert (32 words)](#concert-32-words)
     - [Crime (30 words)](#crime-30-words)
-    - [Day Off (12 words)](#day-off-12-words)
+    - [Day Off (18 words)](#day-off-18-words)
 - [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -1616,9 +1616,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1227 words)
+## Duolingo - Vocabulary (1233 words)
 
-### SECTION 1 (1227 words)
+### SECTION 1 (1233 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -2032,7 +2032,7 @@
 - `accent`  /ˈæk.sənt/ <br> 1. the way a person from a certain place or country speaks a language: She speaks English with an American accent <br> 2. saying one word or part of a word more strongly than another: In the word 'because', the accent is on the second part of the word <br> 3. (in writing) a mark, usually above a letter that changes the sound of the letter: Fiancé has an accent on the 'e'
 - `approved`  /əˈpruːvd/ <br> officially accepted or allowed
 - `novel`  /ˈnɑː.vəl/ <br> a long story in a book
-- `neither (adverb)`  /ˈniːðər/ <br> also not: Lydia can't swim and neither can I - 'I don't like rice' 'Neither do I' - 'I can't believe this worked' 'Me neither' <br> `neither ... nor` not ... and not: Neither Paul nor I went to the party
+- `neither (adverb)`  /ˈniːðər/ <br> also not: Lydia can't swim and neither can I - 'I don't like rice' 'Neither do I' - 'I can't believe this worked' 'Me neither' <br> `neither ... nor` not ... and not: Neither Lucy nor Oscar finished the book - Neither Paul nor I went to the party
 - `barber`  /ˈbɑr.bər/ <br> a person who cuts hair
 - `marriage`  /ˈmer.ɪdʒ/ <br> the formal and legal relationship between two people who are married
 - `lawyer`  /ˈlɔ.ɪɜr/ <br> someone whose job is to give advice to people about the law and speak for them in court: I want to see my lawyer before I say anything <br> <img src='images/lawyer.jpg' alt='lawyer' width='200'>
@@ -2929,7 +2929,7 @@
 - `police report (noun)`  <br> a document the police make
 - `lose (verb)`  /luːz/ <br> 1. to not be able to find something: I can't open the door because I've lost my key <br> 2. to not have somebody or something that you had before: I lost my job when the factory closed <br> 3. to not win: Our team lost the match
 
-#### Day Off (12 words)
+#### Day Off (18 words)
 - `supervise (verb)`  /ˈsuːpərvaɪz/ <br> to watch somebody or something in order to see that people are working or behaving correctly: It was his job to supervise the builders
 - `reluctant (adjective)`  /rɪˈlʌktənt/ <br> If you are reluctant to do something, you don't want to do it: He was reluctant to give me the money
 - `change (verb)`  /tʃeɪndʒ/ <br> 1. to become different: She has changed a lot since the last time I saw her _ she looks much older - Water changes into ice when it gets very cold - Caterpillars change into butterflies <br> 2. to make something different: At this restaurant they change the menu every week <br> 3. to put or take something in place of another thing: My new watch didn't work, so I took it back to the shop and changed it - I went to the bank to change my euros into dollars - Can you change a £5 note please? I need some pound coins <br> 4. (also `get changed`) to put on different clothes: I need to change before I go out - You need to get changed for football - Eddy changes into jeans (= he takes off his current clothes and puts on jeans) <br> 5. to get off a train or bus and get on another one: I have to change trains at Kings Cross
@@ -2942,6 +2942,12 @@
 - `nod (verb)`  /nɑːd/ <br> to move your head up and down again quickly as a way of saying 'yes' or 'hello' to somebody: 'Do you understand?' asked the teacher, and everybody nodded <br> `nod off` to go to sleep: Grandma nodded off in her chair
 - `playlist (noun)`  /ˈpleɪ.lɪst/ <br> a list of songs, videos, or other media that you save to play one after another: I made a playlist of my favorite songs - She saved all the English lessons in one playlist
 - `gate (noun)`  /ɡeɪt/ <br> 1. a thing like a door in a fence or wall, that opens so that you can go through: Please close the gate <br> 2. a door in an airport that you go through to reach the plane: Please go to gate 15
+- `book club (noun)`  /ˈbʊk ˌklʌb/ <br> a group of people who meet regularly to talk about a book that they have all read
+- `heartbreaking (adjective)`  /ˈhɑːrtˌbreɪ.kɪŋ/ <br> causing great sadness: a heartbreaking story
+- `gloomy (adjective)`  /ˈɡlumi/ <br> 1. dark and sad: What a gloomy day! <br> 2. sad and without hope: He's feeling very gloomy because he can't get a job
+- `championship (noun)`  /ˈtʃæm.pi.ən.ʃɪp/ <br> a competition to find the best player or team in a sport or game: Our team won the championship this year
+- `pitch (verb)`  /pɪtʃ/ <br> 1. to put up a tent: We pitched our tent under a big tree <br> 2. to present an idea or a product to someone to persuade them to support it or buy it: Rachel pitches a gardening app - She pitched her idea to the manager
+- `persuade (verb)`  /pərˈsweɪd/ <br> 1. to make somebody do something by giving them good reasons for doing it: Try to persuade him to come <br> 2. to make somebody believe that something is true (SAME MEANING: `convince`): It will be difficult to persuade them that there's no other choice - She had persuaded herself that life was not worth living - No one was persuaded by his arguments
 ---
 
 ---
