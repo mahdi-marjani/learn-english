@@ -976,10 +976,10 @@
               "mean_en": "1. a container for cooking <br> <img src='images/pot.jpg' alt='pot' width='200'> <br> 2. a container that you use for a special thing: a teapot - a pot of paint - a plant pot"
             },
             {
-              "word": "make",
-              "phonetic": "",
+              "word": "make (verb)",
+              "phonetic": "/meɪk/",
               "mean_fa": "",
-              "mean_en": "1. to produce or create something: They make cars in that factory - He made a box out of some pieces of wood - This shirt is made of cotton <br> 2. to cause something to be or to happen; to produce something: The plane made a loud noise when it landed - Chocolate makes you fat - That film made me cry - I made a mistake <br> 3. to force somebody to do something: My father made me stay at home <br> 4. to choose somebody to do a job: They made him President <br> 5. a word that you use with money, numbers and time: She makes (= earns) a lot of money - Five and seven make twelve - 'What's the time?' 'I make it six o'clock' <br> 6. to be able to go somewhere: I'm afraid I can't make the meeting on Friday <br> `make do with something` to use something that is not very good, because there is nothing better: We didn't have a table, but we made do with some boxes <br> `make something into something` to change something so that it becomes a different thing: They made the bedroom into an office <br> `make something or somebody out` to be able to see, hear or understand something or somebody: It was dark and I couldn't make out the words on the sign <br> `make something up` to tell somebody something that is not true (SAME MEANING: invent): Nobody believes that story _ he made it up <br> `make up` to become friends again after an argument: Jane and Tom had an argument last week, but they've made up now - Has she made up with him yet? (OPPOSITE: fall out with somebody) <br> `make a friend` to start to have someone as a friend: I've made a lot of friends in this job"
+              "mean_en": "1. to produce or create something: They make cars in that factory - He made a box out of some pieces of wood - This shirt is made of cotton <br> 2. to cause something to be or to happen; to produce something: The plane made a loud noise when it landed - Chocolate makes you fat - That film made me cry - I made a mistake <br> 3. to force somebody to do something: My father made me stay at home <br> 4. to choose somebody to do a job: They made him President <br> 5. a word that you use with money, numbers and time: She makes (= earns) a lot of money - Five and seven make twelve - 'What's the time?' 'I make it six o'clock' <br> 6. to be able to go somewhere: I'm afraid I can't make the meeting on Friday <br> `make do with something` to use something that is not very good, because there is nothing better: We didn't have a table, but we made do with some boxes <br> `make something into something` to change something so that it becomes a different thing: They made the bedroom into an office <br> `make something or somebody out` to be able to see, hear or understand something or somebody: It was dark and I couldn't make out the words on the sign <br> `make something up` to tell somebody something that is not true (SAME MEANING: invent): Nobody believes that story _ he made it up <br> `make up` to become friends again after an argument: Jane and Tom had an argument last week, but they've made up now - Has she made up with him yet? (OPPOSITE: fall out with somebody) <br> `make a friend` to start to have someone as a friend: I've made a lot of friends in this job <br> `make it` arrive: I'll make it to your party - I'm sorry I couldn't make it here earlier, Grandma! How are you? - I'm sorry that I couldn't make it, but I'll try to come next time"
             },
             {
               "word": "blanket",
@@ -7663,6 +7663,42 @@
               "phonetic": "/reɪs/",
               "mean_fa": "",
               "mean_en": "1. a competition to see who can run, drive, ride, etc. fastest: Who won the race? - a horse race <br> 2. a group of people of the same kind, for example with the same skin color, language or customs: People of many different races live together in this country"
+            },
+            {
+              "word": "family reunion",
+              "phonetic": "",
+              "mean_fa": "",
+              "mean_en": "when relatives get together"
+            },
+            {
+              "word": "custom (noun)",
+              "phonetic": "/ˈkʌstəm/",
+              "mean_fa": "",
+              "mean_en": "tradition; something that a group of people usually do: the custom of giving presents at Christmas - It is the custom in that country for women to marry very young"
+            },
+            {
+              "word": "Independence Day (noun)",
+              "phonetic": "/ˌɪndɪˈpendəns deɪ/",
+              "mean_fa": "",
+              "mean_en": "holiday for freedom; Fourth of July; 4 July, celebrated in the US as the anniversary of the day in 1776 when the Americans declared themselves independent of Britain: We celebrate Independence Day with fireworks"
+            },
+            {
+              "word": "pinch (verb)",
+              "phonetic": "/pɪntʃ/",
+              "mean_fa": "",
+              "mean_en": "to press somebody's skin tightly between your thumb and finger: Don't pinch me _ it hurts! <br> <img src='images/pinch.jpg' alt='pinch' width='200'>"
+            },
+            {
+              "word": "pre-made (adjective)",
+              "phonetic": "",
+              "mean_fa": "",
+              "mean_en": "already made before: We bought a pre-made sandwich"
+            },
+            {
+              "word": "sociable (adjective)",
+              "phonetic": "/ˈsoʊ.ʃə.bl/",
+              "mean_fa": "",
+              "mean_en": "friendly and enjoying being with other people: She is a sociable person"
             }
           ]
         }

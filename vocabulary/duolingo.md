@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1237**
+**Total words: 1243**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1237 words)](#section-1-1237-words)
+- [SECTION 1 (1243 words)](#section-1-1243-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -52,11 +52,11 @@
   - [Dinner (27 words)](#dinner-27-words)
   - [Concert (32 words)](#concert-32-words)
   - [Crime (30 words)](#crime-30-words)
-  - [Day Off (22 words)](#day-off-22-words)
+  - [Day Off (28 words)](#day-off-28-words)
 
 ---
 
-## SECTION 1 (1237 words)
+## SECTION 1 (1243 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -225,7 +225,7 @@
 - `disaster`  /dɪ.zæs.tər/ <br> a very bad event
 - `stain`  /steɪn/ <br> a colored patch or dirty mark that is difficult to remove <br> <img src='images/stain.jpg' alt='stain' width='200'>
 - `pot`  /pɒt/ <br> 1. a container for cooking <br> <img src='images/pot.jpg' alt='pot' width='200'> <br> 2. a container that you use for a special thing: a teapot - a pot of paint - a plant pot
-- `make`  <br> 1. to produce or create something: They make cars in that factory - He made a box out of some pieces of wood - This shirt is made of cotton <br> 2. to cause something to be or to happen; to produce something: The plane made a loud noise when it landed - Chocolate makes you fat - That film made me cry - I made a mistake <br> 3. to force somebody to do something: My father made me stay at home <br> 4. to choose somebody to do a job: They made him President <br> 5. a word that you use with money, numbers and time: She makes (= earns) a lot of money - Five and seven make twelve - 'What's the time?' 'I make it six o'clock' <br> 6. to be able to go somewhere: I'm afraid I can't make the meeting on Friday <br> `make do with something` to use something that is not very good, because there is nothing better: We didn't have a table, but we made do with some boxes <br> `make something into something` to change something so that it becomes a different thing: They made the bedroom into an office <br> `make something or somebody out` to be able to see, hear or understand something or somebody: It was dark and I couldn't make out the words on the sign <br> `make something up` to tell somebody something that is not true (SAME MEANING: invent): Nobody believes that story _ he made it up <br> `make up` to become friends again after an argument: Jane and Tom had an argument last week, but they've made up now - Has she made up with him yet? (OPPOSITE: fall out with somebody) <br> `make a friend` to start to have someone as a friend: I've made a lot of friends in this job
+- `make (verb)`  /meɪk/ <br> 1. to produce or create something: They make cars in that factory - He made a box out of some pieces of wood - This shirt is made of cotton <br> 2. to cause something to be or to happen; to produce something: The plane made a loud noise when it landed - Chocolate makes you fat - That film made me cry - I made a mistake <br> 3. to force somebody to do something: My father made me stay at home <br> 4. to choose somebody to do a job: They made him President <br> 5. a word that you use with money, numbers and time: She makes (= earns) a lot of money - Five and seven make twelve - 'What's the time?' 'I make it six o'clock' <br> 6. to be able to go somewhere: I'm afraid I can't make the meeting on Friday <br> `make do with something` to use something that is not very good, because there is nothing better: We didn't have a table, but we made do with some boxes <br> `make something into something` to change something so that it becomes a different thing: They made the bedroom into an office <br> `make something or somebody out` to be able to see, hear or understand something or somebody: It was dark and I couldn't make out the words on the sign <br> `make something up` to tell somebody something that is not true (SAME MEANING: invent): Nobody believes that story _ he made it up <br> `make up` to become friends again after an argument: Jane and Tom had an argument last week, but they've made up now - Has she made up with him yet? (OPPOSITE: fall out with somebody) <br> `make a friend` to start to have someone as a friend: I've made a lot of friends in this job <br> `make it` arrive: I'll make it to your party - I'm sorry I couldn't make it here earlier, Grandma! How are you? - I'm sorry that I couldn't make it, but I'll try to come next time
 - `blanket`  /ˈblæŋ.kɪt/ <br> covers for keeping warm <br> <img src='images/blanket.jpg' alt='blanket' width='200'>
 - `stove`  /stoʊv/ <br> a device for cooking food <br> <img src='images/stove.jpg' alt='stove' width='200'>
 - `corner`  /ˈkɔr.nɜr/ <br> where two walls meet <br> <img src='images/corner.jpg' alt='corner' width='200'>
@@ -1367,7 +1367,7 @@
 - `police report (noun)`  <br> a document the police make
 - `lose (verb)`  /luːz/ <br> 1. to not be able to find something: I can't open the door because I've lost my key <br> 2. to not have somebody or something that you had before: I lost my job when the factory closed <br> 3. to not win: Our team lost the match
 
-### Day Off (22 words)
+### Day Off (28 words)
 - `supervise (verb)`  /ˈsuːpərvaɪz/ <br> to watch somebody or something in order to see that people are working or behaving correctly: It was his job to supervise the builders
 - `reluctant (adjective)`  /rɪˈlʌktənt/ <br> If you are reluctant to do something, you don't want to do it: He was reluctant to give me the money
 - `change (verb)`  /tʃeɪndʒ/ <br> 1. to become different: She has changed a lot since the last time I saw her _ she looks much older - Water changes into ice when it gets very cold - Caterpillars change into butterflies <br> 2. to make something different: At this restaurant they change the menu every week <br> 3. to put or take something in place of another thing: My new watch didn't work, so I took it back to the shop and changed it - I went to the bank to change my euros into dollars - Can you change a £5 note please? I need some pound coins <br> 4. (also `get changed`) to put on different clothes: I need to change before I go out - You need to get changed for football - Eddy changes into jeans (= he takes off his current clothes and puts on jeans) <br> 5. to get off a train or bus and get on another one: I have to change trains at Kings Cross
@@ -1390,4 +1390,10 @@
 - `excuse (noun)`  /ɪkˈskjuːs/ <br> words you say or write to explain why you have done something wrong: You're late! What's your excuse this time? - There's no excuse for rudeness
 - `center (noun)`  /ˈsentər/ <br> (American) (British `centre`) 1. the part in the middle of something: the city center - The flower has a yellow center with white petals <br> 2. a place where people come to do a particular activity: a shopping center - Our town has a new sports center
 - `race (noun)`  /reɪs/ <br> 1. a competition to see who can run, drive, ride, etc. fastest: Who won the race? - a horse race <br> 2. a group of people of the same kind, for example with the same skin color, language or customs: People of many different races live together in this country
+- `family reunion`  <br> when relatives get together
+- `custom (noun)`  /ˈkʌstəm/ <br> tradition; something that a group of people usually do: the custom of giving presents at Christmas - It is the custom in that country for women to marry very young
+- `Independence Day (noun)`  /ˌɪndɪˈpendəns deɪ/ <br> holiday for freedom; Fourth of July; 4 July, celebrated in the US as the anniversary of the day in 1776 when the Americans declared themselves independent of Britain: We celebrate Independence Day with fireworks
+- `pinch (verb)`  /pɪntʃ/ <br> to press somebody's skin tightly between your thumb and finger: Don't pinch me _ it hurts! <br> <img src='images/pinch.jpg' alt='pinch' width='200'>
+- `pre-made (adjective)`  <br> already made before: We bought a pre-made sandwich
+- `sociable (adjective)`  /ˈsoʊ.ʃə.bl/ <br> friendly and enjoying being with other people: She is a sociable person
 ---
