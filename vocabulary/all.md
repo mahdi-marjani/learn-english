@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2775**
+**Total words: 2777**
 
 ## 📑 Table of Contents
 
@@ -25,8 +25,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (100 words)](#chapter-4-real-world-data-representation-using-tensors-100-words)
-- [Duolingo - Vocabulary (1235 words)](#duolingo---vocabulary-1235-words)
-  - [SECTION 1 (1235 words)](#section-1-1235-words)
+- [Duolingo - Vocabulary (1237 words)](#duolingo---vocabulary-1237-words)
+  - [SECTION 1 (1237 words)](#section-1-1237-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -74,7 +74,7 @@
     - [Dinner (27 words)](#dinner-27-words)
     - [Concert (32 words)](#concert-32-words)
     - [Crime (30 words)](#crime-30-words)
-    - [Day Off (20 words)](#day-off-20-words)
+    - [Day Off (22 words)](#day-off-22-words)
 - [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -616,7 +616,7 @@
 - `brief (adjective)`  /briːf/ <br> short or quick: a brief telephone call - Please be brief
 - `fundamental`  <br> basic
 - `out there`  <br> in the real world
-- `wild`  /waɪld/ <br> 1. Wild plants and animals live or grow in nature. not with people: We picked some wild flowers <br> 2. excited; not controlled: She was wild with anger - The crowd went wild with excitement <br> 3. (in the phrase 'in the wild') means real-world environments, not just in tutorials or controlled settings.
+- `wild (adjective)`  /waɪld/ <br> 1. Wild plants and animals live or grow in nature. not with people: We picked some wild flowers <br> 2. excited; not controlled: She was wild with anger - The crowd went wild with excitement <br> 3. (in the phrase 'in the wild') means real-world environments, not just in tutorials or controlled settings.
 - `by the end of part 1`  <br> تا وقتی که به پایان پارت 1 برسیم
 - `tackle (verb)`  /ˈtækl/ <br> 1. to try to deal with a difficult problem or situation: How shall we tackle this problem? <br> 2. to try to take the ball from somebody in a game like football <br> 3. to try to catch and hold somebody: The police officer tackled one of the robbers as he ran out
 - `catch`  /kætʃ/ <br> 1. to take and hold something that is moving: He threw the ball to me and I caught it <br> 2. to find and hold somebody or something: They caught a fish in the river - The man ran so fast that the police couldn't catch him <br> 3. to see somebody when they are doing something wrong: They caught the thief stealing the painting <br> 4. to be early enough for a bus, train, etc. that is going to leave: You should run if you want to catch the buss (OPPOSITE: miss) <br> 5. to get an illness: She caught a cold <br> 6. to let something be held tightly: I caught my fingers in the door <br> `catch fire` to start to burn: The house caught fire
@@ -907,7 +907,7 @@
 - `judge (verb)`  /dʒʌdʒ/ <br> 1. to have or to form an opinion about somebody or something: It's difficult to judge how long the project will take <br> 2. to decide who or what wins a competition: The headmaster judged the painting competition
 - `provide`  /prəˈvaɪd/ <br> to give something to somebody who needs it: I'll provide the food for the party - The company have provided me with a car
 - `discrepancy`  /dɪˈskrep.ən.si/ <br> a difference between two things that should be the same: There is some discrepancy between the two accounts
-- `convention`  /kənˈven.ʃən/ <br> 1. a formal agreement between two or more people, groups, organizations, or countries <br> <img src='images/convention.jpg' alt='convention' width='200'> <br> 2. behavior and actions that most members of a society expect and consider appropriate
+- `convention`  /kənˈven.ʃən/ <br> 1. a formal agreement between two or more people, groups, organizations, or countries <br> <img src='images/convention.jpg' alt='convention' width='200'> <br> 2. behavior and actions that most members of a society expect and consider appropriate <br> 3. a large meeting of the members of a profession, a political party, etc. (SAME MEANING: conference): to hold a convention - the Democratic Party Convention (= to elect a candidate for president)
 - `incremental`  /ˌɪnk.rə.ˈmen.təl/ <br> changing or progressing in small, steady steps rather than in sudden leaps or bounds <br> <img src='images/incremental.jpg' alt='incremental' width='200'>
 - `modify`  /ˈmɑːdɪfaɪ/ <br> to make partial or small changes to something, especially to improve it
 - `achieve`  /əˈtʃiːv/ <br> to successfully reach a goal or obtain something through effort
@@ -1616,9 +1616,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1235 words)
+## Duolingo - Vocabulary (1237 words)
 
-### SECTION 1 (1235 words)
+### SECTION 1 (1237 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -2929,7 +2929,7 @@
 - `police report (noun)`  <br> a document the police make
 - `lose (verb)`  /luːz/ <br> 1. to not be able to find something: I can't open the door because I've lost my key <br> 2. to not have somebody or something that you had before: I lost my job when the factory closed <br> 3. to not win: Our team lost the match
 
-#### Day Off (20 words)
+#### Day Off (22 words)
 - `supervise (verb)`  /ˈsuːpərvaɪz/ <br> to watch somebody or something in order to see that people are working or behaving correctly: It was his job to supervise the builders
 - `reluctant (adjective)`  /rɪˈlʌktənt/ <br> If you are reluctant to do something, you don't want to do it: He was reluctant to give me the money
 - `change (verb)`  /tʃeɪndʒ/ <br> 1. to become different: She has changed a lot since the last time I saw her _ she looks much older - Water changes into ice when it gets very cold - Caterpillars change into butterflies <br> 2. to make something different: At this restaurant they change the menu every week <br> 3. to put or take something in place of another thing: My new watch didn't work, so I took it back to the shop and changed it - I went to the bank to change my euros into dollars - Can you change a £5 note please? I need some pound coins <br> 4. (also `get changed`) to put on different clothes: I need to change before I go out - You need to get changed for football - Eddy changes into jeans (= he takes off his current clothes and puts on jeans) <br> 5. to get off a train or bus and get on another one: I have to change trains at Kings Cross
@@ -2950,6 +2950,8 @@
 - `persuade (verb)`  /pərˈsweɪd/ <br> 1. to make somebody do something by giving them good reasons for doing it: Try to persuade him to come <br> 2. to make somebody believe that something is true (SAME MEANING: `convince`): It will be difficult to persuade them that there's no other choice - She had persuaded herself that life was not worth living - No one was persuaded by his arguments
 - `department (noun)`  /dɪˈpɑːrtmənt/ <br> one of the parts of a university, school, government, shop, big company, etc.: The book department is on the second floor - the sales department
 - `excuse (noun)`  /ɪkˈskjuːs/ <br> words you say or write to explain why you have done something wrong: You're late! What's your excuse this time? - There's no excuse for rudeness
+- `center (noun)`  /ˈsentər/ <br> (American) (British `centre`) 1. the part in the middle of something: the city center - The flower has a yellow center with white petals <br> 2. a place where people come to do a particular activity: a shopping center - Our town has a new sports center
+- `race (noun)`  /reɪs/ <br> 1. a competition to see who can run, drive, ride, etc. fastest: Who won the race? - a horse race <br> 2. a group of people of the same kind, for example with the same skin color, language or customs: People of many different races live together in this country
 ---
 
 ---
