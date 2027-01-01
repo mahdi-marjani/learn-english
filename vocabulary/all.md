@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2793**
+**Total words: 2794**
 
 ## 📑 Table of Contents
 
@@ -12,7 +12,7 @@
     - [E5 (36 words)](#e5-36-words)
     - [E6 (12 words)](#e6-12-words)
     - [E7 (39 words)](#e7-39-words)
-- [Deep Learning with PyTorch - Vocabulary (1273 words)](#deep-learning-with-pytorch---vocabulary-1273-words)
+- [Deep Learning with PyTorch - Vocabulary (1274 words)](#deep-learning-with-pytorch---vocabulary-1274-words)
   - [Deep Learning with PyTorch (37 words)](#deep-learning-with-pytorch-37-words)
   - [foreword (52 words)](#foreword-52-words)
   - [preface (91 words)](#preface-91-words)
@@ -20,11 +20,11 @@
   - [about this book (162 words)](#about-this-book-162-words)
   - [about the authors (22 words)](#about-the-authors-22-words)
   - [about the cover illustration (42 words)](#about-the-cover-illustration-42-words)
-  - [Part 1: Core PyTorch (809 words)](#part-1-core-pytorch-809-words)
+  - [Part 1: Core PyTorch (810 words)](#part-1-core-pytorch-810-words)
     - [Chapter 1: Introducing deep learning and the PyTorch Library (290 words)](#chapter-1-introducing-deep-learning-and-the-pytorch-library-290-words)
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
-    - [Chapter 4: Real-world data representation using tensors (100 words)](#chapter-4-real-world-data-representation-using-tensors-100-words)
+    - [Chapter 4: Real-world data representation using tensors (101 words)](#chapter-4-real-world-data-representation-using-tensors-101-words)
 - [Duolingo - Vocabulary (1253 words)](#duolingo---vocabulary-1253-words)
   - [SECTION 1 (1253 words)](#section-1-1253-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
@@ -308,7 +308,7 @@
 
 ---
 
-## Deep Learning with PyTorch - Vocabulary (1273 words)
+## Deep Learning with PyTorch - Vocabulary (1274 words)
 
 ### Deep Learning with PyTorch (37 words)
 - `foreword`  <br> پیش‌گفتار (معمولاً توسط متخصص یا فرد مشهور غیر از نویسنده)
@@ -795,7 +795,7 @@
 - `brought back`  <br> دوباره زنده کردن، احیا کردن
 ---
 
-### Part 1: Core PyTorch (809 words)
+### Part 1: Core PyTorch (810 words)
 - `gain`  /ɡeɪn/ <br> 1. to get something that you want or need: I gained useful experience from that job <br> 2. to get more of something: I have gained weight recently
 - `work out`  <br> to find a solution to a problem or understand how something works
 - `relate`  /rɪˈleɪt/ <br> 1. to show or to make a connection between two or more things: I found it difficult to relate the two ideas in my mind <br> 2. relate to somebody or something to be connected to somebody or something: We don't need to listen to this, as it doesn't relate to our situation
@@ -1512,7 +1512,7 @@
 - `interpretable (adjective)`  /ɪnˈtɜːrprətəbl/ <br> capable of being understood; If something is interpretable, it is possible to find its meaning or possible to find a particular meaning in it: interpretable data - A simple model is more interpretable because people can see why it made a decision
 - `utilize (verb)`  /ˈjuːtəlaɪz/ <br> (formal) use
 
-#### Chapter 4: Real-world data representation using tensors (100 words)
+#### Chapter 4: Real-world data representation using tensors (101 words)
 - `central (adjective)`  /ˈsentrəl/ <br> 1. in or near the middle of a place: I live in central Berlin <br> 2. most important; main: Honesty is central to any friendship - She plays the central character Alexandra
 - `dexterity (noun)`  /dekˈster.ə.t̬i/ <br> skill in doing something, especially with your hands: Playing the piano needs a lot of finger dexterity - You need good manual dexterity to be a dentist
 - `appropriate (adjective)`  /əˈproʊ.pri.ət/ <br> suitable or right for a particular situation, person, etc.: Jeans and T-shirts are not appropriate for a job interview (OPPOSITE: inappropriate)
@@ -1613,6 +1613,7 @@
 - `like so (phrase)`  /laɪk soʊ/ <br> (informal) in this way; like this; used when you are showing someone how to do something: Fold the paper in half, like so - Write your name at the top, like so: Mahdi
 - `imply (verb)`  /ɪmˈplaɪ/ <br> 1. to say something in an indirect way, without saying it clearly: Are you implying (that) I am wrong? - His silence seemed to imply agreement <br> 2. to be a sign that something is probably true or real: Dark clouds imply that rain is coming - Our threshold implies that just over half of all the wines are going to be high quality <br> 3. (of an idea, action, etc.) to make something necessary: Learning a language implies practicing every day
 - `evidence (noun)`  /ˈevɪdəns/ <br> the facts, signs or objects that make you believe that something is true: The police searched the room, looking for evidence - There is evidence of a link between smoking and cancer <br> `give evidence` to say what you know about somebody or something in a court of law: The man who saw the accident will give evidence in court
+- `line (verb)`  /laɪn/ <br> 1. to cover the inside of something with a different material: The boots are lined with fur <br> 2. to stand or be in lines along something: People lined the streets to watch the race <br> `line up` to stand in a line or make a line: We lined up to buy tickets <br> `line something ↔ up (with something)` to move one thing into a correct position in relation to another thing: Line up the two edges of the paper, then fold it - He lined the bottle up with the mark on the table - I lined my chair up with the others in the row
 ---
 
 ---
