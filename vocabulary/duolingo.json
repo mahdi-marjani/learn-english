@@ -2574,10 +2574,10 @@
               "mean_en": "a bag designed for carrying on the back <br> <img src='images/backpack.jpg' alt='backpack' width='200'>"
             },
             {
-              "word": "zip",
-              "phonetic": "/zɪp/",
+              "word": "zipper (noun)",
+              "phonetic": "/ˈzɪpər/",
               "mean_fa": "",
-              "mean_en": "<br> <img src='images/zip.jpg' alt='zip' width='200'>"
+              "mean_en": "(American) (British `zip`) a long metal or plastic thing with a small part that you pull to close and open things like clothes and bags <br> <img src='images/zip.jpg' alt='zipper' width='200'>"
             },
             {
               "word": "pocket",
@@ -2911,7 +2911,7 @@
               "word": "leave (verb)",
               "phonetic": "/liːv/",
               "mean_fa": "",
-              "mean_en": "1. to go away from a place or a person: The train leaves at 8.40 - At what age do must people leave school in your country? - We are leaving for France tomorrow <br> 2. to let somebody or something stay in the same place or in the same way: Leave the door open, please <br> 3. to forget to bring something with you: I left my books at home - I can't find my glasses. Maybe I left them behind at work <br> 4. to make something stay; to not use something: Leave some cake for me <br> 5. to give something to somebody when you die: She left all her money to her two sons <br> 6. to give the responsibility for something to another person: I'll leave it to you to organize the food <br> `be left` to still be there after everything else has gone: There is only one piece of cake left <br> `leave somebody or something alone` to not touch, annoy or speak to somebody or something: Leave me alone _ I'm busy - Leave that bag alone _ it's mine <br> `leave somebody or something out` to not put in or do something; to not include somebody or something: The other children left him out of the game - I left out question 3 in the exam because it was too difficult"
+              "mean_en": "1. to go away from a place or a person: The train leaves at 8.40 - At what age do must people leave school in your country? - We are leaving for France tomorrow <br> 2. to let somebody or something stay in the same place or in the same way: Leave the door open, please <br> 3. to forget to bring something with you: I left my books at home - I can't find my glasses. Maybe I left them behind at work <br> 4. to make something stay; to not use something: Leave some cake for me <br> 5. to give something to somebody when you die: She left all her money to her two sons <br> 6. to give the responsibility for something to another person: I'll leave it to you to organize the food <br> `be left` to remain to be used, sold, etc.; to still be there after everything else has gone: There is only one piece of cake left - How many tickets do you have left? <br> `leave somebody or something alone` to not touch, annoy or speak to somebody or something: Leave me alone _ I'm busy - Leave that bag alone _ it's mine <br> `leave somebody or something out` to not put in or do something; to not include somebody or something: The other children left him out of the game - I left out question 3 in the exam because it was too difficult"
             },
             {
               "word": "prevention",
@@ -7699,6 +7699,71 @@
               "phonetic": "/ˈsoʊ.ʃə.bl/",
               "mean_fa": "",
               "mean_en": "friendly and enjoying being with other people: She is a sociable person"
+            }
+          ]
+        },
+        {
+          "heading": "Shopping",
+          "words": [
+            {
+              "word": "shop (verb)",
+              "phonetic": "/ʃɑːp/",
+              "mean_fa": "",
+              "mean_en": "to go to buy things from shops: I'm shopping for some new clothes"
+            },
+            {
+              "word": "croissant (noun)",
+              "phonetic": "/krəˈsɑːnt/",
+              "mean_fa": "",
+              "mean_en": "a small, sweet roll with a curved shape, eaten especially at breakfast <br> <img src='images/croissant.jpg' alt='croissant' width='200'>"
+            },
+            {
+              "word": "earring (noun)",
+              "phonetic": "/ˈɪr.ɪŋ/",
+              "mean_fa": "",
+              "mean_en": "a piece of jewellery that you wear on your ear: a pair of silver earrings <br> <img src='images/earring.jpg' alt='earring' width='200'>"
+            },
+            {
+              "word": "generous (adjective)",
+              "phonetic": "/ˈdʒenərəs/",
+              "mean_fa": "",
+              "mean_en": "always ready to give people things or to spend money: a generous gift - It was generous of your parents to pay for the meal (OPPOSITE: mean)"
+            },
+            {
+              "word": "blouse (noun)",
+              "phonetic": "/blaʊs/",
+              "mean_fa": "",
+              "mean_en": "a piece of clothing like a shirt that a woman or girl wears on the top part of her body"
+            },
+            {
+              "word": "perfume (noun)",
+              "phonetic": "/pərˈfjuːm/",
+              "mean_fa": "",
+              "mean_en": "1. a liquid with a nice smell that you put on your body: a bottle of perfume <br> 2. a nice smell"
+            },
+            {
+              "word": "diamond (noun)",
+              "phonetic": "/ˈdaɪ.mənd/",
+              "mean_fa": "",
+              "mean_en": "a transparent, extremely hard precious stone that is used in jewellery, and in industry for cutting hard things <br> <img src='images/diamond.jpg' alt='diamond' width='200'>"
+            },
+            {
+              "word": "fitting room",
+              "phonetic": "/ˈfɪtɪŋ ruːm/",
+              "mean_fa": "",
+              "mean_en": "a room or area in a shop where you can put on clothes to check that they fit before you buy them"
+            },
+            {
+              "word": "item (noun)",
+              "phonetic": "/ˈaɪtəm/",
+              "mean_fa": "",
+              "mean_en": "1. one thing in a list or group of things: She had the most expensive item on the menu - an item of clothing <br> 2. a piece of news: There was an interesting news item about Algeria"
+            },
+            {
+              "word": "forth (adverb)",
+              "phonetic": "/fɔːrθ/",
+              "mean_fa": "",
+              "mean_en": "1. away from a place; out: Huge chimneys belched forth smoke and grime <br> 2. towards a place; forwards: Water gushed forth from a hole in the rock <br> `back and forth` from one place to another and back again repeatedly: ferries sailing back and forth between the islands"
             }
           ]
         }

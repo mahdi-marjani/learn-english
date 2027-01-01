@@ -1,10 +1,10 @@
 # Duolingo - Vocabulary
 
-**Total words: 1243**
+**Total words: 1253**
 
 ## 📑 Table of Contents
 
-- [SECTION 1 (1243 words)](#section-1-1243-words)
+- [SECTION 1 (1253 words)](#section-1-1253-words)
   - [Solo trip (36 words)](#solo-trip-36-words)
   - [Delivery (30 words)](#delivery-30-words)
   - [At School (36 words)](#at-school-36-words)
@@ -53,10 +53,11 @@
   - [Concert (32 words)](#concert-32-words)
   - [Crime (30 words)](#crime-30-words)
   - [Day Off (28 words)](#day-off-28-words)
+  - [Shopping (10 words)](#shopping-10-words)
 
 ---
 
-## SECTION 1 (1243 words)
+## SECTION 1 (1253 words)
 
 ### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -503,7 +504,7 @@
 - `silkworm`  /ˈsɪlkwɜːrm/ <br> <br> <img src='images/silkworm.jpg' alt='silkworm' width='200'>
 - `vest`  /vest/ <br> 1. (British) (American `undershirt`) a piece of clothing that you wear under your other clothes on the top part of your body <br> <img src='images/vest.jpg' alt='vest' width='200'> <br> 2. American English for waistcoat <br> <img src='images/waistcoat.jpg' alt='waistcoat' width='200'>
 - `backpack`  /ˈbæk.ˌpæk/ <br> a bag designed for carrying on the back <br> <img src='images/backpack.jpg' alt='backpack' width='200'>
-- `zip`  /zɪp/ <br> <br> <img src='images/zip.jpg' alt='zip' width='200'>
+- `zipper (noun)`  /ˈzɪpər/ <br> (American) (British `zip`) a long metal or plastic thing with a small part that you pull to close and open things like clothes and bags <br> <img src='images/zip.jpg' alt='zipper' width='200'>
 - `pocket`  /ˈpɑ:.kɪt/ <br> a type of small bag in or on clothing, used for carrying small things such as money, keys, etc <br> <img src='images/pocket.jpg' alt='pocket' width='200'>
 - `grocery`  /ˈɡroʊsəri/ <br> a store that sells food and small things for the home
 - `afterward`  /ˈæftərwərd/ <br> after the time mentioned; later; after another thing has happened: We had tea, and afterward we sat in the garden for a while
@@ -561,7 +562,7 @@
 - `billion`  /ˈbɪl.jən/ <br> one thousand million; 1,000,000,000
 - `crumb`  /krʌm/ <br> small piece of food <br> <img src='images/crumb.jpg' alt='crumb' width='200'>
 - `detective`  /dɪˈtek.tɪv/ <br> a person whose job is to find out who did a crime. Detectives are usually police officers: Sherlock Holmes is a famous detective in stories
-- `leave (verb)`  /liːv/ <br> 1. to go away from a place or a person: The train leaves at 8.40 - At what age do must people leave school in your country? - We are leaving for France tomorrow <br> 2. to let somebody or something stay in the same place or in the same way: Leave the door open, please <br> 3. to forget to bring something with you: I left my books at home - I can't find my glasses. Maybe I left them behind at work <br> 4. to make something stay; to not use something: Leave some cake for me <br> 5. to give something to somebody when you die: She left all her money to her two sons <br> 6. to give the responsibility for something to another person: I'll leave it to you to organize the food <br> `be left` to still be there after everything else has gone: There is only one piece of cake left <br> `leave somebody or something alone` to not touch, annoy or speak to somebody or something: Leave me alone _ I'm busy - Leave that bag alone _ it's mine <br> `leave somebody or something out` to not put in or do something; to not include somebody or something: The other children left him out of the game - I left out question 3 in the exam because it was too difficult
+- `leave (verb)`  /liːv/ <br> 1. to go away from a place or a person: The train leaves at 8.40 - At what age do must people leave school in your country? - We are leaving for France tomorrow <br> 2. to let somebody or something stay in the same place or in the same way: Leave the door open, please <br> 3. to forget to bring something with you: I left my books at home - I can't find my glasses. Maybe I left them behind at work <br> 4. to make something stay; to not use something: Leave some cake for me <br> 5. to give something to somebody when you die: She left all her money to her two sons <br> 6. to give the responsibility for something to another person: I'll leave it to you to organize the food <br> `be left` to remain to be used, sold, etc.; to still be there after everything else has gone: There is only one piece of cake left - How many tickets do you have left? <br> `leave somebody or something alone` to not touch, annoy or speak to somebody or something: Leave me alone _ I'm busy - Leave that bag alone _ it's mine <br> `leave somebody or something out` to not put in or do something; to not include somebody or something: The other children left him out of the game - I left out question 3 in the exam because it was too difficult
 - `prevention`  /prɪˈven.ʃən/ <br> stopping somebody form doing something or stopping something from happening: crime prevention - Exercise and diet play a role in the prevention of heart disease
 - `punishment (noun)`  /ˈpʌn.ɪʃ.mənt/ <br> an act or a way of punishing somebody: What is the punishment for murder in your country? - The child was sent to bed as a punishment for being naughty
 - `punish (verb)`  /ˈpʌn.ɪʃ/ <br> to make somebody suffer because they have done something wrong: The children were punished for telling lies
@@ -1396,4 +1397,16 @@
 - `pinch (verb)`  /pɪntʃ/ <br> to press somebody's skin tightly between your thumb and finger: Don't pinch me _ it hurts! <br> <img src='images/pinch.jpg' alt='pinch' width='200'>
 - `pre-made (adjective)`  <br> already made before: We bought a pre-made sandwich
 - `sociable (adjective)`  /ˈsoʊ.ʃə.bl/ <br> friendly and enjoying being with other people: She is a sociable person
+
+### Shopping (10 words)
+- `shop (verb)`  /ʃɑːp/ <br> to go to buy things from shops: I'm shopping for some new clothes
+- `croissant (noun)`  /krəˈsɑːnt/ <br> a small, sweet roll with a curved shape, eaten especially at breakfast <br> <img src='images/croissant.jpg' alt='croissant' width='200'>
+- `earring (noun)`  /ˈɪr.ɪŋ/ <br> a piece of jewellery that you wear on your ear: a pair of silver earrings <br> <img src='images/earring.jpg' alt='earring' width='200'>
+- `generous (adjective)`  /ˈdʒenərəs/ <br> always ready to give people things or to spend money: a generous gift - It was generous of your parents to pay for the meal (OPPOSITE: mean)
+- `blouse (noun)`  /blaʊs/ <br> a piece of clothing like a shirt that a woman or girl wears on the top part of her body
+- `perfume (noun)`  /pərˈfjuːm/ <br> 1. a liquid with a nice smell that you put on your body: a bottle of perfume <br> 2. a nice smell
+- `diamond (noun)`  /ˈdaɪ.mənd/ <br> a transparent, extremely hard precious stone that is used in jewellery, and in industry for cutting hard things <br> <img src='images/diamond.jpg' alt='diamond' width='200'>
+- `fitting room`  /ˈfɪtɪŋ ruːm/ <br> a room or area in a shop where you can put on clothes to check that they fit before you buy them
+- `item (noun)`  /ˈaɪtəm/ <br> 1. one thing in a list or group of things: She had the most expensive item on the menu - an item of clothing <br> 2. a piece of news: There was an interesting news item about Algeria
+- `forth (adverb)`  /fɔːrθ/ <br> 1. away from a place; out: Huge chimneys belched forth smoke and grime <br> 2. towards a place; forwards: Water gushed forth from a hole in the rock <br> `back and forth` from one place to another and back again repeatedly: ferries sailing back and forth between the islands
 ---

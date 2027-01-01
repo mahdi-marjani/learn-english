@@ -278,7 +278,7 @@
 - `exploration`  <br> research
 - `delve`  <br> explore
 - `behind the curtain`  <br> behind the scenes
-- `material`  <br> ماده، محتوا
+- `material (noun)`  /məˈtɪriəl/ <br> 1. cloth that you use for making clothes and other things such as curtains (SAME MEANING: fabric): I don't have enough material to make a dress <br> 2. what you use for making or doing something: Wood and stone are building materials - writing materials (= pens, pencils and paper, for example)
 - `as such`  <br> به این دلیل
 - `subset`  <br> part
 - `notable`  /ˈnəʊtəbl/ <br> important and deserving attention, because of being very good or interesting: a notable collection of rare plants
@@ -1042,7 +1042,7 @@
 - `index (verb)`  /ˈɪn.deks/ <br> to select or access an element within a data structure using a position or key: You can index a list in Python using square brackets.
 - `interoperate`  /ˌɪntərˈɑːpəreɪt/ <br> If two or more systems interoperate, each system is able to work when the other system is working: We provide a mechanism that allows software applications in different languages to interoperate
 - `invariably (adverb)`  /ɪnˈver.i.ə.bli/ <br> always: He invariably arrives late to meetings
-- `drive (verb)`  /draɪv/ <br> 1. to control a car, bus, etc. and make it go where you want to go: Can you drive? - She usually drives to work <br> 2. to take somebody to a place in a car: My parents drove me to the airport <br> 3. to cause or push something to happen or move forward: Her success was driven by hard work
+- `drive (verb)`  /draɪv/ <br> 1. to control a car, bus, etc. and make it go where you want to go: Can you drive? - She usually drives to work <br> 2. to take somebody to a place in a car: My parents drove me to the airport <br> 3. to cause or push something to happen or move forward: Her success was driven by hard work <br> 4. to make somebody very angry, crazy, etc., or to make them do something extreme: Loud noises drive me mad - Hunger drove her to steal
 - `tawny (adjective)`  /ˈtɔːni/ <br> having a brown-orange or brown-yellow color: a tawny tomcat - The lion has a tawny coat
 - `tomcat`  /ˈtɑːm.kæt/ <br> a male cat
 - `resulting (adjective)`  /rɪˈzʌl.tɪŋ/ <br> happening or produced as a result of something: The resulting damage was worse than expected
