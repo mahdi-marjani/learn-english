@@ -1,6 +1,6 @@
 # All Vocabulary
 
-**Total words: 2794**
+**Total words: 2801**
 
 ## 📑 Table of Contents
 
@@ -25,8 +25,8 @@
     - [Chapter 2: Pretrained networks (225 words)](#chapter-2-pretrained-networks-225-words)
     - [Chapter 3: It starts with a tensor (181 words)](#chapter-3-it-starts-with-a-tensor-181-words)
     - [Chapter 4: Real-world data representation using tensors (101 words)](#chapter-4-real-world-data-representation-using-tensors-101-words)
-- [Duolingo - Vocabulary (1253 words)](#duolingo---vocabulary-1253-words)
-  - [SECTION 1 (1253 words)](#section-1-1253-words)
+- [Duolingo - Vocabulary (1260 words)](#duolingo---vocabulary-1260-words)
+  - [SECTION 1 (1260 words)](#section-1-1260-words)
     - [Solo trip (36 words)](#solo-trip-36-words)
     - [Delivery (30 words)](#delivery-30-words)
     - [At School (36 words)](#at-school-36-words)
@@ -75,7 +75,7 @@
     - [Concert (32 words)](#concert-32-words)
     - [Crime (30 words)](#crime-30-words)
     - [Day Off (28 words)](#day-off-28-words)
-    - [Shopping (10 words)](#shopping-10-words)
+    - [Shopping (17 words)](#shopping-17-words)
 - [General - Vocabulary (63 words)](#general---vocabulary-63-words)
   - [game (5 words)](#game-5-words)
   - [news (6 words)](#news-6-words)
@@ -1618,9 +1618,9 @@
 
 ---
 
-## Duolingo - Vocabulary (1253 words)
+## Duolingo - Vocabulary (1260 words)
 
-### SECTION 1 (1253 words)
+### SECTION 1 (1260 words)
 
 #### Solo trip (36 words)
 - `fare`  /fer/ <br> the money that you pay to travel by bus, train, plane, etc.: My bus fare has gone up
@@ -2961,7 +2961,7 @@
 - `pre-made (adjective)`  <br> already made before: We bought a pre-made sandwich
 - `sociable (adjective)`  /ˈsoʊ.ʃə.bl/ <br> friendly and enjoying being with other people: She is a sociable person
 
-#### Shopping (10 words)
+#### Shopping (17 words)
 - `shop (verb)`  /ʃɑːp/ <br> to go to buy things from shops: I'm shopping for some new clothes
 - `croissant (noun)`  /krəˈsɑːnt/ <br> a small, sweet roll with a curved shape, eaten especially at breakfast <br> <img src='images/croissant.jpg' alt='croissant' width='200'>
 - `earring (noun)`  /ˈɪr.ɪŋ/ <br> a piece of jewellery that you wear on your ear: a pair of silver earrings <br> <img src='images/earring.jpg' alt='earring' width='200'>
@@ -2972,6 +2972,13 @@
 - `fitting room`  /ˈfɪtɪŋ ruːm/ <br> a room or area in a shop where you can put on clothes to check that they fit before you buy them
 - `item (noun)`  /ˈaɪtəm/ <br> 1. one thing in a list or group of things: She had the most expensive item on the menu - an item of clothing <br> 2. a piece of news: There was an interesting news item about Algeria
 - `forth (adverb)`  /fɔːrθ/ <br> 1. away from a place; out: Huge chimneys belched forth smoke and grime <br> 2. towards a place; forwards: Water gushed forth from a hole in the rock <br> `back and forth` from one place to another and back again repeatedly: ferries sailing back and forth between the islands
+- `high-quality (adjective)`  /ˌhaɪ ˈkwɑːləti/ <br> made very well: high-quality clothing (OPPOSITE: low-quality)
+- `shopkeeper (noun)`  /ˈʃɑːpˌkiːpər/ <br> person who owns or works in a shop: The shopkeeper sells fruit
+- `zip (verb)`  /zɪp/ <br> `zip something up` to fasten something together with a zipper: She zipped up her dress
+- `drill (noun)`  /drɪl/ <br> a tool that you use for making holes: an electric drill - a dentist's drill <br> <img src='images/drill.jpg' alt='drill' width='200'>
+- `drill (verb)`  /drɪl/ <br> to make a hole in something using a drill: Drill two holes in the wall
+- `hope (verb)`  /hoʊp/ <br> to want something to happen or be true: I hope that you have a nice holiday - I hope to see you tomorrow - She's hoping for a bike for her birthday - 'Do you think it will rain?' 'I hope not' - 'Will you be at the party?' 'I'm not sure _ I hope so'
+- `salesperson (noun)`  /ˈseɪlzˌpɜːrsn/ <br> a man or a woman whose job is to sell things
 ---
 
 ---
